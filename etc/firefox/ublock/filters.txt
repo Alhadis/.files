@@ -19,6 +19,7 @@ web.dev##share-action
 ! Pop-ups from Google
 ###credential_picker_container:has(> iframe[src*=".google.com/" i])
 google.com###lb:has(#promo_label_id:contains(/\sAI\s+mode\b/i))
+reddit.*###desktop-dynamic-upsell-dialog
 reddit.*###credential_picker_container
 x.com###credential_picker_container
 
