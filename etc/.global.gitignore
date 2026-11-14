@@ -1,18 +1,75 @@
-.DS_Store
-Thumbs.db
-coverage
-Desktop.ini
-node_modules
-pod2htm[di].tmp
-.nyc_output
+# macOS garbage
+__MACOSX/
 ._*
+.DS_Store
+.AppleDB
+.AppleDesktop
+.AppleDouble
+.LSOverride
+.localized
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.apdisk
+.com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+Desktop DB
+Desktop DF
+
+# Windows garbage
+$RECYCLE.BIN/
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Node.js garbage
+coverage
+bower_components
+node_modules
+node_modules.bun
+jspm_packages
+package-lock.json
+.eslintcache
+.stylelintcache
+.node_repl_history
+.nyc_output
+.pnpm-store
+.pnp.*
+.vite
+.yarn/*
+.yarn-integrity
+*.tsbuildinfo
+
+# R-related files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Renviron
+
+# Lockfiles, logs, and scratch files
+pod2htm[di].tmp
+.apl.history
+.byebug_history
+.irb_history
 .\#*
 \#*\#
 *~
+*.log
+*.lock
 [._]*.s[a-v][a-z]
 [._]*.sw[a-p]
 [._]s[a-v][a-z]
 [._]sw[a-p]
-/.atom-ci
-/test.mjs
-/test.js
+
+# Other stuff
+nohup.out
+**/man/mandoc.db
+**/man/whatis
+*.lcov
+*.el[cn]
+*.py[codz]
+*.ryc
