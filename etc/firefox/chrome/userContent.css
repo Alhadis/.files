@@ -430,6 +430,14 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 	}
 }
 
+/* Lurk but don't touch */
+@-moz-document domain(reddit.com){
+	.rpl-scroll-lock{
+		overflow: initial !important;
+		padding-right: unset !important;
+	}
+}
+
 /* Teach the Semantic Versioning spec about dark mode too */
 @-moz-document domain(semver.org){
 	:root{
