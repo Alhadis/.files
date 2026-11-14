@@ -213,6 +213,22 @@ done
 	done
 }
 
+# GNU Guile: Configure behaviour and load paths
+have guile && [ -d /usr/local/share/guile ] && {
+	export GUILE_AUTO_COMPILE=0      # Disable auto-compilation when executing Scheme
+	export GUILE_HISTORY=/dev/null   # Don't store commands entered in Guile's REPL
+	
+	# Export library paths as recommended by Homebrew
+	path=`printf '%s\n' /usr/local/share/guile/site/* | sort --version-sort | tail -n1`
+	[ -d "$path" ] && {
+		version="${path##*/}"
+		export GUILE_LOAD_PATH="$path"
+		export GUILE_LOAD_COMPILED_PATH="/usr/local/lib/guile/$version/site-ccache"
+		export GUILE_SYSTEM_EXTENSIONS_PATH="/usr/local/lib/guile/$version/extensions"
+		unset version
+	}
+}
+
 # Adobe AIR: Add versioned SDKs to search path
 path=~/.airsdk/airsdkmanager.cfg
 have java && [ -s "$path" ] && {
