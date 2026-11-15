@@ -283,6 +283,13 @@ case `uname` in [Dd]arwin)
 		[ -d "$path/share/info" ] && INFOPATH="$INFOPATH:$path/share/info"
 	done
 	
+	# Expose the older pkg-config(1) executable if pkgconf(1) is installed
+	path='/usr/local/opt/pkg-config/bin/pkg-config'
+	have pkg-config || [ -x "$path" ] && {
+		PATH="${path%/*}:$PATH"
+		MANPATH="${path%/bin*}/share/man:$MANPATH"
+	}
+	
 	# macOS's man(1) gets confused if $MANPATH starts with a colon
 	MANPATH=${MANPATH#:}
 	
