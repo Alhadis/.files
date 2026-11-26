@@ -276,6 +276,9 @@ case `uname` in [Dd]arwin)
 		[ -d "$path/info" ] && INFOPATH="$INFOPATH:$path/info"
 	done
 	
+	# Include repository's macOS-specific subdirectory in AppleScript library lookups
+	export OSA_LIBRARY_PATH=~/.files/etc/darwin:"${OSA_LIBRARY_PATH-"$HOME/Library/Script Libraries"}"
+
 	# Include non-brewed pip(1)-installed packages in search paths
 	for path in `printf '%s\n' ~/Library/Python/* 2>/dev/null | sort -rV`; do
 		[ -d "$path/bin"        ] && PATH="$PATH:$path/bin"
