@@ -10,7 +10,7 @@
 .ds doc-page-section-font     \*(MF
 .
 .\" Don't actually italicise pathnames
-.if t .ds doc-Pa-font \f(CW
+.if t .ds doc-Pa-font CW
 .
 .\" Customise fonts used by certain markup
 .ie t \{\
