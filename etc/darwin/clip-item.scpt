@@ -18,24 +18,34 @@ on run argv
 		set i to the first item of argv
 		set entry to (i + 1)th item of (clipboard info)
 		set {kType, kSize} to entry
+		set kData to the clipboard as kType
 		
-		-- Determine if content-type can be displayed unobfuscated
-		if kRaw or kType is contained by { ¬
-			«class utf8»,        ¬
-			«class ut16»,        ¬
-			String,              ¬
-			Styled Unicode text, ¬
-			Unicode text         ¬
-		} then return the clipboard as kType
+		-- Display AppleScript's native representation for this clipboard type
+		if kRaw then return kData
+		
+		-- Display text as UTF-16
+		if isUTF16(kType)
+			if kType is «class ut16»
+				set kData to (string id 65279) & kData
+			else
+				set kData to fixCRs(kData, «class ut16»)
+			end if
+			return "#UT16:=" & kData
+		end if
+
+		-- Display text as UTF-8
+		if isUTF8(kType)
+			if kType isn't «class utf8» ¬
+				then set kData to fixCRs(kData, «class utf8»)
+			return "#UTF8:=" & kData
+		end if
 		
 		-- Convert “furls” to ordinary POSIX paths
 		if kType is «class furl» ¬
-			then return POSIX path of file (the clipboard as kType)
+			then return "#UTF8:=" & (POSIX path of file kData)
 		
-		-- Convert hex-encoded data into raw binary
-		do shell script "osascript -e 'the clipboard as " & kType & "' |
-			LANG=C sed -E 's/^«data ....//; s/(0[Aa])?»//;' | xxd -p -r" ¬
-			altering line endings false
+		-- Dump hex-encoded binary data
+		kData
 	
 	-- List what contents are available
 	else
@@ -52,3 +62,50 @@ on run argv
 		output
 	end if
 end
+
+-- Return true if the argument is a class representing UTF-8 encoded text
+on isUTF8(kType)
+	if kType is «class utf8» then return true
+	set t to kType as Text
+	if (kType is String and t is "String") ¬
+	or (kType is Text   and t is "Text") ¬
+		then return true
+	false
+end isUTF8
+
+-- Return true if the argument is a class representing UTF-16 encoded text
+on isUTF16(kType)
+	if kType is «class ut16» then return true
+	set t to kType as Text
+	if (kType is Styled Unicode text and t is "Styled Unicode text") ¬
+	or (kType is Unicode text        and t is "Unicode text") ¬
+		then return true
+	false
+end isUTF16
+
+-- Fix line terminators that were converted from line-feeds to carriage returns
+to fixCRs(input, src)
+	if input doesn't contain return ¬
+		then return input
+	try
+		set src to the clipboard as src
+		set tids to text item delimiters
+		set text item delimiters to {return}
+		set input to text items of input
+		set output to ""
+		set text item delimiters to tids
+		repeat with chunk in input
+			set output to output & chunk
+			if output's length ≥ src's length then exit
+			set next to text item (output's length + 1) of src
+			if next equals return
+				set output to output & return
+			else if next equals linefeed
+				set output to output & linefeed
+			end if
+		end repeat
+		return output
+	on error e
+		return input as Text
+	end try
+end fixCRs

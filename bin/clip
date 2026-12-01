@@ -15,6 +15,38 @@ die(){
 	exit "${2:-1}"
 }
 
+# Remove a single trailing newline from standard input
+trim_newline(){
+	{ cat; printf Z; } | sed '$!{
+		:a
+		N
+		/\n$/ ba
+	}
+	$ s/\nZ$//'
+}
+
+# Output a pasteboard entry selected in AppleScript
+clip_item(){
+	case $1 in
+		-p|--p*) exec ~/.files/etc/darwin/clip-item.scpt -p "$2";;
+		-l|--l*) exec ~/.files/etc/darwin/clip-item.scpt "$2" | {
+			head=`LANG=C dd status=none bs=7 count=1`
+			case $head in "#UTF8:="|"#UT16:=")
+				trim_newline | if [ "$head" = "#UT16:=" ]
+					then iconv -f UTF-8 -t UTF-16LE
+					else cat
+				fi;;
+				*) case $head in
+					"«data "*)
+						{ printf %s "$head"; cat; } \
+						| LANG=C sed 's/^«data ....//; s/»//';;
+					*) printf %s "$head"; cat;;
+				esac | if have xxd; then xxd -p -r; else dehex; fi;;
+			esac
+		};;
+	esac; exit $?
+}
+
 # Split bundled option clusters
 case $1 in
 	-p?*) eval "shift && set -- -p \"${1#??}\" \"\$@\"";;
@@ -44,9 +76,7 @@ case $1 in
 	-l|--list|\
 	-p|--print)
 		if [ "$2" ]; then
-			case $1 in -p|--p*) raw='-p';; *) unset raw;; esac
-			shift
-			have osascript && exec ~/.files/etc/darwin/clip-item.scpt $raw "$@"
+			have osascript && clip_item "$@" || shift
 			have xclip     && exec xclip -o -sel clip -t "$1"
 			have wl-paste  && exec wl-paste -nt "$1"
 		else
