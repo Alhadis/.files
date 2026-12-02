@@ -126,6 +126,9 @@ user_pref("intl.accept_languages", "en-au,en-gb,en");
 user_pref("intl.locale.requested", "en-GB,en-US");
 user_pref("intl.regional_prefs.use_os_locales", true);
 user_pref("layout.spellcheckDefault", 1);
+user_pref("ui.SpellCheckerUnderline", "#f00");
+user_pref("ui.SpellCheckerUnderlineStyle", 3);
+user_pref("ui.SpellCheckerUnderlineRelativeSize", 1000);
 
 // Forms
 user_pref("browser.formfill.enable", false);

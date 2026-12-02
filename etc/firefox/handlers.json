@@ -5,6 +5,7 @@
 		"application/pdf": {"action": 3, "extensions": ["pdf"]},
 		"image/webp":      {"action": 3, "extensions": ["webp"]},
 		"image/avif":      {"action": 3, "extensions": ["avif"]},
+		"image/jxl":       {"action": 3, "extensions": ["jxl"]},
 		"image/svg+xml":   {"action": 3, "extensions": ["svg", "svgz"]},
 		"text/xml":        {"action": 3, "extensions": ["xml", "xsl", "xbl"]}
 	},
@@ -16,6 +17,7 @@
 		"podcasts":     {"action": 4},
 		"x-dictionary": {"action": 4},
 		"x-man-page":   {"action": 4},
+		"magnet":       {"action": 4},
 		"mailto": {
 			"action": 2,
 			"handlers": [{

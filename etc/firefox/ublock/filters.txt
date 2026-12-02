@@ -108,6 +108,7 @@ sourceforge.net##div:has(> #vibe-coding-bar-placeholder)
 sourceforge.net##footer.sandiego
 
 ! Anything else which happens to shit me
+##img[src*="/anubis/static/img/pensive.webp" i]
 abebooks.com###srp-results > #highlight-inventory
 belong.com.au###belong-chat-iframer
 developer.mozilla.org###nav-footer
@@ -129,7 +130,9 @@ html.com###site-aside
 html.com###site-content div.post-single > .disclosure:has(> a[href^="/disclosure"])
 learn.microsoft.com###disclaimer-holder
 mankier.com##main > a[href*="sponsor" i]
+medium.com##[data-popper-placement] div[role="toolbar"][aria-label="Selection actions" i]
 metal-archives.com###affiliation-links
 publicholidays.com.au##.phgviewportconditional:has(> .sticky-ad-unit:only-child)
+tc39.es##.toolbox-container
 tumblr.com###glass-container
 weather.com##.combinedTopAdsSectionWrapper
