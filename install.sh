@@ -202,10 +202,10 @@ command -v startxfce4 >/dev/null 2>&1 && [ "$DISPLAY" ] && {
 for dir in ~/Library/Application\ Support/audacity ~/.audacity-data; do
 	[ -d "$dir" ] || continue
 	link=~/.files/etc/audacity/config
-	[ -h "$link" ] || ln -sf "$dir" "$link"
+	[ -h "$link" ] || ln -sfh "$dir" "$link"
 	for dir in "${link%/*}"/{Macros,Plug-Ins}; do
 		set -- "${link%/*}/${dir##*/}" "$link/${dir##*/}"
-		[ -h "$2" ] || rm -rf "$2" && ln -sf "$@"
+		[ -h "$2" ] || rm -rf "$2" && ln -sfh "$@"
 	done
 	break
 done
