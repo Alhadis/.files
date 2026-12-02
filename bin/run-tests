@@ -36,6 +36,11 @@ have ts-node && {
 	[ -f test.tsx ] && exec ts-node test.tsx "$@"
 	[ -f test.ts  ] && exec ts-node test.ts  "$@"
 }
+have deno && {
+	export DENO_NO_UPDATE_CHECK=1
+	[ -f test.tsx ] && exec deno run -A --no-config --ext=tsx test.tsx "$@"
+	[ -f test.ts  ] && exec deno run -A --no-config --ext=ts  test.ts  "$@"
+}
 
 # WebAssembly
 have wasmtime && {
@@ -57,6 +62,37 @@ have osascript && {
 	[ -f test.applescript ] && exec osascript -ss -l AppleScript test.applescript "$@"
 }
 
+# Swift
+[ -f test.swift ] && have swift && \
+	exec swift ./test.swift "$@"
+
+# R, taking case-sensitive filesystems into consideration
+have Rscript && {
+	[ -f test.R ] && exec Rscript ./test.R "$@"
+	[ -f test.r ] && exec Rscript ./test.r "$@"
+}
+
+# Calculator scripts
+if [ $# -gt 0 ]; then
+	[ -f test.dc ] && have dc && { printf '%s ' "$@" | dc -e\? -f test.dc; exit $?; }
+	[ -f test.bc ] && have bc && { printf '%s ' "$@" | bc -q -l test.bc;   exit $?; }
+fi
+
+# APL
+[ -f test.apl ] && {
+	have apl && exec apl --script --noSV -f ./test.apl --OFF -- "$@"
+	
+	# WARNING: Dyalog APL seemingly *requires* non-interactive scripts to contain hashbangs,
+	# as well as be marked executable. Failure to do either results in an infinite loop and
+	# the imminent need to kill(1) several CPU-devouring processes.
+	have dyalogscript && [ -x test.apl ] && head -1 test.apl | grep -q '^#!.*dyalog' && \
+		exec dyalogscript ./test.apl "$@"
+}
+
+# Erlang
+[ -f test.erl ] && have erl escript && \
+	exec escript test.erl "$@"
+
 # Haskell
 [ -f test.hs ] && have ghc runghc && \
 	exec runghc test.hs "$@"
@@ -65,14 +101,49 @@ have osascript && {
 [ -f test.el ] && have emacs && \
 	exec emacs --script test.el "$@"
 
+# Common Lisp
+unset file
+[ -f test.lisp ] && file=test.lisp || \
+[ -f test.lsp  ] && file=test.lsp  || \
+[ -f test.cl   ] && file=test.cl
+[ -n "$file"   ] && {
+	have clisp && exec clisp "$file" -- "$@"
+	have sbcl  && exec sbcl --noinform --eval '(require "asdf")' --script "$file" "$@"
+}
+
+# Scheme
+unset file
+[ -f test.scm ] && file=test.scm || \
+[ -f test.sch ] && file=test.sch
+[ -n "$file"  ] && {
+	have guile      && exec guile -s "$file" "$@"
+	have mit-scheme && exec mit-scheme --quiet --load "./$file" --eval "(exit)" -- "$@"
+}
+
+# Vim script
+[ -f test.vim ] && have vim && \
+	exec vim -nNesc ':let &verbose=1|let &viminfo=""|source %|qall!' test.vim -- "$@"
+
 # Various other programming languages
 [ -f test.awk ] && exec awk -f test.awk
+[ -f test.ll  ] && exec lli ./test.ll  "$@"
 [ -f test.lua ] && exec lua ./test.lua "$@"
 [ -f test.tcl ] && exec tclsh test.tcl "$@"
 [ -f test.sh  ] && exec      ./test.sh "$@"
 [ -f test.pl  ] && exec perl ./test.pl "$@"
 [ -f test.rb  ] && exec ruby ./test.rb "$@"
 [ -f test.js  ] && exec node ./test.js "$@"
+[ -f test.jq  ] && exec jq -f test.jq  "$@"
+
+# Various, more obscure programming languages
+[ -f test.fend ] && have fend      && exec fend -f test.fend
+[ -f test.bf   ] && have brainfuck && exec brainfuck test.bf "$@"
+[ -f test.cr   ] && have crystal   && exec crystal run test.cr -- "$@"
+[ -f test.5c   ] && have nickle    && exec nickle test.5c "$@"
+[ -f test.lfe  ] && have lfescript && exec lfescript test.lfe "$@"
+[ -f test.fish ] && have fish      && exec fish test.fish "$@"
+[ -f test.jl   ] && have julia     && exec julia test.jl "$@"
+[ -f test.ls   ] && have lsc       && exec lsc test.ls "$@"
 
 # JavaScript with native module support
 [ -f test.mjs ] && have node && \
