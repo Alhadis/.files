@@ -278,6 +278,9 @@ case `uname -s` in
 		# Print power diagnostics (battery-level and charge status)
 		alias pow='pmset -g batt'
 		
+		# Keep screen from dimming whilst momentarily unattended
+		alias brb='caffeinate -dim'
+		
 		# Apple recommend diskutil(1) be used instead of umount(1)
 		alias umount='diskutil unmount'
 		
