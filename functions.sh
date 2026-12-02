@@ -177,7 +177,7 @@ gx(){
 }
 
 # Format a test document using Heirloom Doctools
-have heirloom-nroff && h(){
+have heirloom-nroff && hl(){
 	! test -f test.roff || set -- "$@" test.roff
 	heirloom-nroff -x0 "$@" | trimstart | trimend
 }

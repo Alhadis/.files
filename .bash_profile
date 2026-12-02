@@ -15,6 +15,7 @@
 
 # Command history
 export HISTCONTROL=ignoredups:ignorespace  # Omit duplicate entries
+export HISTIGNORE='[lL] *':g:gl:h:l:L:p:t  # Exclude common commands
 export HISTTIMEFORMAT='[%F %T%z]%t'        # Show timestamps
 export HISTSIZE='-1'                       # Remove size limit
 
