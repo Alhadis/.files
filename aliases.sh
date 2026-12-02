@@ -117,6 +117,17 @@ have bsdtar && {
 }
 
 
+# Shim macOS's open(1) command on other platforms
+have open || {
+	if   have exo-open;   then alias open='exo-open'
+	elif have xdg-open;   then alias open='xdg-open'
+	elif have cygstart;   then alias open='cygstart'
+	elif have start.exe;  then alias open='start.exe'
+	elif have gnome-open; then alias open='gnome-open'
+	fi
+}
+
+
 # Shortcut to start window manager (ignored if it's running)
 [ "$DISPLAY" ] || have startxfce4 && alias desktop='startxfce4'
 
