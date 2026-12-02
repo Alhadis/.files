@@ -88,3 +88,9 @@
 *.tsz      diff=tar,sz
 *.tar.zst  diff=tar,zstd
 *.tzst     diff=tar,zstd
+
+# Mozilla LZ4-compressed files
+*.baklz4   diff=mozlz4
+*.jsonlz4  diff=mozlz4
+*.json.lz4 diff=mozlz4
+*.mozlz4   diff=mozlz4

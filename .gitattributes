@@ -35,13 +35,6 @@ Vector*Presets    aiprefs
 *.kys             aiprefs
 *.kys_mac         aiprefs
 
-# Mozilla LZ4-compressed files
-[attr]mozlz4 linguist-generated diff=mozlz4
-*.baklz4          mozlz4
-*.jsonlz4         mozlz4
-*.json.lz4        mozlz4
-*.mozlz4          mozlz4
-upgrade.jsonlz4-* mozlz4
-
-# Mozilla preferences file
+# Mozilla preferences
+upgrade.jsonlz4-* linguist-generated diff=mozlz4
 **/firefox/*.js   linguist-detectable=false
