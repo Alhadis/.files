@@ -1,3 +1,4 @@
+# On macOS, run `dscacheutil -flushcache` after modifying
 127.0.0.1       localhost jobs labs kubernetes.docker.internal
 255.255.255.255 broadcasthost
 ::1             localhost

@@ -29,6 +29,7 @@ $(brew-deps):
 	sudo ln -sf $< $@
 	sudo chmod 0644 $@
 	sudo chown -h root:wheel $@
+	sudo dscacheutil -flushcache
 	sudo killall -HUP mDNSResponder
 
 # Update man.conf(5) to enable UTF-8 output and use Homebrew-installed Groff
