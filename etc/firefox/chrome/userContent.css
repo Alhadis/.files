@@ -571,6 +571,8 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 
 	/* Remove rounded corners */
 	#ytd-player.ytd-watch-flexy,
+	yt-thumbnail-view-model,
+	ytd-guide-entry-renderer #endpoint,
 	ytd-thumbnail[size] .ytd-thumbnail{
 		border-radius: 0 !important;
 	}
@@ -578,9 +580,13 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 	/* Fix missing visual cues */
 	#guide-links-primary,
 	#guide-links-secondary{
-		&.ytd-guide-renderer > a:hover{
-			color: light-dark(#000, #eee) !important;
-			color-scheme: light dark;
+		&.ytd-guide-renderer > a:hover,
+		#guide-links-more:hover,
+		:root:has(tp-yt-iron-dropdown:not([style*="display: none;"])) & #guide-links-more{
+			&, & > span[slot="guide-links-more-label"]{
+				color: light-dark(#000, #eee) !important;
+				color-scheme: light dark;
+			}
 		}
 	}
 	
@@ -644,6 +650,7 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 	)),
 
 	/* Hide channel membership and YouTube Premium upsells on homepage */
+	ytd-rich-item-renderer:has(yt-badge-view-model > .ytBadgeShapePremium),
 	ytd-rich-section-renderer:has(
 		ytd-brand-video-singleton-renderer [aria-label*="Discover members-only" i],
 		*:is(ytd-brand-video-shelf-renderer, ytd-statement-banner-renderer) a:is(
@@ -667,22 +674,40 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 		ytd-rich-shelf-renderer[has-expansion-button]
 	),
 	
-	/* Hide unused sidebar items */
-	ytd-guide-downloads-entry-renderer,
-	ytd-guide-entry-renderer:has(> a:is(
-		[title="Home"        i],
-		[title="Shorts"      i],
-		[title="Playlists"   i],
-		[title="Your videos" i],
-		[title="You"         i],
-	)),
+	/* Hide unused items in expanded sidebar */
+	:is(
+		ytd-guide-renderer > #sections > ytd-guide-section-renderer > #items,
+		ytd-guide-collapsible-section-entry-renderer > #header,
+		ytd-guide-collapsible-section-entry-renderer > #section-items-wrapper > #section-items,
+	) > :is(
+		
+		/* Hide unused entries in expanded sidebar (that is, when item labels are shown) */
+		ytd-guide-entry-renderer:has(> a#endpoint.yt-simple-endpoint:is(
+			[title="Downloads"       i],
+			[title="Gaming"          i],
+			[title="Home"            i],
+			[title="Music"           i],
+			[title="Playlists"       i],
+			[title="Shorts"          i],
+			[title="YouTube Music"   i],
+			[title="YouTube Premium" i],
+		)),
+		
+		/* Hide expansion disclosure */
+		ytd-guide-entry-renderer:has(> a#endpoint[title="You" i]) ~ button#expander-collapser-button,
+
+		/* Hide “More…” disclosure since the menu it opens contains nothing of interest */
+		:has(> div#header > ytd-guide-entry-renderer > a#endpoint[title="More" i]),
+	),
 	
-	/* Hide sidebar sections I'll never care about */
-	ytd-guide-section-renderer:has(a:is(
-		a[title="Music"           i],
-		a[title="Gaming"          i],
-		a[title="YouTube Premium" i],
-		a[title="YouTube Music"   i],
+	/* Hide distracting vignette when hovering over sidebar links */
+	yt-light-touch-feedback-shape,
+
+	/* Minimised, vertical sidebar showing icons only */
+	ytd-mini-guide-renderer ytd-mini-guide-entry-renderer:has(> a:any-link:is(
+		[aria-label="Home"   i],
+		[aria-label="More"   i],
+		[aria-label="Shorts" i],
 	)),
 	
 	/* Hide unused buttons */
@@ -690,6 +715,130 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 		[aria-label="Clip"   i],
 		[aria-label="Thanks" i],
 	)){ display: none !important; }
+
+	/* Tweak appearance of sidebar items to match previous layout */
+	ytd-guide-collapsible-section-entry-renderer{
+		
+		/* Keylines demarcating subsections */
+		&:has(a#endpoint[title="Subscriptions"]),
+		&:has(a#endpoint[title="You"]){
+			border: 0 solid #3f3f3f;
+			border-width: 1px 0;
+			margin-top: .75em;
+			padding-bottom: .7em;
+			
+			&:has(a#endpoint[title="You"]){
+				border-bottom: 0;
+				padding-bottom: 0;
+				padding-top: .7em;
+				margin-top: 0;
+			}
+		}
+		
+		ytd-guide-entry-renderer > a#endpoint.yt-simple-endpoint{
+			&, #interaction-layers{
+				transition: none !important;
+			}
+			
+			/* Append “You” label to read ”Your channel”, like it used to */
+			&[title="You"] tp-yt-paper-item yt-formatted-string::after{
+				content: "r channel";
+			}
+			
+			/* Restyle “Subscriptions” link to resemble a subheading */
+			&[title="Subscriptions"]{
+				display: inline-block !important;
+				vertical-align: middle;
+				
+				#interaction-layers.ytd-guide-entry-renderer{
+					display: inline-block !important;
+					vertical-align: middle !important;
+					&::before{
+						content: none !important;
+					}
+				}
+				tp-yt-paper-item{
+					padding-right: 0 !important;
+					width: min-content !important;
+					yt-icon{
+						display: none !important;
+					}
+				}
+			}
+		}
+		ytd-guide-entry-renderer:has(a#endpoint[title="Subscriptions"]){
+			display: inline-block !important;
+			position: static !important;
+			margin-top: 1.3em;
+			
+			/* Hide that ridiculous misshapen background image */
+			&::before{
+				content: none !important;
+			}
+			
+			/* Embolden and enlarge text */
+			& a#endpoint yt-formatted-string{
+				font-size: 1.6rem !important;
+				font-weight: 500 !important;
+			}
+			
+			/* Pull disclosure button inwards towards label */
+			& ~ button[id="expander-collapser-button"]{
+				cursor: default !important;
+				display: inline-block !important;
+				pointer-events: none !important;
+				vertical-align: middle;
+				line-height: 1;
+				transform-origin: 50% 50%;
+				transform: rotate(90deg) scale(0.8);
+			}
+		}
+	}
+
+	ytd-guide-collapsible-section-entry-renderer > #header:has(a#endpoint:is(
+		[title="Subscriptions" i],
+		[title="You" i],
+	)){
+		/* Suppress grid layout to stop disclosure from “floating” above label */
+		display: block !important;
+		
+		/* Force-expand subscriptions submenu */
+		& ~ #section-items-wrapper{
+			display: block !important;
+			visibility: visible !important;
+			
+			/* Style list-items to match other sidebar links  */
+			& > #section-items{
+				margin:  0 !important;
+				padding: 0 !important;
+				&::before{
+					content: none !important;
+				}
+				& > *{
+					overflow: unset !important;
+					opacity:  unset !important;
+					margin:   0 !important;
+				}
+			}
+		}
+	}
+	
+	/* Footer links */
+	tp-yt-app-drawer #footer{
+		padding: 0 0 1em !important;
+		flex: 1;
+		
+		#guide-links-primary:-moz-only-whitespace{
+			display: none !important;
+		}
+		#guide-links-secondary:not(:empty){
+			padding-top: 0 !important;
+			& > a:any-link{
+				margin: 0 0 0 -1px !important;
+				padding: 0 4px !important;
+			}
+		}
+	}
 
 	/* Improve contrast of playback progress bars */
 	.ytp-cairo-refresh-signature-moments .ytp-play-progress,
@@ -700,16 +849,6 @@ and    not (-moz-bool-pref: "layout.css.control-characters.visible"){
 	ytd-thumbnail-overlay-resume-playback-renderer{
 		background: light-dark(#ccc6c6, #534b4b) !important;
 		color-scheme: light dark;
-	}
-	
-	/* Reorder sidebar sections */
-	#sections{
-		display: grid;
-		grid-template-columns: 1fr;
-		& > ytd-guide-section-renderer{
-			&:has(ytd-guide-entry-renderer > a[title="Home"    i]){ order: -2; }
-			&:has(ytd-guide-entry-renderer > a[title="History" i]){ order: -1; }
-		}
 	}
 	
 	/* Prefer solid-coloured progress bars */
