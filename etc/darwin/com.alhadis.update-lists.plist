@@ -1,0 +1,19 @@
+{
+	// Schedule an update every December 31st at 11:30 PM
+	Label = com.alhadis.update-lists;
+	UserName = Alhadis;
+	RunAtLoad = NO;
+	EnableGlobbing = YES;
+	StartCalendarInterval = {
+		Month  = 12;
+		Day    = 31;
+		Hour   = 23;
+		Minute = 45;
+	};
+	StandardOutPath   = /tmp/update-lists.out.log;
+	StandardErrorPath = /tmp/update-lists.err.log;
+	ProgramArguments  = (/bin/sh, -lc,
+		". ~/.files/.profile >/dev/null 2>&1
+		exec ~/.files/etc/darwin/update-lists.sh"
+	);
+}

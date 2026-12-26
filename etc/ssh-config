@@ -6,6 +6,13 @@ Host *
 Host 10.0.0.*
 	IdentityFile ~/.ssh/local
 
+Host aztec.ziggurat
+	PreferredAuthentications publickey
+	BatchMode yes
+	ConnectTimeout 5
+	Hostname 10.0.0.65
+	User Alhadis
+
 Host github.com *.github.com
 	IdentityFile ~/.ssh/github
 	Compression yes

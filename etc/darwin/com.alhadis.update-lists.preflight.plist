@@ -1,0 +1,19 @@
+{
+	// Remind me to turn my OpenBSD laptop on before launchd runs `com.alhadis.update-lists`
+	Label = com.alhadis.update-lists.preflight;
+	UserName = Alhadis;
+	RunAtLoad = NO;
+	EnableGlobbing = YES;
+	StartCalendarInterval = {
+		Month  = 12;
+		Day    = 31;
+		Hour   = 23;
+		Minute = 30;
+	};
+	StandardOutPath   = /tmp/update-lists.out.log;
+	StandardErrorPath = /tmp/update-lists.err.log;
+	ProgramArguments  = (/bin/sh, -lc,
+		". ~/.files/.profile >/dev/null 2>&1
+		exec ~/.files/etc/darwin/update-lists.sh --preflight"
+	);
+}
