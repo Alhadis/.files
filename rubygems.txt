@@ -1,0 +1,1101 @@
+abbrev (0.1.2)
+    Author: Akinori MUSHA
+    Homepage: https://github.com/ruby/abbrev
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Calculates a set of unique abbreviations for a given set of strings
+
+addressable (2.9.0, 2.8.7)
+    Author: Bob Aman
+    Homepage: https://github.com/sporkmonger/addressable
+    License: Apache-2.0
+    Installed at (2.9.0): /usr/local/lib/ruby/gems/3.3.0
+                 (2.8.7): /usr/local/lib/ruby/gems/3.3.0
+
+    URI Implementation
+
+aes_key_wrap (1.1.0)
+    Author: Tom Dalling
+    Homepage: https://github.com/tomdalling/aes_key_wrap
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    A Ruby implementation of AES Key Wrap, a.k.a RFC 3394, a.k.a NIST
+    Key Wrap.
+
+base64 (0.3.0, 0.2.0)
+    Author: Yusuke Endoh
+    Homepage: https://github.com/ruby/base64
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (0.3.0): /usr/local/lib/ruby/gems/3.3.0
+                 (0.2.0, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Support for encoding and decoding binary data using a Base64
+    representation.
+
+benchmark (0.3.0)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/benchmark
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    a performance benchmarking library
+
+bigdecimal (3.2.2, 3.1.5)
+    Authors: Kenta Murata, Zachary Scott, Shigeo Kobayashi
+    Homepage: https://github.com/ruby/bigdecimal
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (3.2.2): /usr/local/lib/ruby/gems/3.3.0
+                 (3.1.5, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Arbitrary-precision decimal floating-point number library.
+
+bundler (2.5.18)
+    Authors: André Arko, Samuel Giddins, Colby Swandale, Hiroshi
+    Shibata, David Rodríguez, Grey Baker, Stephanie Morillo, Chris
+    Morris, James Wen, Tim Moore, André Medeiros, Jessica Lynn Suttles,
+    Terence Lee, Carl Lerche, Yehuda Katz
+    Homepage: https://bundler.io
+    License: MIT
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    The best way to manage your application's dependencies
+
+byebug (13.0.0, 12.0.0)
+    Authors: David Rodriguez, Kent Sibilev, Mark Moseley
+    Homepage: https://github.com/deivid-rodriguez/byebug
+    License: BSD-2-Clause
+    Installed at (13.0.0): /usr/local/lib/ruby/gems/3.3.0
+                 (12.0.0): /usr/local/lib/ruby/gems/3.3.0
+
+    Ruby fast debugger - base + CLI
+
+CFPropertyList (3.0.7)
+    Author: Christian Kruse
+    Homepage: https://github.com/ckruse/CFPropertyList
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Read, write and manipulate both binary and XML property lists as
+    defined by apple
+
+cgi (0.5.1, 0.5.0, 0.4.2, 0.4.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/cgi
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (0.5.1): /usr/local/lib/ruby/gems/3.3.0
+                 (0.5.0): /usr/local/lib/ruby/gems/3.3.0
+                 (0.4.2): /usr/local/lib/ruby/gems/3.3.0
+                 (0.4.1, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Support for the Common Gateway Interface protocol.
+
+charlock_holmes (0.7.9)
+    Authors: Brian Lopez, Vicent Martí
+    Homepage: https://github.com/brianmario/charlock_holmes
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Character encoding detection, brought to you by ICU
+
+coderay (1.1.3)
+    Author: Kornelius Kalnbach
+    Homepage: http://coderay.rubychan.de
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Fast syntax highlighting for selected languages.
+
+csv (3.3.5, 3.2.8)
+    Authors: James Edward Gray II, Kouhei Sutou
+    Homepage: https://github.com/ruby/csv
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (3.3.5): /usr/local/lib/ruby/gems/3.3.0
+                 (3.2.8, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    CSV Reading and Writing
+
+date (3.3.4)
+    Author: Tadayoshi Funaba
+    Homepage: https://github.com/ruby/date
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    A subclass of Object includes Comparable module for handling dates.
+
+debug (1.9.1)
+    Author: Koichi Sasada
+    Homepage: https://github.com/ruby/debug
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Debugging functionality for Ruby
+
+delegate (0.3.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/delegate
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides three abilities to delegate method calls to an object.
+
+did_you_mean (1.6.3)
+    Author: Yuki Nishijima
+    Homepage: https://github.com/ruby/did_you_mean
+    License: MIT
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    "Did you mean?" experience in Ruby
+
+diff-lcs (1.6.2)
+    Author: Austin Ziegler
+    Homepage: https://github.com/halostatue/diff-lcs
+    Licenses: MIT, Artistic-1.0-Perl, GPL-2.0-or-later
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Diff::LCS computes the difference between two Enumerable sequences
+    using the McIlroy-Hunt longest common subsequence (LCS) algorithm
+
+digest (3.1.1)
+    Author: Akinori MUSHA
+    Homepage: https://github.com/ruby/digest
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides a framework for message digest libraries.
+
+dotenv (3.2.0, 3.1.7, 3.1.2)
+    Author: Brandon Keepers
+    Homepage: https://github.com/bkeepers/dotenv
+    License: MIT
+    Installed at (3.2.0): /usr/local/lib/ruby/gems/3.3.0
+                 (3.1.7): /usr/local/lib/ruby/gems/3.3.0
+                 (3.1.2): /usr/local/lib/ruby/gems/3.3.0
+
+    Loads environment variables from `.env`.
+
+drb (2.2.0)
+    Author: Masatoshi SEKI
+    Homepage: https://github.com/ruby/drb
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Distributed object system for Ruby
+
+english (0.8.0)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/English
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Require 'English.rb' to reference global variables with less cryptic
+    names.
+
+erb (4.0.3)
+    Authors: Masatoshi SEKI, Takashi Kokubun
+    Homepage: https://github.com/ruby/erb
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    An easy to use but powerful templating system for Ruby.
+
+error_highlight (0.6.0)
+    Author: Yusuke Endoh
+    Homepage: https://github.com/ruby/error_highlight
+    License: MIT
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Shows a one-line code snippet with an underline in the error
+    backtrace
+
+etc (1.4.3)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/etc
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides access to information typically stored in UNIX /etc
+    directory.
+
+faraday (2.14.2, 2.12.2, 2.10.1)
+    Authors: @technoweenie, @iMacTia, @olleolleolle
+    Homepage: https://lostisland.github.io/faraday
+    License: MIT
+    Installed at (2.14.2): /usr/local/lib/ruby/gems/3.3.0
+                 (2.12.2): /usr/local/lib/ruby/gems/3.3.0
+                 (2.10.1): /usr/local/lib/ruby/gems/3.3.0
+
+    HTTP/REST API client library.
+
+faraday-net_http (3.4.2, 3.4.0, 3.1.1)
+    Author: Jan van der Pas
+    Homepage: https://github.com/lostisland/faraday-net_http
+    License: MIT
+    Installed at (3.4.2): /usr/local/lib/ruby/gems/3.3.0
+                 (3.4.0): /usr/local/lib/ruby/gems/3.3.0
+                 (3.1.1): /usr/local/lib/ruby/gems/3.3.0
+
+    Faraday adapter for Net::HTTP
+
+fcntl (1.1.0)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/fcntl
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Loads constants defined in the OS fcntl.h C header file
+
+fiddle (1.1.2)
+    Authors: Aaron Patterson, SHIBATA Hiroshi
+    Homepage: https://github.com/ruby/fiddle
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    A libffi wrapper for Ruby.
+
+fileutils (1.7.3, 1.7.2)
+    Author: Minero Aoki
+    Homepage: https://github.com/ruby/fileutils
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (1.7.3): /usr/local/lib/ruby/gems/3.3.0
+                 (1.7.2, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Several file utility methods for copying, moving, removing, etc.
+
+find (0.2.0)
+    Author: Kazuki Tsujimoto
+    Homepage: https://github.com/ruby/find
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    This module supports top-down traversal of a set of file paths.
+
+forwardable (1.3.3)
+    Author: Keiju ISHITSUKA
+    Homepage: https://github.com/ruby/forwardable
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides delegation of specified methods to a designated object.
+
+getoptlong (0.2.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/getoptlong
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    GetoptLong for Ruby
+
+github-linguist (9.0.0)
+    Author: GitHub
+    Homepage: https://github.com/github-linguist/linguist
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    GitHub Language detection
+
+google-protobuf (4.31.1)
+    Platform: x86_64-darwin
+    Author: Protobuf Authors
+    Homepage: https://developers.google.com/protocol-buffers
+    License: BSD-3-Clause
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Protocol Buffers
+
+io-console (0.8.2, 0.7.1)
+    Author: Nobu Nakada
+    Homepage: https://github.com/ruby/io-console
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (0.8.2): /usr/local/lib/ruby/gems/3.3.0
+                 (0.7.1, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Console interface
+
+io-nonblock (0.3.0)
+    Author: Nobu Nakada
+    Homepage: https://github.com/ruby/io-nonblock
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Enables non-blocking mode with IO class
+
+io-wait (0.3.1)
+    Authors: Nobu Nakada, Charles Oliver Nutter
+    Homepage: https://github.com/ruby/io-wait
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Waits until IO is readable or writable without blocking.
+
+ipaddr (1.2.6)
+    Authors: Akinori MUSHA, Hajimu UMEMOTO
+    Homepage: https://github.com/ruby/ipaddr
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    A class to manipulate an IP address in ruby
+
+irb (1.13.1)
+    Authors: aycabta, Keiju ISHITSUKA
+    Homepage: https://github.com/ruby/irb
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Interactive Ruby command-line tool for REPL (Read Eval Print Loop).
+
+json (2.19.5, 2.10.2, 2.7.1)
+    Author: Florian Frank
+    Homepage: https://github.com/ruby/json
+    License: Ruby
+    Installed at (2.19.5): /usr/local/lib/ruby/gems/3.3.0
+                 (2.10.2): /usr/local/lib/ruby/gems/3.3.0
+                 (2.7.1, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    JSON Implementation for Ruby
+
+keyed_archive (1.1.0)
+    Author: Paul Young
+    Homepage: https://github.com/paulyoung/keyed_archive
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    A Ruby gem for working with files produced by NSKeyedArchiver.
+
+licensed (5.1.0, 4.5.0)
+    Author: GitHub
+    Homepage: https://github.com/github/licensed
+    License: MIT
+    Installed at (5.1.0): /usr/local/lib/ruby/gems/3.3.0
+                 (4.5.0): /usr/local/lib/ruby/gems/3.3.0
+
+    Extract and validate the licenses of dependencies.
+
+licensee (9.20.0, 9.18.0, 9.17.1)
+    Author: Ben Balter
+    Homepage: https://github.com/licensee/licensee
+    License: MIT
+    Installed at (9.20.0): /usr/local/lib/ruby/gems/3.3.0
+                 (9.18.0): /usr/local/lib/ruby/gems/3.3.0
+                 (9.17.1): /usr/local/lib/ruby/gems/3.3.0
+
+    A Ruby Gem to detect open source project licenses
+
+logger (1.7.0, 1.6.0)
+    Authors: Naotoshi Seo, SHIBATA Hiroshi
+    Homepage: https://github.com/ruby/logger
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (1.7.0): /usr/local/lib/ruby/gems/3.3.0
+                 (1.6.0, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides a simple logging utility for outputting messages.
+
+matrix (0.4.2)
+    Author: Marc-Andre Lafortune
+    Homepage: https://github.com/ruby/matrix
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    An implementation of Matrix and Vector classes.
+
+method_source (1.1.0)
+    Author: John Mair (banisterfiend)
+    Homepage: http://banisterfiend.wordpress.com
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    retrieve the sourcecode for a method
+
+mime-types (3.5.2)
+    Author: Austin Ziegler
+    Homepage: https://github.com/mime-types/ruby-mime-types/
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    The mime-types library provides a library and registry for
+    information about MIME content type definitions
+
+mime-types-data (3.2024.0305)
+    Author: Austin Ziegler
+    Homepage: https://github.com/mime-types/mime-types-data/
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    mime-types-data provides a registry for information about MIME media
+    type definitions
+
+mini_mime (1.1.5)
+    Author: Sam Saffron
+    Homepage: https://github.com/discourse/mini_mime
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    A minimal mime type library
+
+minitest (5.27.0, 5.25.5, 5.20.0)
+    Author: Ryan Davis
+    Homepage: https://minite.st/
+    License: MIT
+    Installed at (5.27.0): /usr/local/lib/ruby/gems/3.3.0
+                 (5.25.5): /usr/local/lib/ruby/gems/3.3.0
+                 (5.20.0): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    minitest provides a complete suite of testing facilities supporting
+    TDD, BDD, mocking, and benchmarking
+
+mocha (2.8.2, 2.7.1)
+    Author: James Mead
+    Homepage: https://mocha.jamesmead.org
+    Licenses: MIT, BSD-2-Clause
+    Installed at (2.8.2): /usr/local/lib/ruby/gems/3.3.0
+                 (2.7.1): /usr/local/lib/ruby/gems/3.3.0
+
+    Mocking and stubbing library
+
+mutex_m (0.2.0)
+    Author: Keiju ISHITSUKA
+    Homepage: https://github.com/ruby/mutex_m
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Mixin to extend objects to be handled like a Mutex.
+
+net-ftp (0.3.4)
+    Author: Shugo Maeda
+    Homepage: https://github.com/ruby/net-ftp
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Support for the File Transfer Protocol.
+
+net-http (0.9.1, 0.6.0, 0.4.1)
+    Author: NARUSE, Yui
+    Homepage: https://github.com/ruby/net-http
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (0.9.1): /usr/local/lib/ruby/gems/3.3.0
+                 (0.6.0): /usr/local/lib/ruby/gems/3.3.0
+                 (0.4.1, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    HTTP client api for Ruby.
+
+net-imap (0.4.9.1)
+    Authors: Shugo Maeda, nicholas a. evans
+    Homepage: https://github.com/ruby/net-imap
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Ruby client api for Internet Message Access Protocol
+
+net-pop (0.1.2)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/net-pop
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Ruby client library for POP3.
+
+net-protocol (0.2.2)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/net-protocol
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    The abstract interface for net-* client.
+
+net-smtp (0.4.0.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/net-smtp
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Simple Mail Transfer Protocol client library for Ruby.
+
+nkf (0.2.0, 0.1.3)
+    Authors: NARUSE Yui, Charles Oliver Nutter
+    Homepage: https://github.com/ruby/nkf
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (0.2.0): /usr/local/lib/ruby/gems/3.3.0
+                 (0.1.3, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Ruby extension for Network Kanji Filter
+
+nokogiri (1.19.3, 1.18.8, 1.18.7, 1.16.7)
+    Platforms:
+        1.16.7: x86_64-darwin
+        1.18.7: x86_64-darwin
+        1.18.8: x86_64-darwin
+        1.19.3: x86_64-darwin
+    Authors: Mike Dalessio, Aaron Patterson, Yoko Harada, Akinori MUSHA,
+    John Shahid, Karol Bucek, Sam Ruby, Craig Barnes, Stephen Checkoway,
+    Lars Kanis, Sergio Arbeo, Timothy Elliott, Nobuyoshi Nakada
+    Homepage: https://nokogiri.org
+    License: MIT
+    Installed at (1.19.3): /usr/local/lib/ruby/gems/3.3.0
+                 (1.18.8): /usr/local/lib/ruby/gems/3.3.0
+                 (1.18.7): /usr/local/lib/ruby/gems/3.3.0
+                 (1.16.7): /usr/local/lib/ruby/gems/3.3.0
+
+    Nokogiri (鋸) makes it easy and painless to work with XML and HTML
+    from Ruby.
+
+observer (0.1.2)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/observer
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Implementation of the Observer object-oriented design pattern.
+
+octokit (10.0.0, 9.2.0, 9.1.0)
+    Authors: Wynn Netherland, Erik Michaels-Ober, Clint Shryock
+    Homepage: https://github.com/octokit/octokit.rb
+    License: MIT
+    Installed at (10.0.0): /usr/local/lib/ruby/gems/3.3.0
+                 (9.2.0): /usr/local/lib/ruby/gems/3.3.0
+                 (9.1.0): /usr/local/lib/ruby/gems/3.3.0
+
+    Ruby toolkit for working with the GitHub API
+
+open-uri (0.4.1)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/open-uri
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    An easy-to-use wrapper for Net::HTTP, Net::HTTPS and Net::FTP.
+
+open3 (0.2.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/open3
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Popen, but with stderr, too
+
+openssl (3.3.0, 3.2.0)
+    Authors: Martin Bosslet, SHIBATA Hiroshi, Zachary Scott, Kazuki
+    Yamaguchi
+    Homepage: https://github.com/ruby/openssl
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (3.3.0): /usr/local/lib/ruby/gems/3.3.0
+                 (3.2.0, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    SSL/TLS and general-purpose cryptography for Ruby
+
+optparse (0.4.0)
+    Author: Nobu Nakada
+    Homepage: https://github.com/ruby/optparse
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    OptionParser is a class for command-line option analysis.
+
+ostruct (0.6.3, 0.6.0)
+    Author: Marc-Andre Lafortune
+    Homepage: https://github.com/ruby/ostruct
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (0.6.3): /usr/local/lib/ruby/gems/3.3.0
+                 (0.6.0, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Class to build custom data structures, similar to a Hash.
+
+parallel (1.28.0, 1.26.3)
+    Author: Michael Grosser
+    Homepage: https://github.com/grosser/parallel
+    License: MIT
+    Installed at (1.28.0): /usr/local/lib/ruby/gems/3.3.0
+                 (1.26.3): /usr/local/lib/ruby/gems/3.3.0
+
+    Run any kind of code in parallel processes
+
+pathname (0.3.0)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/pathname
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Representation of the name of a file or directory on the filesystem
+
+pathname-common_prefix (0.0.2)
+    Author: KITAITI Makoto
+    Homepage: https://gitlab.com/KitaitiMakoto/pathname-common_prefix
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Calculate prefix commont to some pathnames
+
+plist (3.7.2)
+    Authors: Ben Bleything, Patrick May
+    Homepage: https://github.com/patsplat/plist
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    All-purpose Property List manipulation library
+
+power_assert (2.0.3)
+    Author: Kazuki Tsujimoto
+    Homepage: https://github.com/ruby/power_assert
+    Licenses: BSD-2-Clause, Ruby
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Power Assert for Ruby
+
+pp (0.5.0)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/pp
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides a PrettyPrinter for Ruby objects
+
+prettyprint (0.2.0)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/prettyprint
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Implements a pretty printing algorithm for readable structure.
+
+prime (0.1.2)
+    Author: Marc-Andre Lafortune
+    Homepage: https://github.com/ruby/prime
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Prime numbers and factorization library.
+
+prism (0.19.0)
+    Author: Shopify
+    Homepage: https://github.com/ruby/prism
+    License: MIT
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Prism Ruby parser
+
+pry (0.16.0, 0.15.2)
+    Authors: John Mair (banisterfiend), Conrad Irwin, Ryan Fitzgerald,
+    Kyrylo Silin
+    Homepage: http://pry.github.io
+    License: MIT
+    Installed at (0.16.0): /usr/local/lib/ruby/gems/3.3.0
+                 (0.15.2): /usr/local/lib/ruby/gems/3.3.0
+
+    A runtime developer console and IRB alternative with powerful
+    introspection capabilities.
+
+pstore (0.1.3)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/pstore
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Transactional File Storage for Ruby Objects
+
+psych (5.1.2)
+    Authors: Aaron Patterson, SHIBATA Hiroshi, Charles Oliver Nutter
+    Homepage: https://github.com/ruby/psych
+    License: MIT
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Psych is a YAML parser and emitter
+
+public_suffix (7.0.5, 6.0.1)
+    Author: Simone Carletti
+    Homepage: https://simonecarletti.com/code/publicsuffix-ruby
+    License: MIT
+    Installed at (7.0.5): /usr/local/lib/ruby/gems/3.3.0
+                 (6.0.1): /usr/local/lib/ruby/gems/3.3.0
+
+    Domain name parser based on the Public Suffix List.
+
+racc (1.8.1, 1.7.3)
+    Authors: Minero Aoki, Aaron Patterson
+    Homepage: https://github.com/ruby/racc
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (1.8.1): /usr/local/lib/ruby/gems/3.3.0
+                 (1.7.3): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Racc is an LALR(1) parser generator
+
+rake (13.4.2, 13.3.0, 13.2.1, 13.1.0)
+    Authors: Hiroshi SHIBATA, Eric Hodel, Jim Weirich
+    Homepage: https://github.com/ruby/rake
+    License: MIT
+    Installed at (13.4.2): /usr/local/lib/ruby/gems/3.3.0
+                 (13.3.0): /usr/local/lib/ruby/gems/3.3.0
+                 (13.2.1): /usr/local/lib/ruby/gems/3.3.0
+                 (13.1.0): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Rake is a Make-like program implemented in Ruby
+
+rake-compiler (0.9.9)
+    Authors: Kouhei Sutou, Luis Lavena
+    Homepage: https://github.com/rake-compiler/rake-compiler
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Rake-based Ruby Extension (C, Java) task generator.
+
+rbs (3.4.0)
+    Author: Soutaro Matsumoto
+    Homepage: https://github.com/ruby/rbs
+    Licenses: BSD-2-Clause, Ruby
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Type signature for Ruby.
+
+rdoc (6.6.3.1)
+    Authors: Eric Hodel, Dave Thomas, Phil Hagelberg, Tony Strauss,
+    Zachary Scott, Hiroshi SHIBATA, ITOYANAGI Sakura
+    Homepage: https://ruby.github.io/rdoc
+    License: Ruby
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    RDoc produces HTML and command-line documentation for Ruby projects
+
+readline (0.0.4)
+    Author: aycabta
+    Homepage: https://github.com/ruby/readline
+    License: Ruby
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Loader for "readline".
+
+reline (0.6.3, 0.5.7)
+    Author: aycabta
+    Homepage: https://github.com/ruby/reline
+    License: Ruby
+    Installed at (0.6.3): /usr/local/lib/ruby/gems/3.3.0
+                 (0.5.7, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Alternative GNU Readline or Editline implementation by pure Ruby.
+
+resolv (0.3.0)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/resolv
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Thread-aware DNS resolver library in Ruby.
+
+resolv-replace (0.1.1)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/resolv-replace
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Replace Socket DNS with Resolv.
+
+reverse_markdown (3.0.2, 2.1.1)
+    Author: Johannes Opper
+    Homepage: http://github.com/xijo/reverse_markdown
+    License: WTFPL
+    Installed at (3.0.2): /usr/local/lib/ruby/gems/3.3.0
+                 (2.1.1): /usr/local/lib/ruby/gems/3.3.0
+
+    Convert html code into markdown.
+
+rexml (3.4.1, 3.3.6)
+    Author: Kouhei Sutou
+    Homepage: https://github.com/ruby/rexml
+    License: BSD-2-Clause
+    Installed at (3.4.1): /usr/local/lib/ruby/gems/3.3.0
+                 (3.3.6): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    An XML toolkit for Ruby
+
+rinda (0.2.0)
+    Author: Masatoshi SEKI
+    Homepage: https://github.com/ruby/rinda
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    The Linda distributed computing paradigm in Ruby.
+
+rspec (3.13.1)
+    Authors: Steven Baker, David Chelimsky, Myron Marston
+    Homepage: https://rspec.info
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    rspec-3.13.1
+
+rspec-core (3.13.4)
+    Authors: Steven Baker, David Chelimsky, Chad Humphries, Myron
+    Marston
+    Homepage: https://rspec.info
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    rspec-core-3.13.4
+
+rspec-expectations (3.13.5)
+    Authors: Steven Baker, David Chelimsky, Myron Marston
+    Homepage: https://rspec.info
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    rspec-expectations-3.13.5
+
+rspec-mocks (3.13.5)
+    Authors: Steven Baker, David Chelimsky, Myron Marston
+    Homepage: https://rspec.info
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    rspec-mocks-3.13.5
+
+rspec-support (3.13.4)
+    Authors: David Chelimsky, Myron Marson, Jon Rowe, Sam Phippen,
+    Xaviery Shay, Bradley Schaefer
+    Homepage: https://rspec.info
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    rspec-support-3.13.4
+
+rss (0.3.1)
+    Author: Kouhei Sutou
+    Homepage: https://github.com/ruby/rss
+    License: BSD-2-Clause
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Family of libraries that support various formats of XML "feeds".
+
+ruby-xxHash (0.4.0.2)
+    Author: Justin W Smith
+    Homepage: https://github.com/justinwsmith/ruby-xxhash
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    A pure Ruby implementation of xxhash.
+
+ruby2_keywords (0.0.5)
+    Author: Nobuyoshi Nakada
+    Homepage: https://github.com/ruby/ruby2_keywords
+    Licenses: Ruby, BSD-2-Clause
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Shim library for Module#ruby2_keywords
+
+rugged (1.9.0, 1.7.2)
+    Authors: Scott Chacon, Vicent Marti
+    Homepage: https://github.com/libgit2/rugged
+    License: MIT
+    Installed at (1.9.0): /usr/local/lib/ruby/gems/3.3.0
+                 (1.7.2): /usr/local/lib/ruby/gems/3.3.0
+
+    Rugged is a Ruby binding to the libgit2 linkable library
+
+sawyer (0.9.3, 0.9.2)
+    Authors: Rick Olson, Wynn Netherland
+    Homepage: https://github.com/lostisland/sawyer
+    License: MIT
+    Installed at (0.9.3): /usr/local/lib/ruby/gems/3.3.0
+                 (0.9.2): /usr/local/lib/ruby/gems/3.3.0
+
+    Secret User Agent of HTTP
+
+securerandom (0.3.1)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/securerandom
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Interface for secure random number generator.
+
+set (1.1.0)
+    Author: Akinori MUSHA
+    Homepage: https://github.com/ruby/set
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides a class to deal with collections of unordered, unique
+    values
+
+shellwords (0.2.0)
+    Author: Akinori MUSHA
+    Homepage: https://github.com/ruby/shellwords
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Manipulates strings with word parsing rules of UNIX Bourne shell.
+
+singleton (0.2.0)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/singleton
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    The Singleton module implements the Singleton pattern.
+
+sqlite3 (2.7.0)
+    Platform: x86_64-darwin
+    Authors: Jamis Buck, Luis Lavena, Aaron Patterson, Mike Dalessio
+    Homepage: https://github.com/sparklemotion/sqlite3-ruby
+    License: BSD-3-Clause
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Ruby library to interface with the SQLite3 database engine
+    (http://www.sqlite.org).
+
+stringio (3.1.1)
+    Authors: Nobu Nakada, Charles Oliver Nutter
+    Homepage: https://github.com/ruby/stringio
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Pseudo IO on String
+
+strscan (3.0.9)
+    Authors: Minero Aoki, Sutou Kouhei, Charles Oliver Nutter
+    Homepage: https://github.com/ruby/strscan
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Provides lexical scanning operations on a String.
+
+syntax_suggest (2.0.0)
+    Author: schneems
+    Homepage: https://github.com/ruby/syntax_suggest.git
+    License: MIT
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Find syntax errors in your source in a snap
+
+syslog (0.1.2)
+    Author: Akinori MUSHA
+    Homepage: https://github.com/ruby/syslog
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Ruby interface for the POSIX system logging facility.
+
+tempfile (0.2.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/tempfile
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    A utility class for managing temporary files.
+
+test-unit (3.6.1)
+    Authors: Kouhei Sutou, Haruka Yoshihara
+    Homepage: http://test-unit.github.io/
+    Licenses: Ruby, BSDL, PSFL
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    An xUnit family unit testing framework for Ruby.
+
+thor (1.5.0, 1.3.2, 1.3.1)
+    Authors: Yehuda Katz, José Valim
+    Homepage: https://github.com/rails/thor
+    License: MIT
+    Installed at (1.5.0): /usr/local/lib/ruby/gems/3.3.0
+                 (1.3.2): /usr/local/lib/ruby/gems/3.3.0
+                 (1.3.1): /usr/local/lib/ruby/gems/3.3.0
+
+    Thor is a toolkit for building powerful command-line interfaces.
+
+time (0.3.0)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/time
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Extends the Time class with methods for parsing and conversion.
+
+timeout (0.4.1)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/timeout
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Auto-terminate potentially long-running operations in Ruby.
+
+tmpdir (0.2.0)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/tmpdir
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Extends the Dir class to manage the OS temporary file path.
+
+tomlrb (2.0.4, 2.0.3)
+    Author: Francois Bernier
+    Homepage: https://github.com/fbernier/tomlrb
+    License: MIT
+    Installed at (2.0.4): /usr/local/lib/ruby/gems/3.3.0
+                 (2.0.3): /usr/local/lib/ruby/gems/3.3.0
+
+    A racc based toml parser
+
+tsort (0.2.0)
+    Author: Tanaka Akira
+    Homepage: https://github.com/ruby/tsort
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Topological sorting using Tarjan's algorithm
+
+typeprof (0.21.9)
+    Author: Yusuke Endoh
+    Homepage: https://github.com/ruby/typeprof
+    License: MIT
+    Installed at: /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    TypeProf is a type analysis tool for Ruby code based on abstract
+    interpretation
+
+un (0.3.0)
+    Author: WATANABE Hirofumi
+    Homepage: https://github.com/ruby/un
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Utilities to replace common UNIX commands
+
+uri (1.1.1, 1.0.3, 0.13.1)
+    Author: Akira Yamada
+    Homepage: https://github.com/ruby/uri
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (1.1.1): /usr/local/lib/ruby/gems/3.3.0
+                 (1.0.3): /usr/local/lib/ruby/gems/3.3.0
+                 (0.13.1, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    URI is a module providing classes to handle Uniform Resource
+    Identifiers
+
+weakref (0.1.3)
+    Author: Yukihiro Matsumoto
+    Homepage: https://github.com/ruby/weakref
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    Allows a referenced object to be garbage-collected.
+
+yajl-ruby (1.4.3)
+    Authors: Brian Lopez, Lloyd Hilaiel
+    Homepage: https://github.com/brianmario/yajl-ruby
+    License: MIT
+    Installed at: /usr/local/lib/ruby/gems/3.3.0
+
+    Ruby C bindings to the excellent Yajl JSON stream-based parser
+    library.
+
+yaml (0.3.0)
+    Authors: Aaron Patterson, SHIBATA Hiroshi
+    Homepage: https://github.com/ruby/yaml
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+
+    YAML Ain't Markup Language
+
+zlib (3.1.1, 1.1.0)
+    Authors: Yukihiro Matsumoto, UENO Katsuhiro
+    Homepage: https://github.com/ruby/zlib
+    Licenses: Ruby, BSD-2-Clause
+    Installed at (3.1.1, default): /usr/local/Cellar/ruby/3.3.5/lib/ruby/gems/3.3.0
+                 (1.1.0, default): /usr/local/lib/ruby/gems/3.3.0
+
+    Ruby interface for the zlib compression/decompression library

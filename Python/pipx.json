@@ -1,0 +1,630 @@
+{
+		"pipx_spec_version": "0.1",
+		"venvs": {
+				"id2xml": {
+						"metadata": {
+								"injected_packages": {},
+								"main_package": {
+										"app_paths": [
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/id2xml/bin/id2xml",
+														"__type__": "Path"
+												}
+										],
+										"app_paths_of_dependencies": {
+												"charset-normalizer": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/id2xml/bin/normalizer",
+																"__type__": "Path"
+														}
+												],
+												"google-i18n-address": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/id2xml/bin/update-validation-files",
+																"__type__": "Path"
+														}
+												],
+												"idna": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/id2xml/bin/idna",
+																"__type__": "Path"
+														}
+												],
+												"natsort": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/id2xml/bin/natsort",
+																"__type__": "Path"
+														}
+												],
+												"xml2rfc": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/id2xml/bin/xml2rfc",
+																"__type__": "Path"
+														}
+												]
+										},
+										"apps": [
+												"id2xml"
+										],
+										"apps_of_dependencies": [
+												"xml2rfc",
+												"update-validation-files",
+												"normalizer",
+												"idna",
+												"natsort"
+										],
+										"include_apps": true,
+										"include_dependencies": false,
+										"man_pages": [],
+										"man_pages_of_dependencies": [],
+										"man_paths": [],
+										"man_paths_of_dependencies": {},
+										"package": "id2xml",
+										"package_or_url": "id2xml",
+										"package_version": "1.6.0",
+										"pinned": false,
+										"pip_args": [],
+										"suffix": ""
+								},
+								"pipx_metadata_version": "0.5",
+								"python_version": "Python 3.12.6",
+								"source_interpreter": {
+										"__Path__": "/usr/local/opt/python@3.12/libexec/bin/python",
+										"__type__": "Path"
+								},
+								"venv_args": []
+						}
+				},
+				"maigret": {
+						"metadata": {
+								"injected_packages": {},
+								"main_package": {
+										"app_paths": [
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/maigret",
+														"__type__": "Path"
+												},
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/update_sitesmd",
+														"__type__": "Path"
+												}
+										],
+										"app_paths_of_dependencies": {
+												"cffi": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/cffi-gen-src",
+																"__type__": "Path"
+														}
+												],
+												"charset-normalizer": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/normalizer",
+																"__type__": "Path"
+														}
+												],
+												"curl-cffi": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/curl-cffi",
+																"__type__": "Path"
+														}
+												],
+												"flask": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/flask",
+																"__type__": "Path"
+														}
+												],
+												"idna": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/idna",
+																"__type__": "Path"
+														}
+												],
+												"ipython": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/ipython",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/ipython3",
+																"__type__": "Path"
+														}
+												],
+												"pygments": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/pygmentize",
+																"__type__": "Path"
+														}
+												],
+												"socid-extractor": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/bin/socid_extractor",
+																"__type__": "Path"
+														}
+												]
+										},
+										"apps": [
+												"maigret",
+												"update_sitesmd"
+										],
+										"apps_of_dependencies": [
+												"cffi-gen-src",
+												"idna",
+												"curl-cffi",
+												"flask",
+												"ipython",
+												"ipython3",
+												"pygmentize",
+												"normalizer",
+												"socid_extractor"
+										],
+										"include_apps": true,
+										"include_dependencies": false,
+										"man_pages": [],
+										"man_pages_of_dependencies": [
+												"man1/ipython.1"
+										],
+										"man_paths": [],
+										"man_paths_of_dependencies": {
+												"ipython": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/maigret/share/man/man1/ipython.1",
+																"__type__": "Path"
+														}
+												]
+										},
+										"package": "maigret",
+										"package_or_url": "maigret",
+										"package_version": "0.6.5",
+										"pinned": false,
+										"pip_args": [],
+										"suffix": ""
+								},
+								"pipx_metadata_version": "0.5",
+								"python_version": "Python 3.12.6",
+								"source_interpreter": {
+										"__Path__": "/usr/local/opt/python@3.12/libexec/bin/python",
+										"__type__": "Path"
+								},
+								"venv_args": []
+						}
+				},
+				"pyglossary": {
+						"metadata": {
+								"injected_packages": {},
+								"main_package": {
+										"app_paths": [
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/pyglossary/bin/pyglossary",
+														"__type__": "Path"
+												},
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/pyglossary/bin/pyglossary-diff",
+														"__type__": "Path"
+												},
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/pyglossary/bin/pyglossary-view",
+														"__type__": "Path"
+												}
+										],
+										"app_paths_of_dependencies": {},
+										"apps": [
+												"pyglossary",
+												"pyglossary-diff",
+												"pyglossary-view"
+										],
+										"apps_of_dependencies": [],
+										"include_apps": true,
+										"include_dependencies": false,
+										"man_pages": [],
+										"man_pages_of_dependencies": [],
+										"man_paths": [],
+										"man_paths_of_dependencies": {},
+										"package": "pyglossary",
+										"package_or_url": "pyglossary",
+										"package_version": "5.4.2",
+										"pinned": false,
+										"pip_args": [],
+										"suffix": ""
+								},
+								"pipx_metadata_version": "0.5",
+								"python_version": "Python 3.12.6",
+								"source_interpreter": {
+										"__Path__": "/usr/local/opt/python@3.12/libexec/bin/python",
+										"__type__": "Path"
+								},
+								"venv_args": []
+						}
+				},
+				"pygments": {
+						"metadata": {
+								"injected_packages": {},
+								"main_package": {
+										"app_paths": [
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/pygments/bin/pygmentize",
+														"__type__": "Path"
+												}
+										],
+										"app_paths_of_dependencies": {},
+										"apps": [
+												"pygmentize"
+										],
+										"apps_of_dependencies": [],
+										"include_apps": true,
+										"include_dependencies": false,
+										"man_pages": [],
+										"man_pages_of_dependencies": [],
+										"man_paths": [],
+										"man_paths_of_dependencies": {},
+										"package": "pygments",
+										"package_or_url": "pygments",
+										"package_version": "2.21.0",
+										"pinned": false,
+										"pip_args": [],
+										"suffix": ""
+								},
+								"pipx_metadata_version": "0.5",
+								"python_version": "Python 3.12.6",
+								"source_interpreter": {
+										"__Path__": "/usr/local/opt/python@3.12/libexec/bin/python",
+										"__type__": "Path"
+								},
+								"venv_args": []
+						}
+				},
+				"yt-dlp": {
+						"metadata": {
+								"injected_packages": {
+										"brotli": {
+												"app_paths": [],
+												"app_paths_of_dependencies": {},
+												"apps": [],
+												"apps_of_dependencies": [],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "brotli",
+												"package_or_url": "brotli",
+												"package_version": "1.2.0",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"certifi": {
+												"app_paths": [],
+												"app_paths_of_dependencies": {},
+												"apps": [],
+												"apps_of_dependencies": [],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "certifi",
+												"package_or_url": "certifi",
+												"package_version": "2026.7.22",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"curl-cffi": {
+												"app_paths": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/curl-cffi",
+																"__type__": "Path"
+														}
+												],
+												"app_paths_of_dependencies": {
+														"cffi": [
+																{
+																		"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/cffi-gen-src",
+																		"__type__": "Path"
+																}
+														]
+												},
+												"apps": [
+														"curl-cffi"
+												],
+												"apps_of_dependencies": [
+														"cffi-gen-src"
+												],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "curl-cffi",
+												"package_or_url": "curl-cffi",
+												"package_version": "0.16.3",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"mutagen": {
+												"app_paths": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/mid3cp",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/mid3iconv",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/mid3v2",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/moggsplit",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/mutagen-inspect",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/mutagen-pony",
+																"__type__": "Path"
+														}
+												],
+												"app_paths_of_dependencies": {},
+												"apps": [
+														"mid3cp",
+														"mid3iconv",
+														"mid3v2",
+														"moggsplit",
+														"mutagen-inspect",
+														"mutagen-pony"
+												],
+												"apps_of_dependencies": [],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [
+														"man1/mid3cp.1",
+														"man1/mid3iconv.1",
+														"man1/mid3v2.1",
+														"man1/moggsplit.1",
+														"man1/mutagen-inspect.1",
+														"man1/mutagen-pony.1"
+												],
+												"man_pages_of_dependencies": [],
+												"man_paths": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/mid3cp.1",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/mid3iconv.1",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/mid3v2.1",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/moggsplit.1",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/mutagen-inspect.1",
+																"__type__": "Path"
+														},
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/mutagen-pony.1",
+																"__type__": "Path"
+														}
+												],
+												"man_paths_of_dependencies": {},
+												"package": "mutagen",
+												"package_or_url": "mutagen",
+												"package_version": "1.48.1",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"pycryptodomex": {
+												"app_paths": [],
+												"app_paths_of_dependencies": {},
+												"apps": [],
+												"apps_of_dependencies": [],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "pycryptodomex",
+												"package_or_url": "pycryptodomex",
+												"package_version": "3.23.0",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"requests": {
+												"app_paths": [],
+												"app_paths_of_dependencies": {
+														"charset-normalizer": [
+																{
+																		"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/normalizer",
+																		"__type__": "Path"
+																}
+														],
+														"idna": [
+																{
+																		"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/idna",
+																		"__type__": "Path"
+																}
+														]
+												},
+												"apps": [],
+												"apps_of_dependencies": [
+														"normalizer",
+														"idna"
+												],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "requests",
+												"package_or_url": "requests",
+												"package_version": "2.34.2",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"secretstorage": {
+												"app_paths": [],
+												"app_paths_of_dependencies": {
+														"cffi": [
+																{
+																		"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/cffi-gen-src",
+																		"__type__": "Path"
+																}
+														]
+												},
+												"apps": [],
+												"apps_of_dependencies": [
+														"cffi-gen-src"
+												],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "secretstorage",
+												"package_or_url": "secretstorage",
+												"package_version": "3.5.0",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"websockets": {
+												"app_paths": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/websockets",
+																"__type__": "Path"
+														}
+												],
+												"app_paths_of_dependencies": {},
+												"apps": [
+														"websockets"
+												],
+												"apps_of_dependencies": [],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "websockets",
+												"package_or_url": "websockets",
+												"package_version": "17.1",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"xattr": {
+												"app_paths": [
+														{
+																"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/xattr",
+																"__type__": "Path"
+														}
+												],
+												"app_paths_of_dependencies": {
+														"cffi": [
+																{
+																		"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/cffi-gen-src",
+																		"__type__": "Path"
+																}
+														]
+												},
+												"apps": [
+														"xattr"
+												],
+												"apps_of_dependencies": [
+														"cffi-gen-src"
+												],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "xattr",
+												"package_or_url": "xattr",
+												"package_version": "1.3.0",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										},
+										"yt-dlp-ejs": {
+												"app_paths": [],
+												"app_paths_of_dependencies": {},
+												"apps": [],
+												"apps_of_dependencies": [],
+												"include_apps": false,
+												"include_dependencies": false,
+												"man_pages": [],
+												"man_pages_of_dependencies": [],
+												"man_paths": [],
+												"man_paths_of_dependencies": {},
+												"package": "yt-dlp-ejs",
+												"package_or_url": "yt-dlp-ejs",
+												"package_version": "0.8.0",
+												"pinned": false,
+												"pip_args": [],
+												"suffix": ""
+										}
+								},
+								"main_package": {
+										"app_paths": [
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/bin/yt-dlp",
+														"__type__": "Path"
+												}
+										],
+										"app_paths_of_dependencies": {},
+										"apps": [
+												"yt-dlp"
+										],
+										"apps_of_dependencies": [],
+										"include_apps": true,
+										"include_dependencies": false,
+										"man_pages": [
+												"man1/yt-dlp.1"
+										],
+										"man_pages_of_dependencies": [],
+										"man_paths": [
+												{
+														"__Path__": "/Users/Alhadis/.local/pipx/venvs/yt-dlp/share/man/man1/yt-dlp.1",
+														"__type__": "Path"
+												}
+										],
+										"man_paths_of_dependencies": {},
+										"package": "yt-dlp",
+										"package_or_url": "yt-dlp",
+										"package_version": "2026.8.19",
+										"pinned": false,
+										"pip_args": [],
+										"suffix": ""
+								},
+								"pipx_metadata_version": "0.5",
+								"python_version": "Python 3.12.6",
+								"source_interpreter": {
+										"__Path__": "/usr/local/opt/python@3.12/libexec/bin/python",
+										"__type__": "Path"
+								},
+								"venv_args": []
+						}
+				}
+		}
+}

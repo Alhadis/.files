@@ -1,0 +1,497 @@
+Date: Thu, 31 Dec 2026 23:45:34 +1100
+Owner: Homebrew
+Remote: https://github.com/Homebrew/homebrew-cask
+Commit: fc97011ff4aa0c06c5e874978f80fc82cbf07891
+Branch: master
+
+-- >8 --
+diff --git a/Casks/e/emacs.rb b/Casks/e/emacs.rb
+index 166c14c5745..a6340671023 100644
+--- a/Casks/e/emacs.rb
++++ b/Casks/e/emacs.rb
+@@ -1,32 +1,34 @@
+ cask "emacs" do
+-  arch arm: "arm64-11", intel: "x86_64-10_12"
++  arch arm: "arm64-11", intel: "x86_64-11"
+ 
+-  version "29.4-1"
+-  sha256 "6fa18f0f516bc75264fa8971e7521ebf8130619a66acaf278eaf3d2473c9c2b0"
++  version "31.1"
++  sha256 "f0383bcbf0104947d3a46266aae43e3dc9e38fd68eeb35f11ee6b9444277b8ec"
+ 
+   url "https://emacsformacosx.com/emacs-builds/Emacs-#{version}-universal.dmg"
+   name "Emacs"
+-  desc "Text editor"
++  desc "GNU Emacs text editor"
+   homepage "https://emacsformacosx.com/"
+ 
+   livecheck do
+     url "https://emacsformacosx.com/atom/release"
+-    regex(%r{href=.*?/Emacs[._-]v?(\d+(?:\.\d+)*(?:-\d+)?)[._-]universal\.dmg}i)
++    regex(/Emacs[._-]v?(\d+(?:[.-]\d+)+)[._-]universal\.dmg/i)
++    strategy :xml do |xml, regex|
++      xml.get_elements("/feed/entry/link").filter_map do |item|
++        item.attributes["href"]&.[](regex, 1)
++      end
++    end
+   end
+ 
+-  conflicts_with cask:    [
+-                   "emacs@nightly",
+-                   "emacs@pretest",
+-                 ],
+-                 formula: "emacs"
++  conflicts_with cask: [
++    "emacs@nightly",
++    "emacs@pretest",
++  ]
+ 
+   app "Emacs.app"
+   binary "#{appdir}/Emacs.app/Contents/MacOS/Emacs", target: "emacs"
+-  binary "#{appdir}/Emacs.app/Contents/MacOS/bin-#{arch}/ctags"
+   binary "#{appdir}/Emacs.app/Contents/MacOS/bin-#{arch}/ebrowse"
+   binary "#{appdir}/Emacs.app/Contents/MacOS/bin-#{arch}/emacsclient"
+   binary "#{appdir}/Emacs.app/Contents/MacOS/bin-#{arch}/etags"
+-  manpage "#{appdir}/Emacs.app/Contents/Resources/man/man1/ctags.1.gz"
+   manpage "#{appdir}/Emacs.app/Contents/Resources/man/man1/ebrowse.1.gz"
+   manpage "#{appdir}/Emacs.app/Contents/Resources/man/man1/emacs.1.gz"
+   manpage "#{appdir}/Emacs.app/Contents/Resources/man/man1/emacsclient.1.gz"
+diff --git a/Casks/font/font-0/font-0xproto.rb b/Casks/font/font-0/font-0xproto.rb
+index 72b2aa5205f..90417c94b74 100644
+--- a/Casks/font/font-0/font-0xproto.rb
++++ b/Casks/font/font-0/font-0xproto.rb
+@@ -1,14 +1,14 @@
+ cask "font-0xproto" do
+-  version "2.201"
+-  sha256 "201c9ee7c8f32245c4d97798b46235e2caa3586e930522ec6885c4040d08fa70"
++  version "2.502"
++  sha256 "402d046b6056111ae5b974892fe2d6d921c66a64681980ec81db051de05851e7"
+ 
+   url "https://github.com/0xType/0xProto/releases/download/#{version}/0xProto_#{version.dots_to_underscores}.zip"
+   name "0xProto"
+   homepage "https://github.com/0xType/0xProto"
+ 
+-  font "0xProto-Bold.otf"
+-  font "0xProto-Regular.otf"
+-  font "0xProto-Italic.otf"
++  font "fonts/0xProto-Bold.otf"
++  font "fonts/0xProto-Regular.otf"
++  font "fonts/0xProto-Italic.otf"
+ 
+   # No zap stanza required
+ end
+diff --git a/Casks/font/font-c/font-cascadia-mono.rb b/Casks/font/font-c/font-cascadia-mono.rb
+index fbaaf5df1ae..8da029d989f 100644
+--- a/Casks/font/font-c/font-cascadia-mono.rb
++++ b/Casks/font/font-c/font-cascadia-mono.rb
+@@ -1,6 +1,6 @@
+ cask "font-cascadia-mono" do
+-  version "2404.23"
+-  sha256 "a911410626c0e09d03fa3fdda827188fda96607df50fecc3c5fee5906e33251b"
++  version "2407.24"
++  sha256 "e67a68ee3386db63f48b9054bd196ea752bc6a4ebb4df35adce6733da50c8474"
+ 
+   url "https://github.com/microsoft/cascadia-code/releases/download/v#{version}/CascadiaCode-#{version}.zip"
+   name "Cascadia Mono"
+diff --git a/Casks/font/font-c/font-cormorant-garamond.rb b/Casks/font/font-c/font-cormorant-garamond.rb
+index 8e937faa287..3b4ce98c053 100644
+--- a/Casks/font/font-c/font-cormorant-garamond.rb
++++ b/Casks/font/font-c/font-cormorant-garamond.rb
+@@ -9,16 +9,8 @@ cask "font-cormorant-garamond" do
+   name "Cormorant Garamond"
+   homepage "https://fonts.google.com/specimen/Cormorant+Garamond"
+ 
+-  font "CormorantGaramond-Bold.ttf"
+-  font "CormorantGaramond-BoldItalic.ttf"
+-  font "CormorantGaramond-Italic.ttf"
+-  font "CormorantGaramond-Light.ttf"
+-  font "CormorantGaramond-LightItalic.ttf"
+-  font "CormorantGaramond-Medium.ttf"
+-  font "CormorantGaramond-MediumItalic.ttf"
+-  font "CormorantGaramond-Regular.ttf"
+-  font "CormorantGaramond-SemiBold.ttf"
+-  font "CormorantGaramond-SemiBoldItalic.ttf"
++  font "CormorantGaramond-Italic[wght].ttf"
++  font "CormorantGaramond[wght].ttf"
+ 
+   # No zap stanza required
+ end
+diff --git a/Casks/font/font-l/font-libre-baskerville.rb b/Casks/font/font-l/font-libre-baskerville.rb
+index 1581e336344..046f2636042 100644
+--- a/Casks/font/font-l/font-libre-baskerville.rb
++++ b/Casks/font/font-l/font-libre-baskerville.rb
+@@ -9,9 +9,8 @@ cask "font-libre-baskerville" do
+   name "Libre Baskerville"
+   homepage "https://fonts.google.com/specimen/Libre+Baskerville"
+ 
+-  font "LibreBaskerville-Bold.ttf"
+-  font "LibreBaskerville-Italic.ttf"
+-  font "LibreBaskerville-Regular.ttf"
++  font "LibreBaskerville-Italic[wght].ttf"
++  font "LibreBaskerville[wght].ttf"
+ 
+   # No zap stanza required
+ end
+diff --git a/Casks/g/gimp.rb b/Casks/g/gimp.rb
+index 96e727c7469..7df44513eaa 100644
+--- a/Casks/g/gimp.rb
++++ b/Casks/g/gimp.rb
+@@ -1,28 +1,41 @@
+ cask "gimp" do
+   arch arm: "arm64", intel: "x86_64"
+ 
+-  version "2.10.38,1"
+-  sha256 arm:   "dc1aa78a40695f9f4580ce710960ff411eeef48af45b659b03b51e4cd6cdf4e8",
+-         intel: "d2d3ac20c762fe12f0dd0ec8d7c6c2f1f3a43e046ecb4ed815a49afcbaa92b92"
++  on_catalina :or_older do
++    version "2.10.38,1"
++    sha256 arm:   "dc1aa78a40695f9f4580ce710960ff411eeef48af45b659b03b51e4cd6cdf4e8",
++           intel: "d2d3ac20c762fe12f0dd0ec8d7c6c2f1f3a43e046ecb4ed815a49afcbaa92b92"
+ 
+-  url "https://download.gimp.org/gimp/v#{version.major_minor}/macos/gimp-#{version.csv.first}-#{arch}#{version.csv.second ? "-" + version.csv.second : ""}.dmg"
++    livecheck do
++      skip "Legacy version"
++    end
++  end
++  on_big_sur :or_newer do
++    version "3.2.4"
++    sha256 arm:   "294c016dca7795999129a38b462f80fac3c13cb963e6de9d04eeb5d6e519392b",
++           intel: "85214a388687718d30169d88b22794d6b0a89849bcc7aa456f4afb83c1326be8"
++
++    livecheck do
++      url "https://www.gimp.org/gimp_versions.json"
++      strategy :json do |json|
++        json["STABLE"]&.map do |release|
++          release["macos"]&.map do |build|
++            next unless build["filename"]&.match?(/#{arch}/i)
++            next release["version"] unless build["revision"]
++
++            "#{release["version"]},#{build["revision"]}"
++          end
++        end&.flatten
++      end
++    end
++  end
++
++  url "https://download.gimp.org/gimp/v#{version.major_minor}/macos/gimp-#{version.csv.first}-#{arch}#{"-#{version.csv.second}" if version.csv.second}.dmg"
+   name "GIMP"
+   name "GNU Image Manipulation Program"
+   desc "Free and open-source image editor"
+   homepage "https://www.gimp.org/"
+ 
+-  livecheck do
+-    url "https://www.gimp.org/downloads/"
+-    regex(%r{href=.*?/gimp[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}(?:-(\d+))?\.dmg}i)
+-    strategy :page_match do |page, regex|
+-      page.scan(regex).map do |match|
+-        next match[0] unless match[1]
+-
+-        "#{match[0]},#{match[1]}"
+-      end
+-    end
+-  end
+-
+   conflicts_with cask: "gimp@dev"
+   depends_on macos: ">= :high_sierra"
+ 
+@@ -39,7 +52,7 @@ cask "gimp" do
+ 
+   zap trash: [
+     "~/Library/Application Support/Gimp",
+-    "~/Library/Preferences/org.gimp.gimp-#{version.major_minor}:.plist",
+-    "~/Library/Saved Application State/org.gimp.gimp-#{version.major_minor}:.savedState",
++    "~/Library/Preferences/org.gimp.gimp-#{version.major_minor}.plist",
++    "~/Library/Saved Application State/org.gimp.gimp-#{version.major_minor}.savedState",
+   ]
+ end
+diff --git a/Casks/g/glyphs.rb b/Casks/g/glyphs.rb
+index 3ac41b0ba1c..eaede100fa1 100644
+--- a/Casks/g/glyphs.rb
++++ b/Casks/g/glyphs.rb
+@@ -1,6 +1,6 @@
+ cask "glyphs" do
+-  version "3.3,3316"
+-  sha256 "468c6d64cc634b15813a4ff13d172962eceef39c08ebd3408e8b50d9f1d6bbf6"
++  version "4.1.1,4108"
++  sha256 "778497187d036d8568cc0be7bc5bbe958dfd5baaea66aa1b6d06c18504a06432"
+ 
+   url "https://updates.glyphsapp.com/Glyphs#{version.csv.first}-#{version.csv.second}.zip"
+   name "Glyphs"
+@@ -13,9 +13,12 @@ cask "glyphs" do
+   end
+ 
+   auto_updates true
++  depends_on macos: :monterey
+ 
+   app "Glyphs #{version.major}.app"
+ 
++  uninstall quit: "com.GeorgSeifert.Glyphs*"
++
+   zap trash: [
+     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.georgseifert.glyphs#{version.major}.sfl*",
+     "~/Library/Application Support/com.GeorgSeifert.Glyphs#{version.major}",
+diff --git a/Casks/i/inkscape.rb b/Casks/i/inkscape.rb
+index 52aac6f2b2a..8363dad5203 100644
+--- a/Casks/i/inkscape.rb
++++ b/Casks/i/inkscape.rb
+@@ -1,21 +1,34 @@
+ cask "inkscape" do
+   arch arm: "arm64", intel: "x86_64"
+ 
+-  version "1.3.2"
+-  sha256 arm:   "d3b182d1f6804f01eb13195325c5376ee7147561f2cfd59c3920c34f0e0858d8",
+-         intel: "7c3347c274a5f8c9fb8c076b3d745e509b400e21127067edfa77adf4ca40834e"
++  version "1.4.4"
++  sha256 arm:   "eacca94ab01e59467cdd5452a2867c3734450f9a4cfb3346956cc9b07f34f3f1",
++         intel: "17ff9f49b60115237cad9b60605950e26b11b04600e726a4513224aa373aee11"
+ 
+-  url "https://media.inkscape.org/dl/resources/file/Inkscape-#{version}_#{arch}.dmg"
++  url "https://media.inkscape.org/dl/resources/file/Inkscape-#{version.csv.second || version.csv.first}_#{arch}.dmg"
+   name "Inkscape"
+   desc "Vector graphics editor"
+   homepage "https://inkscape.org/"
+ 
++  # Inkscape releases use a version format like 1.4, 1.4.1, etc. but the file
++  # name version can sometimes use a longer number (e.g. 1.4.230579 for 1.4.2,
++  # 1.3.0 for 1.3, etc.).
+   livecheck do
+     url "https://inkscape.org/release/all/mac-os-x/"
+-    regex(/Inkscape[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}\.dmg/i)
++    regex(%r{/inkscape[._-]v?(\d+(?:\.\d+)+)/?["' >].*?Inkscape[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}\.dmg}im)
++    strategy :page_match do |page, regex|
++      # Match within individual row elements to ensure the regex doesn't capture
++      # a release version and file name version from separate releases
++      page.scan(%r{<tr[^>]*?>(.*?)</tr>}im).filter_map do |row|
++        match = row[0].match(regex)
++        next unless match
++
++        (match[1] == match[2]) ? match[1] : "#{match[1]},#{match[2]}"
++      end
++    end
+   end
+ 
+-  depends_on macos: ">= :high_sierra"
++  depends_on macos: ">= :big_sur"
+ 
+   app "Inkscape.app"
+   # shim script (https://github.com/Homebrew/homebrew-cask/issues/18809)
+diff --git a/Casks/l/libreoffice-language-pack.rb b/Casks/l/libreoffice-language-pack.rb
+index 61dbf9aee30..d8880aecee5 100644
+--- a/Casks/l/libreoffice-language-pack.rb
++++ b/Casks/l/libreoffice-language-pack.rb
+@@ -813,17 +813,17 @@ cask "libreoffice-language-pack" do
+   }
+ 
+   preflight do
+-    File.write "#{staged_path}/SilentInstall.sh", <<~EOS
++    File.write "#{staged_path}/SilentInstall.sh", <<~SH
+       #!/bin/bash
+       pathOfApp=$(mdfind "kMDItemContentType == 'com.apple.application-bundle' && kMDItemFSName == 'LibreOffice.app'" -onlyin '#{appdir}')
+-      if [[ $(mdls --raw --name kMDItemFSName --name kMDItemVersion $pathOfApp | xargs -0) == "LibreOffice.app #{version}"* ]]
++      if [[ $(mdls --raw --name kMDItemFSName --name kMDItemVersion "$pathOfApp" | xargs -0) == "LibreOffice.app #{version}"* ]]
+       then
+         #Test if the .app have quarantine attribute, or if they are already launched once.
+-        if [[ $(xattr -l $pathOfApp) != *'com.apple.quarantine'* || $(xattr -p com.apple.quarantine $pathOfApp) != '0181;'* ]]
++        if [[ $(xattr -l "$pathOfApp") != *'com.apple.quarantine'* || $(xattr -p com.apple.quarantine "$pathOfApp") != '0181;'* ]]
+         then
+           echo "Silent installation has started, you didn't need to use the .app"
+           echo "Add language pack support for $pathOfApp"
+-          /usr/bin/tar -C $pathOfApp -xjf "#{staged_path}/LibreOffice Language Pack.app/Contents/Resources/tarball.tar.bz2" && touch $pathOfApp
++          /usr/bin/tar -C "$pathOfApp" -xjf "#{staged_path}/LibreOffice Language Pack.app/Contents/Resources/tarball.tar.bz2" && touch "$pathOfApp"
+         else
+           echo "You need to run $pathOfApp once before you can silently install language pack"
+           echo "or you can also reinstall libreoffice with --no-quarantine parameters"
+@@ -833,7 +833,7 @@ cask "libreoffice-language-pack" do
+         echo "To complete the installation of Cask #{token}, you must also run the installer at:"
+         echo "#{staged_path}/LibreOffice Language Pack.app"
+       fi
+-    EOS
++    SH
+     # Make the script executable
+     system_command "/bin/chmod",
+                    args: ["u+x", "#{staged_path}/SilentInstall.sh"]
+diff --git a/Casks/l/libreoffice.rb b/Casks/l/libreoffice.rb
+index 3d797cd478d..db2271b2a4a 100644
+--- a/Casks/l/libreoffice.rb
++++ b/Casks/l/libreoffice.rb
+@@ -2,19 +2,30 @@ cask "libreoffice" do
+   arch arm: "aarch64", intel: "x86-64"
+   folder = on_arch_conditional arm: "aarch64", intel: "x86_64"
+ 
+-  version "24.8.0"
+-  sha256 arm:   "97bb720458fb040ab7eefb05913727928aafb8a379097c0961e3bf7074174ec8",
+-         intel: "0bb0c8a5befe0470b7a7c4f3c04af353561e261145c82052a8aa601ffb1993d7"
++  version "26.8.1"
++  sha256 arm:   "ca074e0b13571efb30a31fc531c5f95e997030637325e5d5de92d67aefdf0dfc",
++         intel: "4c7464313a529e9074400cbcdc894fc40ac4ef9421ded03b16b5a78d12cb155e"
+ 
+-  url "https://download.documentfoundation.org/libreoffice/stable/#{version}/mac/#{folder}/LibreOffice_#{version}_MacOS_#{arch}.dmg",
+-      verified: "download.documentfoundation.org/libreoffice/stable/"
++  url "https://download.documentfoundation.org/libreoffice/stable/#{version}/mac/#{folder}/LibreOffice_#{version}_MacOS_#{arch}.dmg"
+   name "LibreOffice"
+   desc "Free cross-platform office suite, fresh version"
+   homepage "https://www.libreoffice.org/"
+ 
++  # We check the download page for release versions because:
++  # * Upstream may upload a new version to the stable download directory
++  #   (https://download.documentfoundation.org/libreoffice/stable/) before it's
++  #   released.
++  # * The libreoffice.org Release Notes page may not be updated in a timely
++  #   manner after new releases are announced (whereas the wiki appears to be
++  #   updated relatively soon after).
++  # * The Wiki server blocks requests based on IP address, which prevents us
++  #   from checking it in the autobump/CI environment, etc.
++  #
++  # NOTE: This needs to check a page that provides the latest versions for both
++  # Fresh and Still, as this check is also used by the `libreoffice-still` cask.
+   livecheck do
+-    url "https://download.documentfoundation.org/libreoffice/stable/"
+-    regex(%r{href=["']v?(\d+(?:\.\d+)+)/?["' >]}i)
++    url "https://www.libreoffice.org/download/"
++    regex(%r{href=["']?[^"' >]*/stable/[^"' >]*LibreOffice[._-]v?(\d+(?:\.\d+)+)(?:[._-]MacOS)?[._-]#{arch}\.dmg}i)
+   end
+ 
+   conflicts_with cask: "libreoffice-still"
+@@ -29,17 +40,9 @@ cask "libreoffice" do
+   binary "#{appdir}/LibreOffice.app/Contents/MacOS/unopkg"
+   binary "#{appdir}/LibreOffice.app/Contents/MacOS/uri-encode"
+   binary "#{appdir}/LibreOffice.app/Contents/MacOS/xpdfimport"
+-  # shim script (https://github.com/Homebrew/homebrew-cask/issues/18809)
+-  shimscript = "#{staged_path}/soffice.wrapper.sh"
++  shimscript = "#{appdir}/LibreOffice.app/Contents/MacOS/soffice"
+   binary shimscript, target: "soffice"
+ 
+-  preflight do
+-    File.write shimscript, <<~EOS
+-      #!/bin/sh
+-      '#{appdir}/LibreOffice.app/Contents/MacOS/soffice' "$@"
+-    EOS
+-  end
+-
+   zap trash: [
+     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.libreoffice.script.sfl*",
+     "~/Library/Application Support/LibreOffice",
+diff --git a/Casks/s/smultron.rb b/Casks/s/smultron.rb
+index a779b1322b7..53d193a970c 100644
+--- a/Casks/s/smultron.rb
++++ b/Casks/s/smultron.rb
+@@ -1,5 +1,5 @@
+ cask "smultron" do
+-  version "14.0.9,14090"
++  version "13.4.3,13430"
+   sha256 :no_check # required as upstream package is updated in-place
+ 
+   url "https://www.peterborgapps.com/downloads/Smultron#{version.major}.zip"
+@@ -16,12 +16,12 @@ cask "smultron" do
+ 
+       cask = CaskLoader.load(__FILE__)
+       download_url = "https://www.peterborgapps.com/downloads/Smultron#{major_version}.zip"
+-      Homebrew::Livecheck::Strategy::ExtractPlist.find_versions(cask:, url: download_url)[:matches].values
++      Homebrew::Livecheck::Strategy::ExtractPlist.find_versions(cask: cask, url: download_url)[:matches].values
+     end
+   end
+ 
+   auto_updates true
+-  depends_on macos: ">= :sonoma"
++  depends_on macos: ">= :monterey"
+ 
+   app "Smultron.app"
+ 
+diff --git a/Casks/s/sqlitestudio.rb b/Casks/s/sqlitestudio.rb
+index 815cd3886ed..98b8ba8031e 100644
+--- a/Casks/s/sqlitestudio.rb
++++ b/Casks/s/sqlitestudio.rb
+@@ -1,8 +1,8 @@
+ cask "sqlitestudio" do
+-  version "3.4.4"
+-  sha256 "bd1bf5cd0e442b867ef9417e6c849d7b9f4d38f4305804c4b9d58d905092d8ef"
++  version "3.4.18"
++  sha256 "ff827dd7fbc54e52de53893a9185f3abcb130205a498342f2cdf683c48e67b57"
+ 
+-  url "https://github.com/pawelsalawa/sqlitestudio/releases/download/#{version}/SQLiteStudio-#{version}.dmg",
++  url "https://github.com/pawelsalawa/sqlitestudio/releases/download/#{version}/sqlitestudio-#{version}-macos-x64.dmg",
+       verified: "github.com/pawelsalawa/sqlitestudio/releases/download/"
+   name "SQLiteStudio"
+   desc "Create, edit, browse SQLite databases"
+@@ -13,7 +13,7 @@ cask "sqlitestudio" do
+   zap trash: [
+     "~/.config/sqlitestudio",
+     "~/Library/Preferences/pl.com.salsoft.SQLiteStudio.plist",
+-    "~/Library/Preferences/SalSoft/SQLiteStudio/",
++    "~/Library/Preferences/SalSoft/SQLiteStudio",
+     "~/Library/Saved Application State/com.yourcompany.SQLiteStudio.savedState",
+     "~/Library/Saved Application State/pl.com.salsoft.SQLiteStudio.savedState",
+   ]
+diff --git a/Casks/s/supercollider.rb b/Casks/s/supercollider.rb
+index 005ffc4d821..7e62b5bdc1f 100644
+--- a/Casks/s/supercollider.rb
++++ b/Casks/s/supercollider.rb
+@@ -1,18 +1,19 @@
+ cask "supercollider" do
+-  version "3.13.0"
+-  sha256 "fae71509475d66d47bb7b8d204a57a0d6cd4bcb3d9e77c5f2670b916b7160868"
++  version "3.14.1"
++  sha256 "ed264b32752d27fc86e506dd0a7eb36de7c19ebce73c3fdf2ed5514f8c73f02e"
+ 
+-  url "https://github.com/supercollider/supercollider/releases/download/Version-#{version}/SuperCollider-#{version}-macOS-universal.dmg",
+-      verified: "github.com/supercollider/supercollider/"
++  url "https://github.com/supercollider/supercollider/releases/download/Version-#{version}/SuperCollider-#{version}-macOS-universal.dmg"
+   name "SuperCollider"
+   desc "Server, language, and IDE for sound synthesis and algorithmic composition"
+   homepage "https://supercollider.github.io/"
+ 
+   livecheck do
+-    url :url
+-    regex(/^Version[._-]v?(\d+(?:\.\d+)+)$/i)
++    url :homepage
++    regex(/href=.*?SuperCollider[._-]v?(\d+(?:\.\d+)+)[._-]macOS(?:[._-]universal)?\.dmg/i)
+   end
+ 
++  depends_on macos: ">= :big_sur"
++
+   app "SuperCollider.app"
+ 
+   zap trash: [
+diff --git a/Casks/w/wine-stable.rb b/Casks/w/wine-stable.rb
+index 22f4ae7c4a6..db12141e309 100644
+--- a/Casks/w/wine-stable.rb
++++ b/Casks/w/wine-stable.rb
+@@ -1,12 +1,11 @@
+ cask "wine-stable" do
+-  version "9.0_3"
+-  sha256 "e352befbd159225d4ef7c45ad90ccc4efb9797bd4e842f99036a32e850d1b3de"
++  version "11.0_1"
++  sha256 "b50dc50ec7f41d58b115a6b685d4d1315ba3c797bd3aa0f49213f2703cb82388"
+ 
+   # Current winehq packages are deprecated and these are packages from
+   # the new maintainers that will eventually be pushed to Winehq.
+   # See https://www.winehq.org/pipermail/wine-devel/2021-July/191504.html
+-  url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version}/wine-stable-#{version}-osx64.tar.xz",
+-      verified: "github.com/Gcenx/macOS_Wine_builds/"
++  url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version}/wine-stable-#{version}-macos-x64.tar.xz"
+   name "WineHQ-stable"
+   desc "Compatibility layer to run Windows applications"
+   homepage "https://wiki.winehq.org/MacOS"
+@@ -23,7 +22,7 @@ cask "wine-stable" do
+         next if release["draft"] || release["prerelease"]
+         next unless release["assets"]&.any? { |asset| asset["name"]&.match?(file_regex) }
+ 
+-        match = release["tag_name"].match(regex)
++        match = release["tag_name"]&.match(regex)
+         next if match.blank?
+ 
+         match[1]
+@@ -41,12 +40,12 @@ cask "wine-stable" do
+   app "Wine Stable.app"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/start/bin/appdb"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/start/bin/winehelp"
++  binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/msidb"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/msiexec"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/notepad"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/regedit"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/regsvr32"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/wine"
+-  binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/wine64"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/wineboot"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/winecfg"
+   binary "#{appdir}/Wine Stable.app/Contents/Resources/wine/bin/wineconsole"

@@ -1,0 +1,147 @@
+Date: Thu, 31 Dec 2026 23:45:34 +1100
+Owner: Alhadis
+Remote: git@github.com:Alhadis/homebrew-troff.git
+Commit: b74e8fd0d7c505552a9aa13e5aa28b3665805147
+Branch: master
+
+-- >8 --
+diff --git a/Formula/plan9port.rb b/Formula/plan9port.rb
+new file mode 100644
+index 0000000..dbd9a62
+--- /dev/null
++++ b/Formula/plan9port.rb
+@@ -0,0 +1,55 @@
++class Plan9port < Formula
++	desc "Many Plan 9 programs ported to Unix-like operating systems"
++	homepage "https://9fans.github.io/plan9port/"
++	head "https://github.com/9fans/plan9port.git"
++	url "https://github.com/9fans/plan9port/archive/e2a141ae0952c2d28a9f500bb9da6dc72e57be3c.tar.gz"
++	sha256 "cfb4f0f3c6eb71ffcf0d11f4e7959bc36b2b116fec1fe32b5e92d7cd44869c5c"
++	version "2023-01-23"
++	option "without-x11", "Build without X11/XQuartz support"
++
++	if build.with? "x11"
++		depends_on "libx11"
++		depends_on "libxext"
++		depends_on "fontconfig"
++		depends_on "freetype"
++	end
++
++	def install
++		ENV["PLAN9_TARGET"] = libexec
++
++		# Make macOS system fonts available to Plan 9
++		(buildpath/"LOCAL.config").write "FONTSRV=fontsrv" if build.with? "x11"
++
++		system "./INSTALL"
++		libexec.install Dir["*"]
++		bin.install_symlink "#{libexec}/bin/9"
++		prefix.install Dir["#{libexec}/mac/*.app"]
++	end
++
++	def caveats
++		opt_bin = opt_libexec/"bin"
++		return unless opt_bin.exist?
++		<<~EOS
++			To avoid conflicts with the system userland, Plan 9's commands have
++			been installed to #{Formatter.url opt_bin.to_s}. To run them,
++			pass the intended command line to the wrapper program "9":
++				λ 9 ls -l /var
++		EOS
++	end
++
++	test do
++		(testpath/"test.c").write <<~C
++			#include <u.h>
++			#include <libc.h>
++			#include <stdio.h>
++
++			int main(void){
++				return printf("Hello, world.\\n");
++			}
++		C
++		system *%W[#{bin}/9 9c test.c]
++		system *%W[#{bin}/9 9l -o test test.o]
++		output = shell_output(testpath/"test").strip
++		assert_equal "Hello, world.\n", output
++	end
++end
+diff --git a/lib/autobump.rb b/lib/autobump.rb
+new file mode 100644
+index 0000000..f91cc01
+--- /dev/null
++++ b/lib/autobump.rb
+@@ -0,0 +1,73 @@
++# APIs for automating formula updates
++module AutoBump
++	require "rubocop-ast"
++	module_function
++
++	ProcessedSource = RuboCop::AST::ProcessedSource
++	TreeRewriter    = Parser::Source::TreeRewriter
++
++	# Assert that the given block returns a truthy value
++	# @private
++	def assert(msg = "Assertion failed", &block)
++		raise RuntimeError, msg unless block.call
++	end
++
++
++	class FormulaAST
++		include AutoBump
++		extend Forwardable
++		delegate process: :writer
++		
++		def self.from_file(path)
++			FormulaAST.new(File.read(path))
++		end
++		
++		def initialize(source, ruby_version: 2.6)
++			@ast    = ProcessedSource.new(source, ruby_version)
++			@writer = TreeRewriter.new(@ast.buffer)
++			@root   = @ast.ast
++			@body   = @root.children[2]
++			
++			# Run some sanity checks to ensure the parsed AST contains a Homebrew Formula definition
++			assert("Expected AST root to have ':class' type")        { @root.class_type? }
++			assert("Second child of root should have ':const' type") { @root.children[1].const_type? }
++			assert("Expected superclass to be Formula")              { @root.children[1].const_name == "Formula" }
++			assert("AST root should have only 3 child nodes")        { @root.children.count == 3 }
++		end
++
++		def resources
++			return @resources if defined? @resources
++			results = {}
++			@ast.ast.each_descendant(:block).to_a.each do |node|
++				first, second, third = node.children
++				next unless first.send_type?
++				_, type, name = first.children
++				next unless :resource == type && name.str_type? && resource_block?(node, root)
++				rsrc = results[name.str_content] = {node: node, name: name}
++			end
++			@resources = results
++		end
++
++		attr_reader :ast
++		attr_reader :writer
++		attr_reader :root
++		attr_reader :body
++		private
++
++		def spec_block?(node)
++			return false unless node&.block_type?
++			first, second, third = node.children
++			return (
++				first.send_type? && [:stable, :head].include?(first.children[1]) &&
++				second.args_type? && second.length.zero? &&
++				third.begin_type? && 3 == node.children.count
++			)
++		end
++
++		def resource_block?(node, root = nil)
++			return false unless node&.parent&.begin_type?
++			parent = node.parent.parent
++			parent == root && root || spec_block?(parent)
++		end
++	end
++end

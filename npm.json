@@ -1,0 +1,6278 @@
+{
+	"name": "lib",
+	"extraneous": false,
+	"path": "/usr/local/lib",
+	"_dependencies": {
+		"bun": "*",
+		"c8": "*",
+		"coffeelint": "*",
+		"cson": "*",
+		"clean-css-cli": "*",
+		"asar": "*",
+		"dotenv": "*",
+		"decaffeinate": "*",
+		"decimal128": "*",
+		"dotenv-expand": "*",
+		"electron": "*",
+		"chai": "*",
+		"get-options": "*",
+		"guess-sig": "*",
+		"genex": "*",
+		"eslint": "*",
+		"first-mate": "*",
+		"eslint-plugin-import": "*",
+		"js-toml": "*",
+		"eslint-plugin-regexp": "*",
+		"jsdoc": "*",
+		"json-text-sequence": "*",
+		"jsdoctypeparser": "*",
+		"jsr": "*",
+		"eslint-plugin-promise": "*",
+		"jsdom": "*",
+		"karma-coverage": "*",
+		"npm": "*",
+		"karma": "*",
+		"mocha-when": "*",
+		"karma-chrome-launcher": "*",
+		"karma-mocha-reporter": "*",
+		"karma-firefox-launcher": "*",
+		"mocha": "*",
+		"media-type": "*",
+		"ppjson": "*",
+		"nyc": "*",
+		"prettier": "*",
+		"plist": "*",
+		"peggy": "*",
+		"semver": "*",
+		"prompt-view": "*",
+		"rollup": "*",
+		"typedoc": "*",
+		"karma-mocha": "*",
+		"pegjs": "*",
+		"terser": "*",
+		"smol-toml": "*",
+		"typescript": "*",
+		"puppeteer": "*",
+		"zeroclipboard": "*",
+		"season": "*",
+		"@babel/preset-env": "*",
+		"@xmldom/xmldom": "*",
+		"@babel/eslint-parser": "*",
+		"@typescript-eslint/eslint-plugin": "*",
+		"@typescript-eslint/parser": "*",
+		"minimatch": "file:/usr/local/lib/node_modules/nyc/node_modules/minimatch",
+		"@alhadis/eslint-config": "file:/Users/Alhadis/Labs/JG/eslint",
+		"roff": "file:/Users/Alhadis/Labs/Roff.js",
+		"record-jar": "file:/Users/Alhadis/Labs/Record-Jar",
+		"jg": "file:/Users/Alhadis/Labs/JG",
+		"atom-mocha": "file:/Users/Alhadis/Labs/Atom-Mocha",
+		"alhadis.utils": "file:/Users/Alhadis/Labs/Utils",
+		"vtt": "file:/Users/Alhadis/Labs/VTT"
+	},
+	"devDependencies": {},
+	"peerDependencies": {},
+	"dependencies": {
+		"@alhadis/eslint-config": {
+			"resolved": "file:../../../../../Users/Alhadis/Labs/JG/eslint",
+			"overridden": false,
+			"name": "@alhadis/eslint-config",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/@alhadis/eslint-config",
+			"_dependencies": {},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"@babel/eslint-parser": {
+			"version": "7.29.7",
+			"overridden": false,
+			"name": "@babel/eslint-parser",
+			"description": "ESLint parser that allows for linting of experimental syntax transformed by Babel",
+			"author": "The Babel Team (https://babel.dev/team)",
+			"license": "MIT",
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/babel/babel.git",
+				"directory": "eslint/babel-eslint-parser"
+			},
+			"publishConfig": {
+				"access": "public"
+			},
+			"bugs": {
+				"url": "https://github.com/babel/babel/issues"
+			},
+			"homepage": "https://babel.dev/",
+			"engines": {
+				"node": "^10.13.0 || ^12.13.0 || >=14.0.0"
+			},
+			"main": "./lib/index.cjs",
+			"type": "module",
+			"types": "./types.d.cts",
+			"exports": {
+				".": {
+					"default": "./lib/index.cjs",
+					"types": "./types.d.cts"
+				},
+				"./experimental-worker": {
+					"default": "./lib/experimental-worker.cjs",
+					"types": "./types.d.cts"
+				},
+				"./package.json": "./package.json"
+			},
+			"peerDependencies": {
+				"@babel/core": "^7.11.0",
+				"eslint": "^7.5.0 || ^8.0.0 || ^9.0.0"
+			},
+			"devDependencies": {
+				"@babel/core": "^7.29.7",
+				"@babel/helper-fixtures": "^7.29.7",
+				"@types/eslint": "^8.56.2",
+				"@types/estree": "^1.0.5",
+				"@typescript-eslint/scope-manager": "^6.19.0",
+				"dedent": "^1.5.3",
+				"eslint": "^9.21.0",
+				"typescript-eslint": "^8.48.0"
+			},
+			"_id": "@babel/eslint-parser@7.29.7",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/@babel/eslint-parser",
+			"_dependencies": {
+				"@nicolo-ribaudo/eslint-scope-5-internals": "5.1.1-v1",
+				"eslint-visitor-keys": "^2.1.0",
+				"semver": "^6.3.1"
+			}
+		},
+		"@babel/preset-env": {
+			"version": "7.25.4",
+			"overridden": false,
+			"name": "@babel/preset-env",
+			"description": "A Babel preset for each environment.",
+			"author": "The Babel Team (https://babel.dev/team)",
+			"homepage": "https://babel.dev/docs/en/next/babel-preset-env",
+			"bugs": "https://github.com/babel/babel/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22pkg%3A%20preset-env%22+is%3Aopen",
+			"license": "MIT",
+			"publishConfig": {
+				"access": "public"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/babel/babel.git",
+				"directory": "packages/babel-preset-env"
+			},
+			"main": "./lib/index.js",
+			"peerDependencies": {
+				"@babel/core": "^7.0.0-0"
+			},
+			"devDependencies": {
+				"@babel/core": "^7.25.2",
+				"@babel/core-7.12": "npm:@babel/core@7.12.9",
+				"@babel/helper-plugin-test-runner": "^7.24.7",
+				"@babel/traverse": "^7.25.4"
+			},
+			"engines": {
+				"node": ">=6.9.0"
+			},
+			"type": "commonjs",
+			"_id": "@babel/preset-env@7.25.4",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/@babel/preset-env",
+			"_dependencies": {
+				"@babel/compat-data": "^7.25.4",
+				"@babel/helper-compilation-targets": "^7.25.2",
+				"@babel/helper-plugin-utils": "^7.24.8",
+				"@babel/helper-validator-option": "^7.24.8",
+				"@babel/plugin-bugfix-firefox-class-in-computed-class-key": "^7.25.3",
+				"@babel/plugin-bugfix-safari-class-field-initializer-scope": "^7.25.0",
+				"@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression": "^7.25.0",
+				"@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining": "^7.24.7",
+				"@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly": "^7.25.0",
+				"@babel/plugin-proposal-private-property-in-object": "7.21.0-placeholder-for-preset-env.2",
+				"@babel/plugin-syntax-async-generators": "^7.8.4",
+				"@babel/plugin-syntax-class-properties": "^7.12.13",
+				"@babel/plugin-syntax-class-static-block": "^7.14.5",
+				"@babel/plugin-syntax-dynamic-import": "^7.8.3",
+				"@babel/plugin-syntax-export-namespace-from": "^7.8.3",
+				"@babel/plugin-syntax-import-assertions": "^7.24.7",
+				"@babel/plugin-syntax-import-attributes": "^7.24.7",
+				"@babel/plugin-syntax-import-meta": "^7.10.4",
+				"@babel/plugin-syntax-json-strings": "^7.8.3",
+				"@babel/plugin-syntax-logical-assignment-operators": "^7.10.4",
+				"@babel/plugin-syntax-nullish-coalescing-operator": "^7.8.3",
+				"@babel/plugin-syntax-numeric-separator": "^7.10.4",
+				"@babel/plugin-syntax-object-rest-spread": "^7.8.3",
+				"@babel/plugin-syntax-optional-catch-binding": "^7.8.3",
+				"@babel/plugin-syntax-optional-chaining": "^7.8.3",
+				"@babel/plugin-syntax-private-property-in-object": "^7.14.5",
+				"@babel/plugin-syntax-top-level-await": "^7.14.5",
+				"@babel/plugin-syntax-unicode-sets-regex": "^7.18.6",
+				"@babel/plugin-transform-arrow-functions": "^7.24.7",
+				"@babel/plugin-transform-async-generator-functions": "^7.25.4",
+				"@babel/plugin-transform-async-to-generator": "^7.24.7",
+				"@babel/plugin-transform-block-scoped-functions": "^7.24.7",
+				"@babel/plugin-transform-block-scoping": "^7.25.0",
+				"@babel/plugin-transform-class-properties": "^7.25.4",
+				"@babel/plugin-transform-class-static-block": "^7.24.7",
+				"@babel/plugin-transform-classes": "^7.25.4",
+				"@babel/plugin-transform-computed-properties": "^7.24.7",
+				"@babel/plugin-transform-destructuring": "^7.24.8",
+				"@babel/plugin-transform-dotall-regex": "^7.24.7",
+				"@babel/plugin-transform-duplicate-keys": "^7.24.7",
+				"@babel/plugin-transform-duplicate-named-capturing-groups-regex": "^7.25.0",
+				"@babel/plugin-transform-dynamic-import": "^7.24.7",
+				"@babel/plugin-transform-exponentiation-operator": "^7.24.7",
+				"@babel/plugin-transform-export-namespace-from": "^7.24.7",
+				"@babel/plugin-transform-for-of": "^7.24.7",
+				"@babel/plugin-transform-function-name": "^7.25.1",
+				"@babel/plugin-transform-json-strings": "^7.24.7",
+				"@babel/plugin-transform-literals": "^7.25.2",
+				"@babel/plugin-transform-logical-assignment-operators": "^7.24.7",
+				"@babel/plugin-transform-member-expression-literals": "^7.24.7",
+				"@babel/plugin-transform-modules-amd": "^7.24.7",
+				"@babel/plugin-transform-modules-commonjs": "^7.24.8",
+				"@babel/plugin-transform-modules-systemjs": "^7.25.0",
+				"@babel/plugin-transform-modules-umd": "^7.24.7",
+				"@babel/plugin-transform-named-capturing-groups-regex": "^7.24.7",
+				"@babel/plugin-transform-new-target": "^7.24.7",
+				"@babel/plugin-transform-nullish-coalescing-operator": "^7.24.7",
+				"@babel/plugin-transform-numeric-separator": "^7.24.7",
+				"@babel/plugin-transform-object-rest-spread": "^7.24.7",
+				"@babel/plugin-transform-object-super": "^7.24.7",
+				"@babel/plugin-transform-optional-catch-binding": "^7.24.7",
+				"@babel/plugin-transform-optional-chaining": "^7.24.8",
+				"@babel/plugin-transform-parameters": "^7.24.7",
+				"@babel/plugin-transform-private-methods": "^7.25.4",
+				"@babel/plugin-transform-private-property-in-object": "^7.24.7",
+				"@babel/plugin-transform-property-literals": "^7.24.7",
+				"@babel/plugin-transform-regenerator": "^7.24.7",
+				"@babel/plugin-transform-reserved-words": "^7.24.7",
+				"@babel/plugin-transform-shorthand-properties": "^7.24.7",
+				"@babel/plugin-transform-spread": "^7.24.7",
+				"@babel/plugin-transform-sticky-regex": "^7.24.7",
+				"@babel/plugin-transform-template-literals": "^7.24.7",
+				"@babel/plugin-transform-typeof-symbol": "^7.24.8",
+				"@babel/plugin-transform-unicode-escapes": "^7.24.7",
+				"@babel/plugin-transform-unicode-property-regex": "^7.24.7",
+				"@babel/plugin-transform-unicode-regex": "^7.24.7",
+				"@babel/plugin-transform-unicode-sets-regex": "^7.25.4",
+				"@babel/preset-modules": "0.1.6-no-external-plugins",
+				"babel-plugin-polyfill-corejs2": "^0.4.10",
+				"babel-plugin-polyfill-corejs3": "^0.10.6",
+				"babel-plugin-polyfill-regenerator": "^0.6.1",
+				"core-js-compat": "^3.37.1",
+				"semver": "^6.3.1"
+			}
+		},
+		"@typescript-eslint/eslint-plugin": {
+			"version": "5.62.0",
+			"overridden": false,
+			"name": "@typescript-eslint/eslint-plugin",
+			"description": "TypeScript plugin for ESLint",
+			"keywords": [
+				"eslint",
+				"eslintplugin",
+				"eslint-plugin",
+				"typescript"
+			],
+			"engines": {
+				"node": "^12.22.0 || ^14.17.0 || >=16.0.0"
+			},
+			"files": [
+				"dist",
+				"docs",
+				"index.d.ts",
+				"package.json",
+				"README.md",
+				"LICENSE"
+			],
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/typescript-eslint/typescript-eslint.git",
+				"directory": "packages/eslint-plugin"
+			},
+			"bugs": {
+				"url": "https://github.com/typescript-eslint/typescript-eslint/issues"
+			},
+			"license": "MIT",
+			"main": "dist/index.js",
+			"types": "index.d.ts",
+			"scripts": {
+				"build": "tsc -b tsconfig.build.json",
+				"check-docs": "jest tests/docs.test.ts --runTestsByPath --silent --runInBand",
+				"check-configs": "jest tests/configs.test.ts --runTestsByPath --silent --runInBand",
+				"clean": "tsc -b tsconfig.build.json --clean",
+				"postclean": "rimraf dist && rimraf coverage",
+				"format": "prettier --write \"./**/*.{ts,mts,cts,tsx,js,mjs,cjs,jsx,json,md,css}\" --ignore-path ../../.prettierignore",
+				"generate:breaking-changes": "yarn tsx tools/generate-breaking-changes.ts",
+				"generate:configs": "yarn tsx tools/generate-configs.ts",
+				"lint": "nx lint",
+				"test": "jest --coverage",
+				"typecheck": "tsc -p tsconfig.json --noEmit"
+			},
+			"devDependencies": {
+				"@types/debug": "*",
+				"@types/json-schema": "*",
+				"@types/marked": "*",
+				"@types/natural-compare-lite": "^1.4.0",
+				"@types/prettier": "*",
+				"chalk": "^5.0.1",
+				"cross-fetch": "^3.1.5",
+				"json-schema": "*",
+				"markdown-table": "^3.0.2",
+				"marked": "^4.0.15",
+				"prettier": "*",
+				"title-case": "^3.0.3",
+				"typescript": "*"
+			},
+			"peerDependencies": {
+				"@typescript-eslint/parser": "^5.0.0",
+				"eslint": "^6.0.0 || ^7.0.0 || ^8.0.0"
+			},
+			"peerDependenciesMeta": {
+				"typescript": {
+					"optional": true
+				}
+			},
+			"funding": {
+				"type": "opencollective",
+				"url": "https://opencollective.com/typescript-eslint"
+			},
+			"gitHead": "cba0d113bba1bbcee69149c954dc6bd4c658c714",
+			"_id": "@typescript-eslint/eslint-plugin@5.62.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/@typescript-eslint/eslint-plugin",
+			"_dependencies": {
+				"@eslint-community/regexpp": "^4.4.0",
+				"@typescript-eslint/scope-manager": "5.62.0",
+				"@typescript-eslint/type-utils": "5.62.0",
+				"@typescript-eslint/utils": "5.62.0",
+				"debug": "^4.3.4",
+				"graphemer": "^1.4.0",
+				"ignore": "^5.2.0",
+				"natural-compare-lite": "^1.4.0",
+				"semver": "^7.3.7",
+				"tsutils": "^3.21.0"
+			}
+		},
+		"@typescript-eslint/parser": {
+			"version": "5.62.0",
+			"overridden": false,
+			"name": "@typescript-eslint/parser",
+			"description": "An ESLint custom parser which leverages TypeScript ESTree",
+			"main": "dist/index.js",
+			"types": "dist/index.d.ts",
+			"files": [
+				"dist",
+				"_ts3.4",
+				"README.md",
+				"LICENSE"
+			],
+			"engines": {
+				"node": "^12.22.0 || ^14.17.0 || >=16.0.0"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/typescript-eslint/typescript-eslint.git",
+				"directory": "packages/parser"
+			},
+			"bugs": {
+				"url": "https://github.com/typescript-eslint/typescript-eslint/issues"
+			},
+			"license": "BSD-2-Clause",
+			"keywords": [
+				"ast",
+				"ecmascript",
+				"javascript",
+				"typescript",
+				"parser",
+				"syntax",
+				"eslint"
+			],
+			"scripts": {
+				"build": "tsc -b tsconfig.build.json",
+				"postbuild": "downlevel-dts dist _ts3.4/dist",
+				"clean": "tsc -b tsconfig.build.json --clean",
+				"postclean": "rimraf dist && rimraf _ts3.4 && rimraf coverage",
+				"format": "prettier --write \"./**/*.{ts,mts,cts,tsx,js,mjs,cjs,jsx,json,md,css}\" --ignore-path ../../.prettierignore",
+				"lint": "nx lint",
+				"test": "jest --coverage",
+				"typecheck": "tsc -p tsconfig.json --noEmit"
+			},
+			"peerDependencies": {
+				"eslint": "^6.0.0 || ^7.0.0 || ^8.0.0"
+			},
+			"devDependencies": {
+				"@types/glob": "*",
+				"glob": "*",
+				"typescript": "*"
+			},
+			"peerDependenciesMeta": {
+				"typescript": {
+					"optional": true
+				}
+			},
+			"funding": {
+				"type": "opencollective",
+				"url": "https://opencollective.com/typescript-eslint"
+			},
+			"typesVersions": {
+				"<3.8": {
+					"*": [
+						"_ts3.4/*"
+					]
+				}
+			},
+			"gitHead": "cba0d113bba1bbcee69149c954dc6bd4c658c714",
+			"_id": "@typescript-eslint/parser@5.62.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/@typescript-eslint/parser",
+			"_dependencies": {
+				"@typescript-eslint/scope-manager": "5.62.0",
+				"@typescript-eslint/types": "5.62.0",
+				"@typescript-eslint/typescript-estree": "5.62.0",
+				"debug": "^4.3.4"
+			}
+		},
+		"@xmldom/xmldom": {
+			"version": "0.9.10",
+			"overridden": false,
+			"name": "@xmldom/xmldom",
+			"description": "A pure JavaScript W3C standard-based (XML DOM Level 2 Core) DOMParser and XMLSerializer module.",
+			"keywords": [
+				"w3c",
+				"dom",
+				"xml",
+				"parser",
+				"javascript",
+				"DOMParser",
+				"XMLSerializer",
+				"ponyfill"
+			],
+			"homepage": "https://github.com/xmldom/xmldom",
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/xmldom/xmldom.git"
+			},
+			"main": "lib/index.js",
+			"types": "index.d.ts",
+			"files": [
+				"CHANGELOG.md",
+				"LICENSE",
+				"readme.md",
+				"SECURITY.md",
+				"index.d.ts",
+				"lib"
+			],
+			"config": {
+				"test_stack_size": 256
+			},
+			"scripts": {
+				"lint": "eslint examples lib test",
+				"format": "prettier --write examples lib test index.d.ts",
+				"format:check": "prettier --check examples lib test index.d.ts",
+				"changelog": "auto-changelog --unreleased-only",
+				"start": "nodemon --watch package.json --watch lib --watch test --exec 'npm --silent run test && npm --silent run lint'",
+				"test": "node --stack-size=$npm_package_config_test_stack_size ./node_modules/.bin/jest",
+				"fuzz": "jest --config=./jest.fuzz.config.js",
+				"test:types": "cd examples/typescript-node-es6 && ./pretest.sh 3 && ./pretest.sh 4 && ./pretest.sh 5 && node dist/index.js",
+				"testrelease": "npm test && eslint lib",
+				"version": "./changelog-has-version.sh",
+				"release": "np --no-yarn --test-script testrelease"
+			},
+			"engines": {
+				"node": ">=14.6"
+			},
+			"devDependencies": {
+				"@homer0/prettier-plugin-jsdoc": "10.0.1",
+				"auto-changelog": "2.5.0",
+				"eslint": "8.57.1",
+				"eslint-config-prettier": "10.1.8",
+				"eslint-plugin-anti-trojan-source": "1.1.2",
+				"eslint-plugin-es5": "1.5.0",
+				"eslint-plugin-n": "17.24.0",
+				"eslint-plugin-prettier": "5.5.5",
+				"get-stream": "6.0.1",
+				"jest": "29.7.0",
+				"nodemon": "3.1.14",
+				"np": "8.0.4",
+				"prettier": "3.8.1",
+				"xmltest": "2.0.3",
+				"yauzl": "3.3.0"
+			},
+			"bugs": {
+				"url": "https://github.com/xmldom/xmldom/issues"
+			},
+			"license": "MIT",
+			"auto-changelog": {
+				"prepend": true,
+				"remote": "origin",
+				"tagPrefix": "",
+				"template": "./auto-changelog.hbs"
+			},
+			"packageManager": "npm@11.12.1+sha512.cdca14b85d647b3192028d02aadbe82d75f79a446aceea9874be98e6d768f20ebd3555770a48d0e9906106007877bbc690f715e9372f2e2dc644a3c3157fb14c",
+			"_id": "@xmldom/xmldom@0.9.10",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/@xmldom/xmldom",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"alhadis.utils": {
+			"version": "v0.1.3",
+			"resolved": "file:../../../../Users/Alhadis/Labs/Utils",
+			"overridden": false,
+			"name": "alhadis.utils",
+			"files": [
+				"lib",
+				"index.*"
+			],
+			"description": "Battle-hardened suite of self-contained utility functions.",
+			"keywords": [
+				"utility",
+				"helper",
+				"functional",
+				"utils",
+				"browser"
+			],
+			"repository": "https://github.com/Alhadis/Utils",
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"license": "ISC",
+			"main": "index.mjs",
+			"type": "module",
+			"types": "./index.d.ts",
+			"engines": {
+				"node": ">=13.2.0"
+			},
+			"devDependencies": {
+				"@alhadis/eslint-config": "^2.3.3",
+				"jg": "Alhadis/JG",
+				"c8": "^7.8.0",
+				"chai": "^4.3.4",
+				"eslint": "^7.32.0",
+				"jsdoc": "^4.0.5",
+				"mocha": "^9.0.3",
+				"mocha-when": "^1.0.1",
+				"nyc": "^15.1.0"
+			},
+			"scripts": {
+				"lint": "make lint",
+				"test": "make test",
+				"prepare": "make"
+			},
+			"_id": "alhadis.utils@v0.1.3",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/alhadis.utils",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"asar": {
+			"version": "3.2.0",
+			"overridden": false,
+			"name": "asar",
+			"description": "Creating Electron app packages",
+			"main": "./lib/asar.js",
+			"types": "./lib/index.d.ts",
+			"bin": {
+				"asar": "bin/asar.js"
+			},
+			"files": [
+				"bin",
+				"lib",
+				"lib/index.d.ts"
+			],
+			"engines": {
+				"node": ">=10.12.0"
+			},
+			"license": "MIT",
+			"homepage": "https://github.com/electron/asar",
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/electron/asar.git"
+			},
+			"bugs": {
+				"url": "https://github.com/electron/asar/issues"
+			},
+			"scripts": {
+				"mocha": "xvfb-maybe electron-mocha --reporter spec && mocha --reporter spec",
+				"test": "npm run lint && npm run mocha",
+				"lint": "tsd && standard",
+				"standard": "standard",
+				"tsd": "tsd"
+			},
+			"standard": {
+				"env": {
+					"mocha": true
+				},
+				"globals": [
+					"BigInt"
+				]
+			},
+			"tsd": {
+				"directory": "test"
+			},
+			"optionalDependencies": {
+				"@types/glob": "^7.1.1"
+			},
+			"devDependencies": {
+				"@continuous-auth/semantic-release-npm": "^2.0.0",
+				"@semantic-release/changelog": "^5.0.0",
+				"electron": "^5.0.0",
+				"electron-mocha": "^8.2.1",
+				"lodash": "^4.17.15",
+				"mocha": "^7.1.1",
+				"rimraf": "^3.0.2",
+				"semantic-release": "^17.0.4",
+				"standard": "^14.3.3",
+				"tsd": "^0.11.0",
+				"xvfb-maybe": "^0.2.1"
+			},
+			"_id": "asar@3.2.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/asar",
+			"_dependencies": {
+				"chromium-pickle-js": "^0.2.0",
+				"commander": "^5.0.0",
+				"glob": "^7.1.6",
+				"minimatch": "^3.0.4",
+				"@types/glob": "^7.1.1"
+			},
+			"peerDependencies": {}
+		},
+		"atom-mocha": {
+			"version": "v2.2.2",
+			"resolved": "file:../../../../Users/Alhadis/Labs/Atom-Mocha",
+			"overridden": false,
+			"name": "atom-mocha",
+			"description": "Run Atom specs using Mocha and Chai.",
+			"repository": "https://github.com/Alhadis/Atom-Mocha",
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"license": "ISC",
+			"main": "./index.js",
+			"atomTestRunner": "./index.js",
+			"scripts": {
+				"lint": "npx eslint .",
+				"test": "atom -t ./spec",
+				"install": "node ./bin/post-install.js"
+			},
+			"engines": {
+				"atom": ">=1.35.0"
+			},
+			"files": [
+				"bin",
+				"lib",
+				"index.js"
+			],
+			"devDependencies": {
+				"@alhadis/eslint-config": "^2.3.3",
+				"atom-ts-transpiler": "^1.5.2",
+				"eslint": "^7.32.0",
+				"react": "^16.13.1",
+				"react-dom": "^16.13.1",
+				"typescript": "^3.8.3"
+			},
+			"atomTranspilers": [
+				{
+					"transpiler": "atom-ts-transpiler",
+					"glob": "spec/**/*.{ts,tsx}",
+					"options": {
+						"compilerOptions": {
+							"jsx": "react"
+						},
+						"cacheKeyFiles": [],
+						"verbose": false
+					}
+				}
+			],
+			"_id": "atom-mocha@v2.2.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/atom-mocha",
+			"_dependencies": {
+				"chai": "^4.3.4",
+				"chinotto": "^1.0.0",
+				"diff": "^5.0.0",
+				"mocha": "^9.0.3",
+				"mocha-when": "^1.0.1",
+				"print": "^1.2.0"
+			},
+			"peerDependencies": {}
+		},
+		"bun": {
+			"version": "1.3.14",
+			"overridden": false,
+			"name": "bun",
+			"description": "Bun is a fast all-in-one JavaScript runtime.",
+			"scripts": {
+				"postinstall": "node install.js"
+			},
+			"optionalDependencies": {
+				"@oven/bun-darwin-aarch64": "1.3.14",
+				"@oven/bun-darwin-x64": "1.3.14",
+				"@oven/bun-darwin-x64-baseline": "1.3.14",
+				"@oven/bun-linux-aarch64": "1.3.14",
+				"@oven/bun-linux-x64": "1.3.14",
+				"@oven/bun-linux-x64-baseline": "1.3.14",
+				"@oven/bun-linux-aarch64-musl": "1.3.14",
+				"@oven/bun-linux-x64-musl": "1.3.14",
+				"@oven/bun-linux-x64-musl-baseline": "1.3.14",
+				"@oven/bun-linux-aarch64-android": "1.3.14",
+				"@oven/bun-linux-x64-android": "1.3.14",
+				"@oven/bun-freebsd-aarch64": "1.3.14",
+				"@oven/bun-freebsd-x64": "1.3.14",
+				"@oven/bun-windows-x64": "1.3.14",
+				"@oven/bun-windows-x64-baseline": "1.3.14",
+				"@oven/bun-windows-aarch64": "1.3.14"
+			},
+			"bin": {
+				"bun": "bin/bun.exe",
+				"bunx": "bin/bunx.exe"
+			},
+			"os": [
+				"darwin",
+				"linux",
+				"android",
+				"freebsd",
+				"win32"
+			],
+			"cpu": [
+				"arm64",
+				"x64"
+			],
+			"keywords": [
+				"bun",
+				"bun.js",
+				"node",
+				"node.js",
+				"runtime",
+				"bundler",
+				"transpiler",
+				"typescript"
+			],
+			"homepage": "https://bun.com",
+			"bugs": "https://github.com/oven-sh/issues",
+			"license": "MIT",
+			"repository": "https://github.com/oven-sh/bun",
+			"_id": "bun@1.3.14",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/bun",
+			"_dependencies": {
+				"@oven/bun-darwin-aarch64": "1.3.14",
+				"@oven/bun-darwin-x64": "1.3.14",
+				"@oven/bun-darwin-x64-baseline": "1.3.14",
+				"@oven/bun-linux-aarch64": "1.3.14",
+				"@oven/bun-linux-x64": "1.3.14",
+				"@oven/bun-linux-x64-baseline": "1.3.14",
+				"@oven/bun-linux-aarch64-musl": "1.3.14",
+				"@oven/bun-linux-x64-musl": "1.3.14",
+				"@oven/bun-linux-x64-musl-baseline": "1.3.14",
+				"@oven/bun-linux-aarch64-android": "1.3.14",
+				"@oven/bun-linux-x64-android": "1.3.14",
+				"@oven/bun-freebsd-aarch64": "1.3.14",
+				"@oven/bun-freebsd-x64": "1.3.14",
+				"@oven/bun-windows-x64": "1.3.14",
+				"@oven/bun-windows-x64-baseline": "1.3.14",
+				"@oven/bun-windows-aarch64": "1.3.14"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"c8": {
+			"version": "9.0.0",
+			"overridden": false,
+			"name": "c8",
+			"description": "output coverage reports using Node.js' built in coverage",
+			"main": "./index.js",
+			"types": "./index.d.ts",
+			"bin": {
+				"c8": "bin/c8.js"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git@github.com:bcoe/c8.git"
+			},
+			"scripts": {
+				"test": "cross-env TS_NODE_SKIP_PROJECT=true node ./bin/c8.js mocha --timeout=10000 ./test/*.js",
+				"coverage": "cross-env TS_NODE_SKIP_PROJECT=true node ./bin/c8.js --check-coverage mocha --timeout=10000 ./test/*.js",
+				"test:snap": "cross-env CHAI_JEST_SNAPSHOT_UPDATE_ALL=true npm test",
+				"fix": "standard --fix",
+				"posttest": "standard"
+			},
+			"standard": {
+				"ignore": [
+					"test/fixtures"
+				]
+			},
+			"keywords": [
+				"coverage",
+				"v8",
+				"test",
+				"istanbul",
+				"profiler",
+				"inspector",
+				"node"
+			],
+			"author": "Ben Coe <ben@npmjs.com>",
+			"license": "ISC",
+			"devDependencies": {
+				"@types/node": "^20.0.0",
+				"chai": "^4.3.6",
+				"chai-jest-snapshot": "^2.0.0",
+				"cross-env": "^7.0.3",
+				"mocha": "^9.2.2",
+				"standard": "^16.0.4",
+				"ts-node": "^10.7.0",
+				"typescript": "^5.0.0"
+			},
+			"engines": {
+				"node": ">=14.14.0"
+			},
+			"files": [
+				"index.js",
+				"index.d.ts",
+				"lib",
+				"bin"
+			],
+			"_id": "c8@9.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/c8",
+			"_dependencies": {
+				"@bcoe/v8-coverage": "^0.2.3",
+				"@istanbuljs/schema": "^0.1.3",
+				"find-up": "^5.0.0",
+				"foreground-child": "^3.1.1",
+				"istanbul-lib-coverage": "^3.2.0",
+				"istanbul-lib-report": "^3.0.1",
+				"istanbul-reports": "^3.1.6",
+				"test-exclude": "^6.0.0",
+				"v8-to-istanbul": "^9.0.0",
+				"yargs": "^17.7.2",
+				"yargs-parser": "^21.1.1"
+			},
+			"peerDependencies": {}
+		},
+		"chai": {
+			"version": "4.5.0",
+			"overridden": false,
+			"name": "chai",
+			"author": "Jake Luer <jake@alogicalparadox.com>",
+			"description": "BDD/TDD assertion library for node.js and the browser. Test framework agnostic.",
+			"keywords": [
+				"test",
+				"assertion",
+				"assert",
+				"testing",
+				"chai"
+			],
+			"homepage": "http://chaijs.com",
+			"license": "MIT",
+			"contributors": [
+				"Jake Luer <jake@alogicalparadox.com>",
+				"Domenic Denicola <domenic@domenicdenicola.com> (http://domenicdenicola.com)",
+				"Veselin Todorov <hi@vesln.com>",
+				"John Firebaugh <john.firebaugh@gmail.com>"
+			],
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/chaijs/chai"
+			},
+			"bugs": {
+				"url": "https://github.com/chaijs/chai/issues"
+			},
+			"main": "./index",
+			"exports": {
+				".": {
+					"require": "./index.js",
+					"import": "./index.mjs"
+				},
+				"./*": "./*"
+			},
+			"scripts": {
+				"test": "make test"
+			},
+			"engines": {
+				"node": ">=4"
+			},
+			"devDependencies": {
+				"browserify": "^16.5.2",
+				"bump-cli": "^2.7.1",
+				"codecov": "^3.8.3",
+				"istanbul": "^0.4.5",
+				"karma": "^6.4.2",
+				"karma-chrome-launcher": "^2.2.0",
+				"karma-firefox-launcher": "^1.3.0",
+				"karma-mocha": "^2.0.1",
+				"karma-sauce-launcher": "^4.1.4",
+				"mocha": "^10.2.0"
+			},
+			"_id": "chai@4.5.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/chai",
+			"_dependencies": {
+				"assertion-error": "^1.1.0",
+				"check-error": "^1.0.3",
+				"deep-eql": "^4.1.3",
+				"get-func-name": "^2.0.2",
+				"loupe": "^2.3.6",
+				"pathval": "^1.1.1",
+				"type-detect": "^4.1.0"
+			},
+			"peerDependencies": {}
+		},
+		"clean-css-cli": {
+			"version": "5.6.3",
+			"overridden": false,
+			"name": "clean-css-cli",
+			"description": "A command-line interface to clean-css CSS optimization library",
+			"scripts": {
+				"check": "jshint ./bin/cleancss .",
+				"prepublish": "npm run check",
+				"test": "vows"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git+https://github.com/clean-css/clean-css-cli.git"
+			},
+			"keywords": [
+				"css",
+				"optimizer",
+				"minifier"
+			],
+			"bin": {
+				"cleancss": "bin/cleancss"
+			},
+			"author": "Jakub Pawlowicz <contact@jakubpawlowicz.com>",
+			"license": "MIT",
+			"bugs": {
+				"url": "https://github.com/clean-css/clean-css-cli/issues"
+			},
+			"main": "index.js",
+			"files": [
+				"bin",
+				"History.md",
+				"index.js",
+				"LICENSE",
+				"README.md"
+			],
+			"homepage": "https://github.com/clean-css/clean-css-cli#readme",
+			"devDependencies": {
+				"http-proxy": "1.x",
+				"jshint": "^2.13.0",
+				"source-map": "0.5.x",
+				"vows": "^0.8.3"
+			},
+			"engines": {
+				"node": ">= 10.12.0"
+			},
+			"_id": "clean-css-cli@5.6.3",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/clean-css-cli",
+			"_dependencies": {
+				"chokidar": "^3.5.2",
+				"clean-css": "^5.3.3",
+				"commander": "7.x",
+				"glob": "^7.1.6"
+			},
+			"peerDependencies": {}
+		},
+		"coffeelint": {
+			"version": "2.1.0",
+			"overridden": false,
+			"name": "coffeelint",
+			"description": "Lint your CoffeeScript",
+			"homepage": "http://www.coffeelint.org",
+			"keywords": [
+				"lint",
+				"coffeescript",
+				"coffee-script"
+			],
+			"author": "Matthew Perpick <clutchski@gmail.com>",
+			"main": "./lib/coffeelint.js",
+			"engines": {
+				"npm": ">=1.3.7",
+				"node": ">=6.9.1"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/clutchski/coffeelint.git"
+			},
+			"bin": {
+				"coffeelint": "bin/coffeelint"
+			},
+			"devDependencies": {
+				"vows": ">=0.8.1",
+				"underscore": ">=1.4.4"
+			},
+			"license": "MIT",
+			"scripts": {
+				"pretest": "cake compile",
+				"test": "./vowsrunner.js --spec test/*.coffee test/*.litcoffee",
+				"testrule": "npm run compile && ./vowsrunner.js --spec",
+				"posttest": "npm run lint",
+				"prepublish": "cake prepublish",
+				"postpublish": "cake postpublish",
+				"publish": "cake publish",
+				"lint": "cake compile && ./bin/coffeelint .",
+				"lint-csv": "cake compile && ./bin/coffeelint --csv .",
+				"lint-jslint": "cake compile && ./bin/coffeelint --jslint .",
+				"compile": "cake compile"
+			},
+			"_id": "coffeelint@2.1.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/coffeelint",
+			"_dependencies": {
+				"coffeescript": "^2.1.0",
+				"glob": "^7.0.6",
+				"ignore": "^3.0.9",
+				"optimist": "^0.6.1",
+				"resolve": "^0.6.3",
+				"strip-json-comments": "^1.0.2"
+			},
+			"peerDependencies": {}
+		},
+		"cson": {
+			"version": "8.4.0",
+			"overridden": false,
+			"name": "cson",
+			"title": "CSON",
+			"license": "Artistic-2.0",
+			"description": "CoffeeScript-Object-Notation Parser. Same as JSON but for CoffeeScript objects.",
+			"homepage": "https://github.com/bevry/cson",
+			"funding": {
+				"url": "https://bevry.me/fund"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git+https://github.com/bevry/cson.git"
+			},
+			"bugs": {
+				"url": "https://github.com/bevry/cson/issues"
+			},
+			"keywords": [
+				"coffeescript",
+				"cson",
+				"esnext",
+				"javascript",
+				"node",
+				"parse",
+				"stringify"
+			],
+			"badges": {
+				"list": [
+					"githubworkflow",
+					"npmversion",
+					"npmdownloads",
+					"---",
+					"githubsponsors",
+					"thanksdev",
+					"patreon",
+					"liberapay",
+					"buymeacoffee",
+					"opencollective",
+					"crypto",
+					"paypal",
+					"---",
+					"discord",
+					"twitch"
+				],
+				"config": {
+					"githubWorkflow": "bevry",
+					"githubSponsorsUsername": "balupton",
+					"thanksdevGithubUsername": "bevry",
+					"buymeacoffeeUsername": "balupton",
+					"cryptoURL": "https://bevry.me/crypto",
+					"flattrUsername": "balupton",
+					"liberapayUsername": "bevry",
+					"opencollectiveUsername": "bevry",
+					"patreonUsername": "bevry",
+					"paypalURL": "https://bevry.me/paypal",
+					"wishlistURL": "https://bevry.me/wishlist",
+					"discordServerID": "1147436445783560193",
+					"discordServerInvite": "nQuXddV7VP",
+					"twitchUsername": "balupton",
+					"githubUsername": "bevry",
+					"githubRepository": "cson",
+					"githubSlug": "bevry/cson",
+					"npmPackageName": "cson"
+				}
+			},
+			"author": "Benjamin Lupton <b@lupton.cc> (https://balupton.com) (https://github.com/balupton)",
+			"authors": [
+				"Benjamin Lupton <b@lupton.cc> (https://balupton.com) (https://github.com/balupton): Accelerating collaborative wisdom."
+			],
+			"maintainers": [
+				"Benjamin Lupton <b@lupton.cc> (https://balupton.com) (https://github.com/balupton): Accelerating collaborative wisdom."
+			],
+			"contributors": [
+				"Attila Oláh <atl@google.com> (https://attilaolah.eu) (https://github.com/attilaolah)",
+				"Attila Oláh <attilaolah@google.com> (https://attilaolah.eu)",
+				"Benjamin Lupton <b@lupton.cc> (https://balupton.com) (https://github.com/balupton)",
+				"Claudius Nicolae <claudius.nicolae@gmail.com> (https://github.com/clyfe)",
+				"evinugur (https://github.com/evinugur)",
+				"Jason Karns <jason.karns@gmail.com> (https://jasonkarns.com) (https://github.com/jasonkarns)",
+				"Joël Perras <joel@nerderati.com> (https://nerderati.com) (https://github.com/jperras)",
+				"Linus G Thiel <linus@hanssonlarsson.se> (https://yesbabyyes.se) (https://github.com/linus)",
+				"Rob Loach <robloach@gmail.com> (https://robloach.net) (https://github.com/RobLoach)",
+				"Ryan LeFevre <meltingice8917@gmail.com> (https://github.com/meltingice)",
+				"Tushar Kant <me@tushar.works> (https://github.com/nanuclickity)",
+				"Zearin (https://github.com/Zearin)",
+				"ZHANG Cheng <czhang.oss@gmail.com> (https://github.com/zhangcheng)"
+			],
+			"sponsors": [
+				"Andrew Nesbitt (https://nesbitt.io) (https://github.com/andrew): Software engineer and researcher",
+				"Balsa <hello@balsa.com> (https://balsa.com) (https://github.com/balsa): We're Balsa, and we're building tools for builders.",
+				"Codecov <hello-codecov@sentry.io> (https://codecov.io) (https://github.com/codecov): Empower developers with tools to improve code quality and testing.",
+				"Poonacha Medappa (https://poonachamedappa.com) (https://github.com/km-Poonacha)",
+				"Rob Morris <rob@prismatik.com.au> (https://github.com/Rob-Morris)",
+				"Sentry (https://sentry.io) (https://github.com/getsentry): Real-time crash reporting for your web apps, mobile apps, and games.",
+				"Syntax <scott@syntax.fm> (https://syntax.fm) (https://github.com/syntaxfm): Syntax Podcast"
+			],
+			"donors": [
+				"Andrew Nesbitt (https://nesbitt.io) (https://github.com/andrew)",
+				"Armen Mkrtchian (https://mogoni.dev) (https://github.com/Armenm)",
+				"Balsa <hello@balsa.com> (https://balsa.com) (https://github.com/balsa)",
+				"Chad (https://opencollective.com/chad8)",
+				"Codecov <hello-codecov@sentry.io> (https://codecov.io) (https://github.com/codecov)",
+				"dr.dimitru (https://veliovgroup.com) (https://github.com/dr-dimitru)",
+				"Elliott Ditman (https://elliottditman.com) (https://github.com/elliottditman)",
+				"entroniq (https://gitlab.com/entroniq) (https://thanks.dev/d/gl/entroniq)",
+				"GitHub (https://github.com/about) (https://github.com/github)",
+				"Hunter Beast (https://cryptoquick.com) (https://github.com/cryptoquick)",
+				"Jean-Luc Geering (https://github.com/jlgeering) (https://opencollective.com/jlgeering) (https://twitter.com/jlgeering)",
+				"Michael Duane Mooring (https://mdm.cc) (https://github.com/mikeumus) (https://opencollective.com/mikeumus) (https://twitter.com/mikeumus)",
+				"Michael Harry Scepaniak <mhs1.sys@gmail.com> (https://michaelscepaniak.com) (https://github.com/hispanic)",
+				"Mohammed Shah <shah@idk.uno> (https://github.com/smashah) (https://thanks.dev/d/gh/smashah) (https://twitter.com/smashah)",
+				"Mr. Henry <hello@mrhenry.be> (https://mrhenry.be) (https://github.com/mrhenry)",
+				"Nermal <nermalcat69@skiff.com> (https://arjunaditya.vercel.app) (https://github.com/nermalcat69)",
+				"Pleo (https://pleo.io) (https://github.com/pleo-io)",
+				"Poonacha Medappa (https://poonachamedappa.com) (https://github.com/km-Poonacha)",
+				"Rob Morris <rob@prismatik.com.au> (https://github.com/Rob-Morris)",
+				"Robert de Forest <guitar.robot@gmail.com> (https://github.com/rdeforest)",
+				"Sentry (https://sentry.io) (https://github.com/getsentry)",
+				"ServieJS (https://github.com/serviejs) (https://thanks.dev/d/gh/serviejs)",
+				"Skunk Team (https://skunk.team) (https://github.com/skunkteam)",
+				"Syntax <scott@syntax.fm> (https://syntax.fm) (https://github.com/syntaxfm)",
+				"WriterJohnBuck (https://github.com/WriterJohnBuck)"
+			],
+			"engines": {
+				"node": ">=6"
+			},
+			"editions": [
+				{
+					"description": "CoffeeScript source code with Require for modules",
+					"directory": "source",
+					"entry": "index.coffee",
+					"tags": [
+						"source",
+						"coffeescript",
+						"require"
+					],
+					"engines": false
+				},
+				{
+					"description": "CoffeeScript compiled for Node.js 6 || 8 || 10 || 12 || 14 || 16 || 18 || 20 || 21 with Require for modules",
+					"directory": "edition-esnext",
+					"entry": "index.js",
+					"tags": [
+						"compiled",
+						"javascript",
+						"esnext",
+						"require"
+					],
+					"engines": {
+						"node": "6 || 8 || 10 || 12 || 14 || 16 || 18 || 20 || 21"
+					}
+				}
+			],
+			"bin": {
+				"cson": "bin.cjs",
+				"cson2json": "bin.cjs",
+				"json2cson": "bin.cjs"
+			},
+			"type": "commonjs",
+			"main": "edition-esnext/index.js",
+			"devDependencies": {
+				"assert-helpers": "^11.12.0",
+				"coffeelint": "^2.1.0",
+				"coffeescript": "^2.7.0",
+				"kava": "^7.8.0",
+				"projectz": "^4.1.1",
+				"safeps": "^11.6.0",
+				"valid-directory": "^4.8.0"
+			},
+			"scripts": {
+				"our:bin": "node ./bin.cjs",
+				"our:clean": "rm -rf ./docs ./edition* ./es2015 ./es5 ./out ./.next",
+				"our:compile": "npm run our:compile:edition-esnext",
+				"our:compile:edition-esnext": "coffee -bco ./edition-esnext ./source && printf '%s' '{\"type\": \"commonjs\"}' > edition-esnext/package.json",
+				"our:deploy": "printf '%s\n' 'no need for this project'",
+				"our:meta": "npm run our:meta:projectz",
+				"our:meta:projectz": "projectz --offline",
+				"our:release": "npm run our:release:prepare && npm run our:release:check-changelog && npm run our:release:check-dirty && npm run our:release:tag && npm run our:release:push",
+				"our:release:check-changelog": "cat ./HISTORY.md | grep \"v$npm_package_version\" || (printf '%s\n' \"add a changelog entry for v$npm_package_version\" && exit -1)",
+				"our:release:check-dirty": "git diff --exit-code",
+				"our:release:prepare": "npm run our:clean && npm run our:compile && npm run our:test && npm run our:meta",
+				"our:release:push": "git push origin && git push origin --tags",
+				"our:release:tag": "export MESSAGE=$(cat ./HISTORY.md | sed -n \"/## v$npm_package_version/,/##/p\" | sed 's/## //' | awk 'NR>1{print buf}{buf = $0}') && test \"$MESSAGE\" || (printf '%s\n' 'proper changelog entry not found' && exit -1) && git tag \"v$npm_package_version\" -am \"$MESSAGE\"",
+				"our:setup": "npm run our:setup:install",
+				"our:setup:install": "npm install",
+				"our:test": "npm run our:verify && npm test",
+				"our:verify": "npm run our:verify:coffeelint",
+				"our:verify:coffeelint": "coffeelint ./source",
+				"test": "node ./edition-esnext/test.js"
+			},
+			"testen": {
+				"serial": true
+			},
+			"_id": "cson@8.4.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/cson",
+			"_dependencies": {
+				"cson-parser": "^4.0.9",
+				"extract-opts": "^5.8.0",
+				"requirefresh": "^5.13.0",
+				"safefs": "^8.9.0"
+			},
+			"peerDependencies": {}
+		},
+		"decaffeinate": {
+			"version": "8.1.4",
+			"overridden": false,
+			"name": "decaffeinate",
+			"description": "Move your CoffeeScript source to modern JavaScript.",
+			"keywords": [
+				"coffee",
+				"coffee-script",
+				"convert",
+				"es3",
+				"es6",
+				"esnext"
+			],
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/decaffeinate/decaffeinate.git"
+			},
+			"license": "MIT",
+			"author": "Brian Donovan",
+			"contributors": [
+				"Alan Pierce <alangpierce@gmail.com>"
+			],
+			"main": "dist/index.js",
+			"module": "dist/index.mjs",
+			"types": "dist/index.d.ts",
+			"exports": {
+				".": {
+					"types": "./dist/index.d.ts",
+					"import": "./dist/index.mjs",
+					"require": "./dist/index.js"
+				}
+			},
+			"bin": {
+				"decaffeinate": "bin/decaffeinate"
+			},
+			"files": [
+				"bin",
+				"dist"
+			],
+			"scripts": {
+				"prebuild": "rimraf dist && mkdirp dist && pnpm lint",
+				"build": "tsup",
+				"lint": "eslint --ext .ts src script test",
+				"lint:fix": "pnpm lint --fix",
+				"prepublishOnly": "pnpm build",
+				"test": "is-ci test:ci test:watch",
+				"test:ci": "jest --ci --maxWorkers=2",
+				"test:watch": "jest --watch",
+				"update-website": "./script/update-website"
+			},
+			"husky": {
+				"hooks": {
+					"pre-commit": "lint-staged"
+				}
+			},
+			"lint-staged": {
+				"*.{ts,js,md,json}": [
+					"prettier --write"
+				],
+				"package.json": [
+					"sort-package-json"
+				]
+			},
+			"packageManager": "pnpm@7.20.0",
+			"devDependencies": {
+				"@babel/core": "^7.12.3",
+				"@babel/preset-env": "^7.12.1",
+				"@babel/traverse": "^7.12.5",
+				"@jest/types": "^29.3.1",
+				"@types/babel__core": "^7.1.12",
+				"@types/babel__generator": "^7.6.2",
+				"@types/babel__template": "^7.0.3",
+				"@types/babel__traverse": "^7.0.15",
+				"@types/fs-extra": "^9.0.1",
+				"@types/jest": "^29.2.4",
+				"@types/mz": "^2.7.0",
+				"@types/node": "^17.0.39",
+				"@typescript-eslint/eslint-plugin": "^5.47.1",
+				"@typescript-eslint/parser": "^5.47.1",
+				"esbuild": "^0.16.11",
+				"esbuild-runner": "^2.2.1",
+				"eslint": "^8.17.0",
+				"eslint-config-prettier": "^8.5.0",
+				"eslint-plugin-import": "^2.26.0",
+				"eslint-plugin-jest": "^26.4.6",
+				"eslint-plugin-prettier": "^4.0.0",
+				"fs-extra": "^10.1.0",
+				"husky": "^8.0.1",
+				"jest": "^29.3.1",
+				"lint-staged": "^13.0.0",
+				"mkdirp": "^1.0.4",
+				"prettier": "^2.8.1",
+				"rimraf": "^3.0.2",
+				"sort-package-json": "^1.57.0",
+				"ts-jest": "^29.0.3",
+				"tsup": "^6.5.0",
+				"typescript": "^4.9.4"
+			},
+			"engines": {
+				"node": ">=8"
+			},
+			"publishConfig": {
+				"registry": "https://registry.npmjs.org/"
+			},
+			"release": {
+				"branches": [
+					"main"
+				]
+			},
+			"_id": "decaffeinate@8.1.4",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/decaffeinate",
+			"_dependencies": {
+				"@babel/types": "^7.12.6",
+				"@codemod/core": "^2.0.1",
+				"@codemod/parser": "^1.2.1",
+				"@resugar/codemod-declarations-block-scope": "^1.0.3",
+				"@resugar/codemod-functions-arrow": "^1.0.2",
+				"@resugar/codemod-modules-commonjs": "^1.0.5",
+				"@resugar/codemod-objects-concise": "^1.0.2",
+				"@resugar/codemod-objects-destructuring": "^1.0.1",
+				"@resugar/codemod-objects-shorthand": "^1.0.1",
+				"@resugar/codemod-strings-template": "^1.0.1",
+				"add-variable-declarations": "^6.0.0",
+				"automatic-semicolon-insertion": "^3.0.2",
+				"coffee-lex": "^9.3.2",
+				"decaffeinate-coffeescript": "1.12.7-patch.4",
+				"decaffeinate-coffeescript2": "2.2.1-patch.6",
+				"decaffeinate-parser": "^23.0.1",
+				"detect-indent": "^4.0.0",
+				"is-ci-cli": "^2.2.0",
+				"lines-and-columns": "^2.0.3",
+				"magic-string": "^0.30.0",
+				"mz": "^2.7.0",
+				"tslib": "^2.4.0"
+			},
+			"peerDependencies": {}
+		},
+		"decimal128": {
+			"version": "13.0.0",
+			"overridden": false,
+			"name": "decimal128",
+			"main": "src/decimal128.js",
+			"type": "module",
+			"description": "Partial implementation of IEEE 754 Decimal128 decimal floating-point numbers",
+			"directories": {
+				"test": "tests"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/jessealama/decimal128.js.git"
+			},
+			"sideEffects": false,
+			"scripts": {
+				"test": "jest",
+				"format": "prettier . --write",
+				"lint": "prettier . --check",
+				"coverage": "npx c8 npx jest"
+			},
+			"prettier": {
+				"trailingComma": "es5",
+				"tabWidth": 4,
+				"semi": true,
+				"singleQuote": false
+			},
+			"keywords": [
+				"decimal",
+				"float",
+				"number",
+				"IEEE",
+				"bigdecimal"
+			],
+			"author": "Jesse Alama <jesse@igalia.com>",
+			"license": "ISC",
+			"devDependencies": {
+				"@types/jest": "^29.5.1",
+				"c8": "^9.1.0",
+				"jest": "^29.5.0",
+				"jest-light-runner": "^0.6.0",
+				"prettier": "^3.0.0",
+				"ts-jest": "^29.1.0",
+				"typescript": "^5.1.3"
+			},
+			"licenses": [
+				{
+					"type": "BSD-2-Clause",
+					"url": "https://opensource.org/license/bsd-2-clause/"
+				}
+			],
+			"exports": {
+				".": "./src/decimal128.mjs"
+			},
+			"_id": "decimal128@13.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/decimal128",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"dotenv-expand": {
+			"version": "11.0.6",
+			"overridden": false,
+			"name": "dotenv-expand",
+			"description": "Expand environment variables using dotenv",
+			"main": "lib/main.js",
+			"types": "lib/main.d.ts",
+			"exports": {
+				".": {
+					"require": "./lib/main.js",
+					"types": "./lib/main.d.ts",
+					"default": "./lib/main.js"
+				},
+				"./config": "./config.js",
+				"./config.js": "./config.js",
+				"./package.json": "./package.json"
+			},
+			"scripts": {
+				"dts-check": "tsc --project tests/types/tsconfig.json",
+				"lint": "standard",
+				"pretest": "npm run lint && npm run dts-check",
+				"test": "tap tests/*.js --100 -Rspec",
+				"test:coverage": "tap --coverage-report=lcov",
+				"prerelease": "npm test",
+				"release": "standard-version"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/motdotla/dotenv-expand"
+			},
+			"funding": {
+				"url": "https://dotenvx.com"
+			},
+			"author": "motdotla",
+			"keywords": [
+				"dotenv",
+				"expand",
+				"variables",
+				"interpolation",
+				"substitution",
+				"env",
+				".env"
+			],
+			"readmeFilename": "README.md",
+			"license": "BSD-2-Clause",
+			"devDependencies": {
+				"@types/node": "^18.11.3",
+				"standard": "^16.0.4",
+				"standard-version": "^9.5.0",
+				"tap": "^16.3.0",
+				"typescript": "^4.5.4"
+			},
+			"engines": {
+				"node": ">=12"
+			},
+			"_id": "dotenv-expand@11.0.6",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/dotenv-expand",
+			"_dependencies": {
+				"dotenv": "^16.4.4"
+			},
+			"peerDependencies": {}
+		},
+		"dotenv": {
+			"version": "16.4.5",
+			"overridden": false,
+			"name": "dotenv",
+			"description": "Loads environment variables from .env file",
+			"main": "lib/main.js",
+			"types": "lib/main.d.ts",
+			"exports": {
+				".": {
+					"types": "./lib/main.d.ts",
+					"require": "./lib/main.js",
+					"default": "./lib/main.js"
+				},
+				"./config": "./config.js",
+				"./config.js": "./config.js",
+				"./lib/env-options": "./lib/env-options.js",
+				"./lib/env-options.js": "./lib/env-options.js",
+				"./lib/cli-options": "./lib/cli-options.js",
+				"./lib/cli-options.js": "./lib/cli-options.js",
+				"./package.json": "./package.json"
+			},
+			"scripts": {
+				"dts-check": "tsc --project tests/types/tsconfig.json",
+				"lint": "standard",
+				"lint-readme": "standard-markdown",
+				"pretest": "npm run lint && npm run dts-check",
+				"test": "tap tests/*.js --100 -Rspec",
+				"test:coverage": "tap --coverage-report=lcov",
+				"prerelease": "npm test",
+				"release": "standard-version"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/motdotla/dotenv.git"
+			},
+			"funding": {
+				"url": "https://dotenvx.com"
+			},
+			"keywords": [
+				"dotenv",
+				"env",
+				".env",
+				"environment",
+				"variables",
+				"config",
+				"settings"
+			],
+			"readmeFilename": "README.md",
+			"license": "BSD-2-Clause",
+			"devDependencies": {
+				"@definitelytyped/dtslint": "^0.0.133",
+				"@types/node": "^18.11.3",
+				"decache": "^4.6.1",
+				"sinon": "^14.0.1",
+				"standard": "^17.0.0",
+				"standard-markdown": "^7.1.0",
+				"standard-version": "^9.5.0",
+				"tap": "^16.3.0",
+				"tar": "^6.1.11",
+				"typescript": "^4.8.4"
+			},
+			"engines": {
+				"node": ">=12"
+			},
+			"browser": {
+				"fs": false
+			},
+			"_id": "dotenv@16.4.5",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/dotenv",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"electron": {
+			"version": "28.1.3",
+			"overridden": false,
+			"name": "electron",
+			"main": "index.js",
+			"types": "electron.d.ts",
+			"bin": {
+				"electron": "cli.js"
+			},
+			"scripts": {
+				"postinstall": "node install.js"
+			},
+			"engines": {
+				"node": ">= 12.20.55"
+			},
+			"repository": "https://github.com/electron/electron",
+			"description": "Build cross platform desktop apps with JavaScript, HTML, and CSS",
+			"license": "MIT",
+			"author": "Electron Community",
+			"keywords": [
+				"electron"
+			],
+			"_id": "electron@28.1.3",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/electron",
+			"_dependencies": {
+				"@electron/get": "^2.0.0",
+				"@types/node": "^18.11.18",
+				"extract-zip": "^2.0.1"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"eslint-plugin-import": {
+			"version": "2.32.0",
+			"overridden": false,
+			"name": "eslint-plugin-import",
+			"description": "Import with sanity.",
+			"engines": {
+				"node": ">=4"
+			},
+			"main": "lib/index.js",
+			"types": "index.d.ts",
+			"directories": {
+				"test": "tests"
+			},
+			"files": [
+				"*.md",
+				"!{CONTRIBUTING,RELEASE}.md",
+				"LICENSE",
+				"docs",
+				"lib",
+				"config",
+				"memo-parser/{*.js,LICENSE,*.md}",
+				"index.d.ts"
+			],
+			"scripts": {
+				"prebuild": "rimraf lib",
+				"build": "babel --quiet --out-dir lib src",
+				"postbuild": "npm run copy-metafiles",
+				"copy-metafiles": "node --require babel-register ./scripts/copyMetafiles",
+				"watch": "npm run tests-only -- -- --watch",
+				"pretest": "linklocal",
+				"posttest": "eslint . && npm run update:eslint-docs -- --check && markdownlint \"**/*.md\"",
+				"mocha": "cross-env BABEL_ENV=test nyc mocha",
+				"tests-only": "npm run mocha tests/src",
+				"test": "npm run tests-only",
+				"test-compiled": "npm run prepublish && BABEL_ENV=testCompiled mocha --compilers js:babel-register tests/src",
+				"test-all": "node --require babel-register ./scripts/testAll",
+				"test-examples": "npm run build && npm run test-example:legacy && npm run test-example:flat && npm run test-example:v9",
+				"test-example:legacy": "cd examples/legacy && npm install && npm run lint",
+				"test-example:flat": "cd examples/flat && npm install && npm run lint",
+				"test-example:v9": "cd examples/v9 && npm install && npm run lint",
+				"test-types": "npx --package typescript@latest tsc --noEmit index.d.ts",
+				"prepublishOnly": "safe-publish-latest && npm run build",
+				"prepublish": "not-in-publish || npm run prepublishOnly",
+				"preupdate:eslint-docs": "npm run build",
+				"update:eslint-docs": "eslint-doc-generator --rule-doc-title-format prefix-name --rule-doc-section-options false --rule-list-split meta.docs.category --ignore-config stage-0 --config-emoji recommended,☑️"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/import-js/eslint-plugin-import"
+			},
+			"keywords": [
+				"eslint",
+				"eslintplugin",
+				"eslint-plugin",
+				"es6",
+				"jsnext",
+				"modules",
+				"import",
+				"export"
+			],
+			"author": "Ben Mosher <me@benmosher.com>",
+			"license": "MIT",
+			"bugs": {
+				"url": "https://github.com/import-js/eslint-plugin-import/issues"
+			},
+			"homepage": "https://github.com/import-js/eslint-plugin-import",
+			"devDependencies": {
+				"@angular-eslint/template-parser": "^13.5.0",
+				"@eslint/import-test-order-redirect-scoped": "file:./tests/files/order-redirect-scoped",
+				"@test-scope/some-module": "file:./tests/files/symlinked-module",
+				"@types/eslint": "^8.56.12",
+				"@typescript-eslint/parser": "^2.23.0 || ^3.3.0 || ^4.29.3 || ^5.10.0",
+				"babel-cli": "^6.26.0",
+				"babel-core": "^6.26.3",
+				"babel-eslint": "=8.0.3 || ^8.2.6",
+				"babel-plugin-istanbul": "^4.1.6",
+				"babel-plugin-module-resolver": "^2.7.1",
+				"babel-preset-airbnb": "^2.6.0",
+				"babel-preset-flow": "^6.23.0",
+				"babel-register": "^6.26.0",
+				"babylon": "^6.18.0",
+				"chai": "^4.3.10",
+				"cross-env": "^4.0.0",
+				"escope": "^3.6.0",
+				"eslint": "^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9",
+				"eslint-doc-generator": "^1.6.1",
+				"eslint-import-resolver-node": "file:./resolvers/node",
+				"eslint-import-resolver-typescript": "^1.0.2 || ^1.1.1",
+				"eslint-import-resolver-webpack": "file:./resolvers/webpack",
+				"eslint-import-test-order-redirect": "file:./tests/files/order-redirect",
+				"eslint-module-utils": "file:./utils",
+				"eslint-plugin-eslint-plugin": "^2.3.0",
+				"eslint-plugin-import": "2.x",
+				"eslint-plugin-json": "^2.1.2",
+				"find-babel-config": "=1.2.0",
+				"fs-copy-file-sync": "^1.1.1",
+				"glob": "^7.2.3",
+				"in-publish": "^2.0.1",
+				"jackspeak": "=2.1.1",
+				"jsonc-parser": "=3.2.0",
+				"linklocal": "^2.8.2",
+				"lodash.isarray": "^4.0.0",
+				"markdownlint-cli": "~0.35",
+				"mocha": "^3.5.3",
+				"npm-which": "^3.0.1",
+				"nyc": "^11.9.0",
+				"redux": "^3.7.2",
+				"rimraf": "^2.7.1",
+				"safe-publish-latest": "^2.0.0",
+				"sinon": "^2.4.1",
+				"tmp": "^0.2.1",
+				"typescript": "^2.8.1 || ~3.9.5 || ~4.5.2",
+				"typescript-eslint-parser": "^15 || ^20 || ^22"
+			},
+			"peerDependencies": {
+				"eslint": "^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9"
+			},
+			"_id": "eslint-plugin-import@2.32.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/eslint-plugin-import",
+			"_dependencies": {
+				"@rtsao/scc": "^1.1.0",
+				"array-includes": "^3.1.9",
+				"array.prototype.findlastindex": "^1.2.6",
+				"array.prototype.flat": "^1.3.3",
+				"array.prototype.flatmap": "^1.3.3",
+				"debug": "^3.2.7",
+				"doctrine": "^2.1.0",
+				"eslint-import-resolver-node": "^0.3.9",
+				"eslint-module-utils": "^2.12.1",
+				"hasown": "^2.0.2",
+				"is-core-module": "^2.16.1",
+				"is-glob": "^4.0.3",
+				"minimatch": "^3.1.2",
+				"object.fromentries": "^2.0.8",
+				"object.groupby": "^1.0.3",
+				"object.values": "^1.2.1",
+				"semver": "^6.3.1",
+				"string.prototype.trimend": "^1.0.9",
+				"tsconfig-paths": "^3.15.0"
+			}
+		},
+		"eslint-plugin-promise": {
+			"version": "7.3.0",
+			"overridden": false,
+			"name": "eslint-plugin-promise",
+			"description": "Enforce best practices for JavaScript promises",
+			"main": "index.js",
+			"type": "commonjs",
+			"keywords": [
+				"eslint",
+				"eslintplugin",
+				"eslint-plugin",
+				"promise",
+				"promises"
+			],
+			"homepage": "https://github.com/eslint-community/eslint-plugin-promise",
+			"bugs": "https://github.com/eslint-community/eslint-plugin-promise/issues",
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/eslint-community/eslint-plugin-promise"
+			},
+			"license": "ISC",
+			"author": "jden <jason@denizac.org>",
+			"contributors": [
+				"Brett Zamir",
+				"Aadit M Shah <aaditmshah@aadit.codes> (https://aadit.codes/)"
+			],
+			"scripts": {
+				"format": "prettier --write . && eslint . --fix",
+				"lint": "npm-run-all \"lint:*\"",
+				"lint:eslint-docs": "npm run update:eslint-docs && git diff --exit-code",
+				"lint:js": "eslint --report-unused-disable-directives .",
+				"prepare": "husky",
+				"test": "jest --coverage",
+				"update:eslint-docs": "eslint-doc-generator && npm run format"
+			},
+			"lint-staged": {
+				"{README.md,CONTRIBUTING.md}": [
+					"doctoc --maxlevel 3 --notitle"
+				],
+				"*.js": [
+					"prettier --write",
+					"eslint --report-unused-disable-directives --fix"
+				],
+				"*.+(json|md)": [
+					"prettier --write"
+				]
+			},
+			"prettier": {
+				"proseWrap": "always",
+				"semi": false,
+				"singleQuote": true
+			},
+			"jest": {
+				"coverageThreshold": {
+					"global": {
+						"branches": 100,
+						"functions": 100,
+						"lines": 100,
+						"statements": 100
+					}
+				},
+				"collectCoverageFrom": [
+					"rules/*.js",
+					"rules/*/*.js",
+					"!rules/lib/eslint-compat.js"
+				],
+				"testPathIgnorePatterns": [
+					"__tests__/rule-tester.js"
+				]
+			},
+			"devDependencies": {
+				"@typescript-eslint/parser": "^7.17.0",
+				"doctoc": "^2.2.1",
+				"eslint": "^8.56.0",
+				"eslint-config-prettier": "^9.1.0",
+				"eslint-doc-generator": "^1.7.1",
+				"eslint-plugin-eslint-plugin": "^6.2.0",
+				"eslint-plugin-jest": "^28.6.0",
+				"eslint-plugin-n": "^17.9.0",
+				"eslint-plugin-prettier": "^5.2.1",
+				"globals": "^15.8.0",
+				"husky": "^9.1.1",
+				"jest": "^29.7.0",
+				"lint-staged": "^15.2.7",
+				"npm-run-all2": "^6.2.2",
+				"prettier": "^3.3.3",
+				"typescript": "~5.7.0"
+			},
+			"peerDependencies": {
+				"eslint": "^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0"
+			},
+			"engines": {
+				"node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+			},
+			"funding": {
+				"url": "https://opencollective.com/eslint"
+			},
+			"_id": "eslint-plugin-promise@7.3.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/eslint-plugin-promise",
+			"_dependencies": {
+				"@eslint-community/eslint-utils": "^4.4.0"
+			}
+		},
+		"eslint-plugin-regexp": {
+			"version": "2.10.0",
+			"overridden": false,
+			"name": "eslint-plugin-regexp",
+			"description": "ESLint plugin for finding RegExp mistakes and RegExp style guide violations.",
+			"engines": {
+				"node": "^18 || >=20"
+			},
+			"main": "dist/index.js",
+			"types": "dist/index.d.ts",
+			"files": [
+				"dist"
+			],
+			"scripts": {
+				"prebuild": "npm run -s clean",
+				"build": "tsc --project ./tsconfig.build.json",
+				"clean": "rimraf .nyc_output dist coverage",
+				"lint": "npm-run-all \"lint:*\"",
+				"lint:js": "eslint .",
+				"lint:docs": "markdownlint \"**/*.md\"",
+				"eslint-fix": "eslint . --fix",
+				"pretest": "npm run build",
+				"test:base": "mocha --require ts-node/register/transpile-only  \"tests/**/*.ts\" --reporter dot --timeout 60000",
+				"test": "npm run test:nyc",
+				"test:nyc": "nyc --reporter=lcov npm run test:base",
+				"test:watch": "npm run test:base -- --watch",
+				"test:update": "npm run test:base -- --update",
+				"update": "ts-node --transpile-only ./tools/update.ts && npm run eslint-fix && npm run update:eslint-docs",
+				"update:eslint-docs": "npm run build && eslint-doc-generator",
+				"update:unicode-alias": "ts-node ./tools/update-unicode-alias.ts",
+				"new": "ts-node ./tools/new-rule.ts",
+				"docs:watch": "vitepress dev docs",
+				"docs:build": "vitepress build docs",
+				"docs:build-and-preview": "npm run docs:build && npx http-server docs/.vitepress/dist",
+				"preversion": "npm test && git add .",
+				"version": "env-cmd -e version npm run update && git add .",
+				"preversion:ci": "npm test",
+				"version:ci": "env-cmd -e version-ci npm run update && changeset version",
+				"prerelease": "npm run clean && npm run build",
+				"release": "changeset publish"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git+https://github.com/ota-meshi/eslint-plugin-regexp.git"
+			},
+			"keywords": [
+				"eslint",
+				"eslintplugin",
+				"eslint-plugin",
+				"regexp",
+				"regex"
+			],
+			"author": "Yosuke Ota (https://github.com/ota-meshi)",
+			"contributors": [
+				"Michael Schmidt (https://github.com/RunDevelopment)"
+			],
+			"license": "MIT",
+			"bugs": {
+				"url": "https://github.com/ota-meshi/eslint-plugin-regexp/issues"
+			},
+			"homepage": "https://github.com/ota-meshi/eslint-plugin-regexp#readme",
+			"peerDependencies": {
+				"eslint": ">=8.44.0"
+			},
+			"devDependencies": {
+				"@changesets/cli": "^2.26.2",
+				"@changesets/get-release-plan": "^4.0.2",
+				"@eslint-community/eslint-plugin-eslint-comments": "^4.3.0",
+				"@eslint/compat": "^1.1.0",
+				"@eslint/eslintrc": "^3.1.0",
+				"@eslint/js": "^9.5.0",
+				"@ota-meshi/eslint-plugin": "^0.18.0",
+				"@ota-meshi/site-kit-eslint-editor-vue": "^0.2.0",
+				"@svitejs/changesets-changelog-github-compact": "^1.1.0",
+				"@types/chai": "^5.0.0",
+				"@types/eslint": "^9.0.0",
+				"@types/eslint__eslintrc": "^2.1.1",
+				"@types/eslint-scope": "^8.0.0",
+				"@types/estree": "^1.0.6",
+				"@types/mocha": "^10.0.0",
+				"@types/node": "^22.0.0",
+				"@types/pako": "^2.0.3",
+				"@typescript-eslint/eslint-plugin": "~8.39.0",
+				"@typescript-eslint/parser": "~8.39.0",
+				"assert": "^2.0.0",
+				"chai": "^5.0.0",
+				"env-cmd": "^10.1.0",
+				"eslint": "^9.21.0",
+				"eslint-config-prettier": "^10.0.0",
+				"eslint-doc-generator": "^2.0.0",
+				"eslint-import-resolver-typescript": "^4.0.0",
+				"eslint-plugin-eslint-plugin": "^7.0.0",
+				"eslint-plugin-import": "^2.29.1",
+				"eslint-plugin-jsdoc": "^52.0.0",
+				"eslint-plugin-json-schema-validator": "^5.1.1",
+				"eslint-plugin-jsonc": "^2.16.0",
+				"eslint-plugin-markdown": "^5.0.0",
+				"eslint-plugin-n": "^17.9.0",
+				"eslint-plugin-prettier": "^5.1.3",
+				"eslint-plugin-regexp": "~2.9.0",
+				"eslint-plugin-unicorn": "^60.0.0",
+				"eslint-plugin-vue": "^10.0.0",
+				"eslint-plugin-yml": "^1.14.0",
+				"eslint-snapshot-rule-tester": "^0.1.0",
+				"markdownlint-cli": "^0.44.0",
+				"mocha": "^11.0.0",
+				"mocha-chai-jest-snapshot": "^1.1.3",
+				"npm-run-all2": "^8.0.0",
+				"nyc": "^17.0.0",
+				"pako": "^2.1.0",
+				"prettier": "~3.6.0",
+				"semver": "^7.5.4",
+				"stylelint": "^16.0.0",
+				"stylelint-config-recommended": "^17.0.0",
+				"stylelint-config-recommended-vue": "^1.5.0",
+				"ts-node": "^10.9.2",
+				"typescript": "~5.9.0",
+				"typescript-eslint": "~8.39.0",
+				"vite-plugin-eslint4b": "^0.6.0",
+				"vitepress": "^1.0.0",
+				"vue-eslint-parser": "^10.0.0"
+			},
+			"publishConfig": {
+				"access": "public"
+			},
+			"_id": "eslint-plugin-regexp@2.10.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/eslint-plugin-regexp",
+			"_dependencies": {
+				"@eslint-community/eslint-utils": "^4.2.0",
+				"@eslint-community/regexpp": "^4.11.0",
+				"comment-parser": "^1.4.0",
+				"jsdoc-type-pratt-parser": "^4.0.0",
+				"refa": "^0.12.1",
+				"regexp-ast-analysis": "^0.7.1",
+				"scslre": "^0.3.0"
+			}
+		},
+		"eslint": {
+			"version": "8.57.1",
+			"overridden": false,
+			"name": "eslint",
+			"author": "Nicholas C. Zakas <nicholas+npm@nczconsulting.com>",
+			"description": "An AST-based pattern checker for JavaScript.",
+			"bin": {
+				"eslint": "bin/eslint.js"
+			},
+			"main": "./lib/api.js",
+			"exports": {
+				"./package.json": "./package.json",
+				".": "./lib/api.js",
+				"./use-at-your-own-risk": "./lib/unsupported-api.js"
+			},
+			"scripts": {
+				"build:docs:update-links": "node tools/fetch-docs-links.js",
+				"build:site": "node Makefile.js gensite",
+				"build:webpack": "node Makefile.js webpack",
+				"build:readme": "node tools/update-readme.js",
+				"lint": "node Makefile.js lint",
+				"lint:docs:js": "node Makefile.js lintDocsJS",
+				"lint:docs:rule-examples": "node Makefile.js checkRuleExamples",
+				"lint:fix": "node Makefile.js lint -- fix",
+				"lint:fix:docs:js": "node Makefile.js lintDocsJS -- fix",
+				"release:generate:alpha": "node Makefile.js generatePrerelease -- alpha",
+				"release:generate:beta": "node Makefile.js generatePrerelease -- beta",
+				"release:generate:latest": "node Makefile.js generateRelease -- latest",
+				"release:generate:maintenance": "node Makefile.js generateRelease -- maintenance",
+				"release:generate:rc": "node Makefile.js generatePrerelease -- rc",
+				"release:publish": "node Makefile.js publishRelease",
+				"test": "node Makefile.js test",
+				"test:cli": "mocha",
+				"test:fuzz": "node Makefile.js fuzz",
+				"test:performance": "node Makefile.js perf"
+			},
+			"gitHooks": {
+				"pre-commit": "lint-staged"
+			},
+			"lint-staged": {
+				"*.js": "eslint --fix",
+				"*.md": "markdownlint --fix",
+				"lib/rules/*.js": [
+					"node tools/update-eslint-all.js",
+					"git add packages/js/src/configs/eslint-all.js"
+				],
+				"docs/src/rules/*.md": [
+					"node tools/check-rule-examples.js",
+					"node tools/fetch-docs-links.js",
+					"git add docs/src/_data/further_reading_links.json"
+				],
+				"docs/**/*.svg": "npx svgo -r --multipass"
+			},
+			"files": [
+				"LICENSE",
+				"README.md",
+				"bin",
+				"conf",
+				"lib",
+				"messages"
+			],
+			"repository": "eslint/eslint",
+			"funding": {
+				"url": "https://opencollective.com/eslint"
+			},
+			"homepage": "https://eslint.org",
+			"bugs": "https://github.com/eslint/eslint/issues/",
+			"devDependencies": {
+				"@babel/core": "^7.4.3",
+				"@babel/preset-env": "^7.4.3",
+				"@sinonjs/fake-timers": "11.2.2",
+				"@wdio/browser-runner": "^8.14.6",
+				"@wdio/cli": "^8.14.6",
+				"@wdio/concise-reporter": "^8.14.0",
+				"@wdio/globals": "^8.14.6",
+				"@wdio/mocha-framework": "^8.14.0",
+				"babel-loader": "^8.0.5",
+				"c8": "^7.12.0",
+				"chai": "^4.0.1",
+				"cheerio": "^0.22.0",
+				"common-tags": "^1.8.0",
+				"core-js": "^3.1.3",
+				"ejs": "^3.0.2",
+				"eslint": "file:.",
+				"eslint-config-eslint": "file:packages/eslint-config-eslint",
+				"eslint-plugin-eslint-comments": "^3.2.0",
+				"eslint-plugin-eslint-plugin": "^5.2.1",
+				"eslint-plugin-internal-rules": "file:tools/internal-rules",
+				"eslint-plugin-jsdoc": "^46.2.5",
+				"eslint-plugin-n": "^16.6.0",
+				"eslint-plugin-unicorn": "^49.0.0",
+				"eslint-release": "^3.3.0",
+				"eslump": "^3.0.0",
+				"esprima": "^4.0.1",
+				"fast-glob": "^3.2.11",
+				"fs-teardown": "^0.1.3",
+				"glob": "^7.1.6",
+				"got": "^11.8.3",
+				"gray-matter": "^4.0.3",
+				"lint-staged": "^11.0.0",
+				"load-perf": "^0.2.0",
+				"markdown-it": "^12.2.0",
+				"markdown-it-container": "^3.0.0",
+				"markdownlint": "^0.32.0",
+				"markdownlint-cli": "^0.37.0",
+				"marked": "^4.0.8",
+				"memfs": "^3.0.1",
+				"metascraper": "^5.25.7",
+				"metascraper-description": "^5.25.7",
+				"metascraper-image": "^5.29.3",
+				"metascraper-logo": "^5.25.7",
+				"metascraper-logo-favicon": "^5.25.7",
+				"metascraper-title": "^5.25.7",
+				"mocha": "^8.3.2",
+				"mocha-junit-reporter": "^2.0.0",
+				"node-polyfill-webpack-plugin": "^1.0.3",
+				"npm-license": "^0.3.3",
+				"pirates": "^4.0.5",
+				"progress": "^2.0.3",
+				"proxyquire": "^2.0.1",
+				"recast": "^0.23.0",
+				"regenerator-runtime": "^0.14.0",
+				"rollup-plugin-node-polyfills": "^0.2.1",
+				"semver": "^7.5.3",
+				"shelljs": "^0.8.2",
+				"sinon": "^11.0.0",
+				"vite-plugin-commonjs": "0.10.1",
+				"webdriverio": "^8.14.6",
+				"webpack": "^5.23.0",
+				"webpack-cli": "^4.5.0",
+				"yorkie": "^2.0.0"
+			},
+			"keywords": [
+				"ast",
+				"lint",
+				"javascript",
+				"ecmascript",
+				"espree"
+			],
+			"license": "MIT",
+			"engines": {
+				"node": "^12.22.0 || ^14.17.0 || >=16.0.0"
+			},
+			"_id": "eslint@8.57.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/eslint",
+			"_dependencies": {
+				"@eslint-community/eslint-utils": "^4.2.0",
+				"@eslint-community/regexpp": "^4.6.1",
+				"@eslint/eslintrc": "^2.1.4",
+				"@eslint/js": "8.57.1",
+				"@humanwhocodes/config-array": "^0.13.0",
+				"@humanwhocodes/module-importer": "^1.0.1",
+				"@nodelib/fs.walk": "^1.2.8",
+				"@ungap/structured-clone": "^1.2.0",
+				"ajv": "^6.12.4",
+				"chalk": "^4.0.0",
+				"cross-spawn": "^7.0.2",
+				"debug": "^4.3.2",
+				"doctrine": "^3.0.0",
+				"escape-string-regexp": "^4.0.0",
+				"eslint-scope": "^7.2.2",
+				"eslint-visitor-keys": "^3.4.3",
+				"espree": "^9.6.1",
+				"esquery": "^1.4.2",
+				"esutils": "^2.0.2",
+				"fast-deep-equal": "^3.1.3",
+				"file-entry-cache": "^6.0.1",
+				"find-up": "^5.0.0",
+				"glob-parent": "^6.0.2",
+				"globals": "^13.19.0",
+				"graphemer": "^1.4.0",
+				"ignore": "^5.2.0",
+				"imurmurhash": "^0.1.4",
+				"is-glob": "^4.0.0",
+				"is-path-inside": "^3.0.3",
+				"js-yaml": "^4.1.0",
+				"json-stable-stringify-without-jsonify": "^1.0.1",
+				"levn": "^0.4.1",
+				"lodash.merge": "^4.6.2",
+				"minimatch": "^3.1.2",
+				"natural-compare": "^1.4.0",
+				"optionator": "^0.9.3",
+				"strip-ansi": "^6.0.1",
+				"text-table": "^0.2.0"
+			},
+			"peerDependencies": {}
+		},
+		"first-mate": {
+			"version": "7.4.3",
+			"overridden": false,
+			"name": "first-mate",
+			"description": "TextMate helpers",
+			"main": "./lib/first-mate.js",
+			"scripts": {
+				"test": "grunt test",
+				"prepare": "grunt prepublish",
+				"benchmark": "node_modules/.bin/coffee benchmark/benchmark.coffee"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/atom/first-mate"
+			},
+			"bugs": {
+				"url": "https://github.com/atom/first-mate/issues"
+			},
+			"license": "MIT",
+			"homepage": "http://atom.github.io/first-mate",
+			"devDependencies": {
+				"coffee-script": "~1.7.0",
+				"grunt": "~0.4.1",
+				"grunt-atomdoc": "^1.0.0",
+				"grunt-cli": "~0.1.8",
+				"grunt-coffeelint": "0.0.6",
+				"grunt-contrib-coffee": "~0.9.0",
+				"grunt-peg": "~1.1.0",
+				"grunt-shell": "~0.2.2",
+				"jasmine-focused": "^1",
+				"rimraf": "~2.1.4"
+			},
+			"_id": "first-mate@7.4.3",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/first-mate",
+			"_dependencies": {
+				"emissary": "^1",
+				"event-kit": "^2.2.0",
+				"fs-plus": "^3.0.0",
+				"grim": "^2.0.1",
+				"oniguruma": "^7.2.3",
+				"season": "^6.0.2",
+				"underscore-plus": "^1"
+			},
+			"peerDependencies": {}
+		},
+		"genex": {
+			"version": "1.1.0",
+			"overridden": false,
+			"name": "genex",
+			"private": false,
+			"author": {
+				"name": "Alix Axel"
+			},
+			"license": "MIT",
+			"description": "Genex module for JavaScript",
+			"main": "build/index.js",
+			"types": "build/index.d.ts",
+			"files": [
+				"build"
+			],
+			"scripts": {
+				"build": "tsc",
+				"postversion": "git push && git push --tags && npm publish",
+				"test": "jest",
+				"version": "git add -A ."
+			},
+			"devDependencies": {
+				"@types/jest": "^24.0.11",
+				"@types/node": "^11.11.3",
+				"jest": "^24.5.0",
+				"ts-jest": "^24.0.0",
+				"ts-node": "^8.0.3",
+				"typescript": "^3.3.3333"
+			},
+			"bugs": {
+				"url": "https://github.com/alixaxel/genex.js/issues"
+			},
+			"homepage": "https://github.com/alixaxel/genex.js",
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/alixaxel/genex.js.git"
+			},
+			"keywords": [
+				"genex",
+				"regex",
+				"regular expressions"
+			],
+			"jest": {
+				"roots": [
+					"tests/"
+				],
+				"testRegex": "[.]test[.]tsx?$",
+				"transform": {
+					"[.]tsx?$": "ts-jest"
+				}
+			},
+			"prettier": {
+				"arrowParens": "always",
+				"bracketSpacing": true,
+				"jsxBracketSameLine": false,
+				"printWidth": 120,
+				"semi": true,
+				"singleQuote": true,
+				"tabWidth": 2,
+				"trailingComma": "es5",
+				"useTabs": false
+			},
+			"_id": "genex@1.1.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/genex",
+			"_dependencies": {
+				"ret": "^0.2.2"
+			},
+			"peerDependencies": {}
+		},
+		"get-options": {
+			"version": "v1.2.0",
+			"overridden": false,
+			"name": "get-options",
+			"description": "JavaScript's answer to getopts. Simple, obvious, and direct.",
+			"keywords": [
+				"CLI",
+				"getopt",
+				"getopts",
+				"options",
+				"argv",
+				"command-line",
+				"configuration",
+				"config"
+			],
+			"repository": "https://github.com/Alhadis/GetOptions",
+			"license": "ISC",
+			"engines": {
+				"node": ">=6.0.0"
+			},
+			"files": [
+				"index.js",
+				"index.d.ts"
+			],
+			"typings": "index.d.ts",
+			"devDependencies": {
+				"@alhadis/eslint-config": "^1.2.0",
+				"eslint": "^5.14.1",
+				"tslint": "^5.13.0",
+				"typescript": ">=2.1.0",
+				"mocha": "^6.0.1",
+				"chai": "^4.2.0"
+			},
+			"eslintConfig": {
+				"extends": "@alhadis/eslint-config",
+				"globals": {
+					"assert": true
+				},
+				"rules": {
+					"prefer-object-spread": 0
+				}
+			},
+			"scripts": {
+				"lint": "npx eslint . && npx tslint *.ts",
+				"test": "npx mocha test/"
+			},
+			"_id": "get-options@v1.2.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/get-options",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"guess-sig": {
+			"version": "v1.0.0",
+			"overridden": false,
+			"name": "guess-sig",
+			"description": "Display matching byte sequences in file headers.",
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"repository": "https://github.com/Alhadis/GuessSig.git",
+			"keywords": [
+				"magic",
+				"signatures",
+				"forensics",
+				"binary",
+				"magic numbers"
+			],
+			"preferGlobal": true,
+			"license": "ISC",
+			"main": "./guess-sig.js",
+			"files": [
+				"guess-sig.js",
+				"guess-sig.1"
+			],
+			"bin": {
+				"guess-sig": "guess-sig.js"
+			},
+			"man": "guess-sig.1",
+			"devDependencies": {
+				"@alhadis/eslint-config": "^1.0.0",
+				"eslint": "^5.6.1"
+			},
+			"eslintConfig": {
+				"extends": "@alhadis"
+			},
+			"scripts": {
+				"lint": "npx eslint ."
+			},
+			"_id": "guess-sig@v1.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/guess-sig",
+			"_dependencies": {
+				"get-options": "^1.1.3"
+			},
+			"peerDependencies": {}
+		},
+		"jg": {
+			"version": "v0.0.0",
+			"resolved": "file:../../../../Users/Alhadis/Labs/JG",
+			"overridden": false,
+			"name": "jg",
+			"description": "Angry bastard's toolkit.",
+			"license": "ISC",
+			"type": "module",
+			"bin": {
+				"jg": "index.mjs"
+			},
+			"directories": {
+				"man": "./man"
+			},
+			"engines": {
+				"node": ">=13.2.0"
+			},
+			"eslintIgnore": [
+				"**/firefox-headless.js"
+			],
+			"_id": "jg@v0.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/jg",
+			"_dependencies": {
+				"alhadis.utils": "Alhadis/Utils#afb06502a",
+				"@babel/eslint-parser": "^7.29.7",
+				"@typescript-eslint/eslint-plugin": "^5.62.0",
+				"@typescript-eslint/parser": "^5.62.0",
+				"eslint": "^8.57.1",
+				"eslint-plugin-import": "^2.32.0",
+				"eslint-plugin-regexp": "^2.10.0",
+				"eslint-plugin-promise": "^7.3.0",
+				"get-options": "^1.2.0"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"js-toml": {
+			"version": "1.0.0",
+			"overridden": false,
+			"name": "js-toml",
+			"description": "A TOML parser for JavaScript/TypeScript, targeting TOML 1.0.0 Spec",
+			"keywords": [
+				"toml",
+				"parser",
+				"javascript",
+				"typescript"
+			],
+			"homepage": "https://github.com/sunnyadn/js-toml",
+			"bugs": {
+				"url": "https://github.com/sunnyadn/js-toml/issues",
+				"email": "sunnyadn@foxmail.com"
+			},
+			"license": "MIT",
+			"author": {
+				"name": "Sunny Yang",
+				"email": "sunnyadn@foxmail.com",
+				"url": "https://www.linkedin.com/in/sunnyadn/"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/sunnyadn/js-toml.git"
+			},
+			"type": "module",
+			"files": [
+				"dist"
+			],
+			"main": "./dist/index.cjs",
+			"module": "./dist/index.js",
+			"exports": {
+				".": {
+					"import": "./dist/index.js",
+					"require": "./dist/index.cjs"
+				}
+			},
+			"devDependencies": {
+				"@digitak/esrun": "^3.2.25",
+				"@types/benchmark": "^2.1.3",
+				"@types/glob": "^8.1.0",
+				"@types/node": "^18.11.9",
+				"@typescript-eslint/eslint-plugin": "^6.8.0",
+				"@typescript-eslint/parser": "^6.8.0",
+				"@vitest/coverage-v8": "^0.34.6",
+				"benchmark": "^2.1.4",
+				"esbuild": "^0.19.4",
+				"eslint": "^8.51.0",
+				"eslint-config-prettier": "^9.0.0",
+				"eslint-plugin-prettier": "^5.0.1",
+				"glob": "^8.0.3",
+				"prettier": "^3.0.3",
+				"timezone-mock": "^1.3.4",
+				"tsup": "^7.2.0",
+				"typescript": "^4.8.4",
+				"vitest": "^0.34.6"
+			},
+			"packageManager": "pnpm@8.9.0",
+			"scripts": {
+				"build": "tsup",
+				"test": "vitest",
+				"test:cov": "vitest --coverage",
+				"diagram": "esrun script/generateDiagram.ts",
+				"lint": "eslint .",
+				"lint:fix": "eslint . --fix",
+				"benchmark": "esrun benchmark/benchmark.ts"
+			},
+			"_id": "js-toml@1.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/js-toml",
+			"_dependencies": {
+				"chevrotain": "^11.0.3",
+				"xregexp": "^5.1.1"
+			},
+			"peerDependencies": {}
+		},
+		"jsdoc": {
+			"version": "4.0.5",
+			"overridden": false,
+			"name": "jsdoc",
+			"revision": "1759892212631",
+			"description": "An API documentation generator for JavaScript.",
+			"keywords": [
+				"documentation",
+				"javascript"
+			],
+			"license": "Apache-2.0",
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/jsdoc/jsdoc"
+			},
+			"devDependencies": {
+				"ajv": "^6.12.0",
+				"gulp": "^5.0.0",
+				"gulp-eslint": "^6.0.0",
+				"gulp-json-editor": "^2.5.6",
+				"nyc": "^15.1.0"
+			},
+			"engines": {
+				"node": ">=12.0.0"
+			},
+			"scripts": {
+				"test": "gulp lint; gulp test"
+			},
+			"bin": {
+				"jsdoc": "jsdoc.js"
+			},
+			"bugs": "https://github.com/jsdoc/jsdoc/issues",
+			"author": {
+				"name": "Michael Mathews",
+				"email": "micmath@gmail.com"
+			},
+			"contributors": [
+				{
+					"name": "The JSDoc Contributors",
+					"url": "https://github.com/jsdoc/jsdoc/graphs/contributors"
+				}
+			],
+			"maintainers": [
+				{
+					"name": "Jeff Williams",
+					"email": "jeffrey.l.williams@gmail.com"
+				}
+			],
+			"_id": "jsdoc@4.0.5",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/jsdoc",
+			"_dependencies": {
+				"@babel/parser": "^7.20.15",
+				"@jsdoc/salty": "^0.2.1",
+				"@types/markdown-it": "^14.1.1",
+				"bluebird": "^3.7.2",
+				"catharsis": "^0.9.0",
+				"escape-string-regexp": "^2.0.0",
+				"js2xmlparser": "^4.0.2",
+				"klaw": "^3.0.0",
+				"markdown-it": "^14.1.0",
+				"markdown-it-anchor": "^8.6.7",
+				"marked": "^4.0.10",
+				"mkdirp": "^1.0.4",
+				"requizzle": "^0.2.3",
+				"strip-json-comments": "^3.1.0",
+				"underscore": "~1.13.2"
+			},
+			"peerDependencies": {}
+		},
+		"jsdoctypeparser": {
+			"version": "9.0.0",
+			"overridden": false,
+			"name": "jsdoctypeparser",
+			"description": "Strict JsDoc type expression parser.",
+			"author": "Kuniwak <orga.chem.job@gmail.com>",
+			"contributors": [
+				"Brett Zamir",
+				"Nathan Shively-Sanders"
+			],
+			"keywords": [
+				"jsdoc",
+				"type expression",
+				"parser"
+			],
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/jsdoctypeparser/jsdoctypeparser.git"
+			},
+			"engines": {
+				"node": ">=10"
+			},
+			"homepage": "https://jsdoctypeparser.github.io",
+			"bugs": {
+				"mail": "orga.chem.job@gmail.com",
+				"url": "https://github.com/jsdoctypeparser/jsdoctypeparser/issues"
+			},
+			"directories": {
+				"test": "test"
+			},
+			"main": "index.js",
+			"bin": {
+				"jsdoctypeparser": "bin/jsdoctypeparser"
+			},
+			"nyc": {
+				"reporter": [
+					"text",
+					"html"
+				],
+				"exclude": [
+					"tests"
+				]
+			},
+			"scripts": {
+				"prepare": "npm-run-all build",
+				"pretest": "npm-run-all lint build",
+				"test": "npm-run-all mocha typecheck",
+				"lint": "eslint .",
+				"start": "static -p 8050",
+				"open-coverage": "open-cli http://localhost:8050/coverage/",
+				"open-cov": "run-p start open-coverage",
+				"coverage": "nyc npm run mocha",
+				"mocha": "mocha tests/test_*",
+				"typecheck": "tsc",
+				"clean": "rimraf ./peg_lib",
+				"postclean": "mkdirp ./peg_lib",
+				"prebuild": "npm-run-all clean",
+				"build:jsdoc": "frs-replace '^.*// [^/]*?no-jsdoc(?!-)[^/]*?$' '' -f gm -i './peg_src/jsdoctype.pegjs' --stdout | frs-replace '^.*// [^/]*?no-jsdoc-begin[\\s\\S]*?no-jsdoc-end.*?$' '' -f gm | pegjs --allowed-start-rules TopTypeExpr,NamepathExpr,BroadNamepathExpr,ExternalNameExpr,ModuleNameExpr --cache -o ./peg_lib/jsdoctype-jsdoc.js",
+				"build:typescript": "frs-replace '^.*// [^/]*?no-typescript(?!-)[^/]*?$' '' -f gm -i './peg_src/jsdoctype.pegjs' --stdout | frs-replace '^.*// [^/]*?no-typescript-begin[\\s\\S]*?no-typescript-end.*?$' '' -f gm | pegjs --allowed-start-rules TopTypeExpr,NamepathExpr,BroadNamepathExpr --cache -o ./peg_lib/jsdoctype-typescript.js",
+				"build:closure": "frs-replace '^.*// [^/]*?no-closure(?!-)[^/]*?$' '' -f gm -i './peg_src/jsdoctype.pegjs' --stdout | frs-replace '^.*// [^/]*?no-closure-begin[\\s\\S]*?no-closure-end.*?$' '' -f gm| pegjs --allowed-start-rules TopTypeExpr,NamepathExpr,BroadNamepathExpr,ExternalNameExpr,ModuleNameExpr --cache -o ./peg_lib/jsdoctype-closure.js",
+				"build:permissive": "pegjs --allowed-start-rules TopTypeExpr,NamepathExpr,BroadNamepathExpr,ExternalNameExpr,ModuleNameExpr --cache -o ./peg_lib/jsdoctype-permissive.js ./peg_src/jsdoctype.pegjs",
+				"build": "npm run build:jsdoc && npm run build:typescript && npm run build:closure && npm run build:permissive"
+			},
+			"husky": {
+				"hooks": {
+					"pre-push": "npm test"
+				}
+			},
+			"devDependencies": {
+				"@exe-boss/renovate-config": "^0.1.0",
+				"@frsource/frs-replace": "^2.1.1",
+				"@types/node": "^14.0.13",
+				"chai": "^4.2.0",
+				"eslint": "^7.3.1",
+				"husky": "^4.2.5",
+				"mkdirp": "^1.0.4",
+				"mocha": "^8.0.1",
+				"node-static": "^0.7.11",
+				"npm-run-all": "^4.1.5",
+				"nyc": "^15.1.0",
+				"object.entries-ponyfill": "^1.0.1",
+				"open-cli": "^6.0.1",
+				"pegjs": "^0.10.0",
+				"rimraf": "^3.0.2",
+				"typescript": "^3.9.5"
+			},
+			"license": "MIT",
+			"_id": "jsdoctypeparser@9.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/jsdoctypeparser",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"jsdom": {
+			"version": "19.0.0",
+			"overridden": false,
+			"name": "jsdom",
+			"description": "A JavaScript implementation of many web standards",
+			"keywords": [
+				"dom",
+				"html",
+				"whatwg",
+				"w3c"
+			],
+			"maintainers": [
+				"Elijah Insua <tmpvar@gmail.com> (http://tmpvar.com)",
+				"Domenic Denicola <d@domenic.me> (https://domenic.me/)",
+				"Sebastian Mayr <sebmaster16@gmail.com> (https://blog.smayr.name/)",
+				"Joris van der Wel <joris@jorisvanderwel.com>",
+				"Timothy Gu <timothygu99@gmail.com> (https://timothygu.me/)",
+				"Magne Andersson <code@zirro.se> (https://zirro.se/)",
+				"Pierre-Marie Dartus <dartus.pierremarie@gmail.com>"
+			],
+			"license": "MIT",
+			"repository": "jsdom/jsdom",
+			"peerDependencies": {
+				"canvas": "^2.5.0"
+			},
+			"peerDependenciesMeta": {
+				"canvas": {
+					"optional": true
+				}
+			},
+			"devDependencies": {
+				"@domenic/eslint-config": "^1.4.0",
+				"benchmark": "^2.1.4",
+				"browserify": "^17.0.0",
+				"chai": "^4.3.4",
+				"eslint": "^7.32.0",
+				"eslint-plugin-html": "^6.2.0",
+				"eslint-plugin-jsdom-internal": "link:./scripts/eslint-plugin",
+				"js-yaml": "^4.1.0",
+				"karma": "^6.3.4",
+				"karma-browserify": "^8.1.0",
+				"karma-chrome-launcher": "^3.1.0",
+				"karma-mocha": "^2.0.1",
+				"karma-mocha-webworker": "^1.3.0",
+				"minimatch": "^3.0.4",
+				"mocha": "^9.1.2",
+				"mocha-sugar-free": "^1.4.0",
+				"pngjs": "^6.0.0",
+				"rimraf": "^3.0.2",
+				"server-destroy": "^1.0.1",
+				"watchify": "^4.0.0",
+				"webidl2js": "^17.0.0",
+				"yargs": "^17.2.1"
+			},
+			"browser": {
+				"canvas": false,
+				"vm": "./lib/jsdom/vm-shim.js",
+				"./lib/jsdom/living/websockets/WebSocket-impl.js": "./lib/jsdom/living/websockets/WebSocket-impl-browser.js"
+			},
+			"scripts": {
+				"prepare": "yarn convert-idl && yarn generate-js-globals",
+				"pretest": "yarn prepare && yarn init-wpt",
+				"test-wpt": "mocha test/web-platform-tests/run-wpts.js",
+				"test-tuwpt": "mocha test/web-platform-tests/run-tuwpts.js",
+				"test-mocha": "mocha",
+				"test-api": "mocha test/api",
+				"test": "mocha test/index.js",
+				"test-browser-iframe": "karma start test/karma.conf.js",
+				"test-browser-worker": "karma start test/karma-webworker.conf.js",
+				"test-browser": "yarn test-browser-iframe && yarn test-browser-worker",
+				"lint": "eslint . --cache --ext .js,.html",
+				"init-wpt": "git submodule update --init --recursive",
+				"reset-wpt": "rimraf ./test/web-platform-tests/tests && yarn init-wpt",
+				"update-wpt": "git submodule update --recursive --remote && cd test/web-platform-tests/tests && python3 wpt.py manifest --path ../wpt-manifest.json",
+				"update-authors": "git log --format=\"%aN <%aE>\" | sort -f | uniq > AUTHORS.txt",
+				"benchmark": "node ./benchmark/runner",
+				"benchmark-browser": "node ./benchmark/runner --bundle",
+				"convert-idl": "node ./scripts/webidl/convert.js",
+				"generate-js-globals": "node ./scripts/generate-js-globals.js"
+			},
+			"main": "./lib/api.js",
+			"engines": {
+				"node": ">=12"
+			},
+			"_id": "jsdom@19.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/jsdom",
+			"_dependencies": {
+				"abab": "^2.0.5",
+				"acorn": "^8.5.0",
+				"acorn-globals": "^6.0.0",
+				"cssom": "^0.5.0",
+				"cssstyle": "^2.3.0",
+				"data-urls": "^3.0.1",
+				"decimal.js": "^10.3.1",
+				"domexception": "^4.0.0",
+				"escodegen": "^2.0.0",
+				"form-data": "^4.0.0",
+				"html-encoding-sniffer": "^3.0.0",
+				"http-proxy-agent": "^5.0.0",
+				"https-proxy-agent": "^5.0.0",
+				"is-potential-custom-element-name": "^1.0.1",
+				"nwsapi": "^2.2.0",
+				"parse5": "6.0.1",
+				"saxes": "^5.0.1",
+				"symbol-tree": "^3.2.4",
+				"tough-cookie": "^4.0.0",
+				"w3c-hr-time": "^1.0.2",
+				"w3c-xmlserializer": "^3.0.0",
+				"webidl-conversions": "^7.0.0",
+				"whatwg-encoding": "^2.0.0",
+				"whatwg-mimetype": "^3.0.0",
+				"whatwg-url": "^10.0.0",
+				"ws": "^8.2.3",
+				"xml-name-validator": "^4.0.0"
+			}
+		},
+		"json-text-sequence": {
+			"version": "5.0.1",
+			"overridden": false,
+			"name": "json-text-sequence",
+			"description": "Parse and generate RS-delimited JSON sequences according to draft-ietf-json-text-sequence",
+			"main": "./lib/index.js",
+			"type": "module",
+			"types": "types/index.d.ts",
+			"files": [
+				"lib",
+				"types"
+			],
+			"repository": {
+				"type": "git",
+				"url": "git+https://github.com/hildjj/json-text-sequence.git"
+			},
+			"keywords": [
+				"json",
+				"sequence",
+				"stream",
+				"RS"
+			],
+			"author": "Joe Hildebrand",
+			"license": "MIT",
+			"bugs": {
+				"url": "https://github.com/hildjj/json-text-sequence/issues"
+			},
+			"homepage": "https://github.com/hildjj/json-text-sequence",
+			"packageManager": "pnpm@12.15.0",
+			"engines": {
+				"node": ">=22"
+			},
+			"_id": "json-text-sequence@5.0.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/json-text-sequence",
+			"_dependencies": {
+				"@sovpro/delimited-stream": "^1.1.0"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"jsr": {
+			"version": "0.10.0",
+			"overridden": false,
+			"name": "jsr",
+			"description": "jsr.io package manager for node",
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/denoland/jsr-node-cli.git"
+			},
+			"bin": {
+				"jsr": "dist/bin.js"
+			},
+			"main": "dist/index.js",
+			"exports": {
+				".": {
+					"import": "./dist-esm/index.js",
+					"require": "./dist/index.js"
+				}
+			},
+			"scripts": {
+				"test": "mocha -r ts-node/register --extensions ts,tsx --timeout 30000 --watch-files src,test 'test/**/*.test.ts'",
+				"cli": "ts-node src/bin.ts",
+				"build": "rimraf dist dist-esm && tsc && tsc -p tsconfig.esm.json",
+				"prepublishOnly": "tsc"
+			},
+			"keywords": [
+				"install",
+				"modules",
+				"package manager",
+				"package.json",
+				"dependencies",
+				"npm"
+			],
+			"homepage": "https://jsr.io",
+			"author": "",
+			"license": "MIT",
+			"files": [
+				"dist/",
+				"dist-esm/"
+			],
+			"devDependencies": {
+				"@types/mocha": "^10.0.6",
+				"@types/node": "^20.11.18",
+				"mocha": "^10.3.0",
+				"rimraf": "^5.0.5",
+				"ts-node": "^10.9.2",
+				"typescript": "^5.3.3"
+			},
+			"_id": "jsr@0.10.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/jsr",
+			"_dependencies": {
+				"kolorist": "^1.8.0",
+				"node-stream-zip": "^1.15.0"
+			},
+			"peerDependencies": {}
+		},
+		"karma-chrome-launcher": {
+			"version": "3.2.0",
+			"overridden": false,
+			"name": "karma-chrome-launcher",
+			"description": "A Karma plugin. Launcher for Chrome and Chrome Canary.",
+			"main": "index.js",
+			"scripts": {
+				"lint": "standard",
+				"integration-test": "npx karma start examples/simple/karma.conf.js --single-run --browsers ChromeHeadless",
+				"unit-test": "npx mocha test/*",
+				"test": "npm run unit-test && npm run integration-test",
+				"release": "semantic-release",
+				"commitlint": "commitlint"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/karma-runner/karma-chrome-launcher.git"
+			},
+			"keywords": [
+				"karma-plugin",
+				"karma-launcher",
+				"chrome"
+			],
+			"author": "Vojta Jina <vojta.jina@gmail.com>",
+			"license": "MIT",
+			"devDependencies": {
+				"@commitlint/cli": "^12.1.4",
+				"@commitlint/config-angular": "^12.1.4",
+				"@semantic-release/changelog": "^5.0.1",
+				"@semantic-release/git": "^9.0.1",
+				"chai": "^4.2.0",
+				"karma": "^6.4.1",
+				"karma-mocha": "1.x || ^0.2.0",
+				"mocha": "^5.2.0",
+				"semantic-release": "^17.0.1",
+				"sinon": "^7.1.1",
+				"standard": "^12.0.0"
+			},
+			"contributors": [
+				"Mark Ethan Trostler <mark@zzo.com>",
+				"Rogério Vicente <rogeriopvl@gmail.com>",
+				"dignifiedquire <dignifiedquire@gmail.com>",
+				"Jonathan Ginsburg <jon@than.ml>",
+				"rogeriopvl <rogeriopvl@gmail.com>",
+				"Friedel Ziegelmayer <dignifiedquire@gmail.com>",
+				"greenkeeperio-bot <support@greenkeeper.io>",
+				"johnjbarton <johnjbarton@johnjbarton.com>",
+				"Mark Trostler <mark@zzo.com>",
+				"Michał Gołębiowski-Owczarek <m.goleb@gmail.com>",
+				"Friedel Ziegelmayer <friedel.ziegelmayer@gmail.com>",
+				"dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+				"Andrey Taranov <andrey.taranov@nordea.com>",
+				"Aymeric Beaumet <aymeric@beaumet.me>",
+				"Filipe Guerra <alias.mac@gmail.com>",
+				"Alexander Fedyashov <af@e42.guru>",
+				"Darryl Pogue <dvpdiner2@gmail.com>",
+				"David <davidsu@wix.com>",
+				"Florian Richter <florian@lkr24.de>",
+				"Florian-R <florian.r.dev@gmail.com>",
+				"François SIMOND <frsimond@users.noreply.github.com>",
+				"Hai Feng Kao <haifeng@cocoaspice.in>",
+				"J Rob Gant <rgant@alum.wpi.edu>",
+				"J. Abbott <abbotto@users.noreply.github.com>",
+				"Jeff Cross <middlefloor@gmail.com>",
+				"Joe Doyle <valdain@gmail.com>",
+				"Julien Sanchez <julien.sanchez@lim.eu>",
+				"Marko Vuksanovic <markovuksanovic@gmail.com>",
+				"Nicholas Mitchell <mitchellnicholasl@gmail.com>",
+				"Parashuram N <code@r.nparashuram.com>",
+				"Stefan Bley <stefan.bley@zeiss.com>",
+				"Tatsuyuki Ishi <ishitatsuyuki@gmail.com>",
+				"Timo Tijhof <krinklemail@gmail.com>",
+				"Vincent Voyer <vincent.voyer@algolia.com>",
+				"aSemy <897017+aSemy@users.noreply.github.com>",
+				"brutalcrozt <goendoell49@gmail.com>",
+				"cexbrayat <cedric@ninja-squad.com>",
+				"daniel rodriguez <maieutiquer@users.noreply.github.com>",
+				"gkostov <p_e_a@gbg.bg>",
+				"semantic-release-bot <semantic-release-bot@martynus.net>"
+			],
+			"_id": "karma-chrome-launcher@3.2.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/karma-chrome-launcher",
+			"_dependencies": {
+				"which": "^1.2.1"
+			},
+			"peerDependencies": {}
+		},
+		"karma-coverage": {
+			"version": "2.2.1",
+			"overridden": false,
+			"name": "karma-coverage",
+			"description": "A Karma plugin. Generate code coverage.",
+			"main": "lib/index.js",
+			"scripts": {
+				"lint": "eslint **/*.js",
+				"test": "mocha",
+				"update-contributors": "grunt contributors",
+				"examples": "grunt karma",
+				"semantic-release": "semantic-release",
+				"release": "npm run update-contributors && semantic-release",
+				"commitlint": "commitlint"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/karma-runner/karma-coverage.git"
+			},
+			"keywords": [
+				"karma-plugin",
+				"karma-preprocessor",
+				"karma-reporter",
+				"coverage",
+				"istanbul"
+			],
+			"author": "SATO taichi <ryushi@gmail.com>",
+			"license": "MIT",
+			"devDependencies": {
+				"@commitlint/cli": "^8.3.6",
+				"@commitlint/config-conventional": "^8.3.6",
+				"@commitlint/travis-cli": "^8.3.6",
+				"@semantic-release/changelog": "^5.0.1",
+				"@semantic-release/git": "^9.0.0",
+				"@semantic-release/npm": "^7.0.5",
+				"chai": "^4.3.4",
+				"coffeescript": "^2.6.1",
+				"eslint": "^6.5.1",
+				"eslint-config-standard": "^14.1.1",
+				"eslint-plugin-import": "^2.25.3",
+				"eslint-plugin-node": "^10.0.0",
+				"eslint-plugin-promise": "^4.3.1",
+				"eslint-plugin-standard": "^4.1.0",
+				"grunt": "^1.4.1",
+				"grunt-cli": "^1.4.3",
+				"grunt-karma": "^3.0.2",
+				"grunt-npm": "^0.0.2",
+				"husky": "^4.3.8",
+				"ibrik": "^2.0.0",
+				"karma": "^4.2.0",
+				"karma-coffee-preprocessor": "^1.0.1",
+				"karma-firefox-launcher": "1.x || ^0.1.6",
+				"karma-mocha": "^2.0.1",
+				"karma-requirejs": "1.x || ^0.2.2",
+				"mocha": "^7.2.0",
+				"mocks": "0.0.15",
+				"requirejs": "^2.1.20",
+				"semantic-release": "^17.0.1",
+				"sinon": "^7.2.7",
+				"sinon-chai": "^3.7.0"
+			},
+			"engines": {
+				"node": ">=10.0.0"
+			},
+			"mocha": {
+				"ui": "bdd",
+				"require": [
+					"test/mocha-globals.js"
+				]
+			},
+			"commitlint": {
+				"extends": [
+					"@commitlint/config-conventional"
+				]
+			},
+			"husky": {
+				"hooks": {
+					"commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
+				}
+			},
+			"contributors": [
+				"dignifiedquire <dignifiedquire@gmail.com>",
+				"Friedel Ziegelmayer <dignifiedquire@gmail.com>",
+				"Aymeric Beaumet <aymeric@beaumet.me>",
+				"Anton <anton.redfox@gmail.com>",
+				"johnjbarton <johnjbarton@johnjbarton.com>",
+				"dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+				"Jonathan Ginsburg <jon@than.ml>",
+				"Mark Ethan Trostler <mark@zzo.com>",
+				"Tim Kang <timkang@ucla.edu>",
+				"hicom150 <hicom150@gmail.com>",
+				"semantic-release-bot <semantic-release-bot@martynus.net>",
+				"Anton Shchekota <anton.redfox@gmail.com>",
+				"Maksim Ryzhikov <rv.maksim@gmail.com>",
+				"Nick Malaguti <nmalaguti@palantir.com>",
+				"Mark Trostler <mark@zzo.com>",
+				"nicojs <jansennico@gmail.com>",
+				"Allen Bierbaum <abierbaum@gmail.com>",
+				"Douglas Duteil <douglasduteil@gmail.com>",
+				"Julen Garcia Leunda <hicom150@gmail.com>",
+				"Matt Winchester <m_winche@yahoo.com>",
+				"Srinivas Dhanwada <dhanwada.dev@gmail.com>",
+				"Tanguy Krotoff <tkrotoff@gmail.com>",
+				"Wei Kin Huang <weikin.huang04@gmail.com>",
+				"Yaroslav Admin <devoto13@gmail.com>",
+				"Adam Heath <adam-h@users.noreply.github.com>",
+				"Andrew Lane <AndrewLane@users.noreply.github.com>",
+				"Chris Gladd <chris.m.gladd@gmail.com>",
+				"Clayton Watts <cletusw@gmail.com>",
+				"Dan Watling <dan@synaptik.com>",
+				"Darryl Pogue <darryl@dpogue.ca>",
+				"Diogo Nicoleti <diogo.nicoleti@gmail.com>",
+				"Dmitry Petrov <dpetroff@gmail.com>",
+				"Francesco Borzì <borzifrancesco@gmail.com>",
+				"Greg Varsanyi <gvarsanyi@gmail.com>",
+				"Ian Rufus <ian.j.rufus@gmail.com>",
+				"James Talmage <james@talmage.io>",
+				"Joseph Connolly <joec@avinetworks.com>",
+				"Joshua Appelman <jappelman@xebia.com>",
+				"Julie <ju.ralph@gmail.com>",
+				"Kyle Welsby <kyle@mekyle.com>",
+				"Lloyd Smith II <lloyd@trove.com>",
+				"Maciej Rzepiński <maciej.rzepinski@gmail.com>",
+				"Marceli.no <me@marceli.no>",
+				"Matt Lewis <matthew.lewis@socialsignin.co.uk>",
+				"Michael Noack <michael.noack@sealink.com.au>",
+				"Michael Stramel <m.stramel89@gmail.com>",
+				"Nick Matantsev <nick.matantsev@gmail.com>",
+				"Petar Manev <petar.manev2010@gmail.com>",
+				"Robin Böhm <robinboehm@googlemail.com>",
+				"Ron Derksen <ron.derksen@informaat.nl>",
+				"Ruben Bridgewater <ruben.bridgewater@fintura.de>",
+				"Sahat Yalkabov <sakhat@gmail.com>",
+				"Tanjo, Hiroyuki <expheno@gmail.com>",
+				"Taylor Hakes <taylor@taylorhakes.com>",
+				"Taylor McGann <tmcgann@users.noreply.github.com>",
+				"Tim van der Lippe <tvanderlippe@google.com>",
+				"Timo Tijhof <krinklemail@gmail.com>",
+				"Tom Kirkpatrick <tom@systemseed.com>",
+				"Tyler Waters <tyler.waters@gmail.com>",
+				"Vincent Lemeunier <vincent.lemeunier+git@gmail.com>",
+				"Yusuke Suzuki <utatane.tea@gmail.com>",
+				"abbr <abbr@users.noreply.github.com>",
+				"aprooks <alexander.prooks@gmail.com>",
+				"carlos <cafesanu@gmail.com>",
+				"fbergr <fbergr@gmail.com>",
+				"piecyk <piecyk@gmail.com>",
+				"terussell85 <terussell85@gmail.com>"
+			],
+			"_id": "karma-coverage@2.2.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/karma-coverage",
+			"_dependencies": {
+				"istanbul-lib-coverage": "^3.2.0",
+				"istanbul-lib-instrument": "^5.1.0",
+				"istanbul-lib-report": "^3.0.0",
+				"istanbul-lib-source-maps": "^4.0.1",
+				"istanbul-reports": "^3.0.5",
+				"minimatch": "^3.0.4"
+			},
+			"peerDependencies": {}
+		},
+		"karma-firefox-launcher": {
+			"version": "2.1.2",
+			"overridden": false,
+			"name": "karma-firefox-launcher",
+			"description": "A Karma plugin. Launcher for Firefox.",
+			"main": "index.js",
+			"scripts": {
+				"lint": "standard",
+				"test": "karma start --single-run",
+				"_postinstall": "husky install",
+				"prepublishOnly": "pinst --disable",
+				"postpublish": "pinst --enable",
+				"semantic-release": "semantic-release"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/karma-runner/karma-firefox-launcher.git"
+			},
+			"keywords": [
+				"karma",
+				"testing",
+				"karma-plugin",
+				"karma-launcher",
+				"firefox"
+			],
+			"author": "Vojta Jina <vojta.jina@gmail.com>",
+			"license": "MIT",
+			"devDependencies": {
+				"@commitlint/cli": "^13.1.0",
+				"@commitlint/config-conventional": "^13.1.0",
+				"@semantic-release/changelog": "^6.0.0",
+				"@semantic-release/git": "^10.0.0",
+				"@semantic-release/npm": "^8.0.0",
+				"husky": "^7.0.1",
+				"karma": "^6.3.4",
+				"karma-mocha": "^2.0.1",
+				"mocha": "^9.0.3",
+				"pinst": "^2.1.6",
+				"semantic-release": "^18.0.0",
+				"standard": "^16.0.3"
+			},
+			"contributors": [
+				"Alex Zaslavsky <alex.zaslavsky.1990@gmail.com>",
+				"Andrei Khveras <Andrei_Khveras@epam.com>",
+				"Brian Birtles <birtles@gmail.com>",
+				"Chad McElligott <cmcelligott@digium.com>",
+				"dignifiedquire <dignifiedquire@gmail.com>",
+				"Erwann Mest <erwann.mest@gmail.com>",
+				"Friedel Ziegelmayer <dignifiedquire@gmail.com>",
+				"Friedel Ziegelmayer <friedel.ziegelmayer@gmail.com>",
+				"James Talmage <james@talmage.io>",
+				"Jan Brecka <jan.brecka@gmail.com>",
+				"Jonathan Ginsburg <jon@than.ml>",
+				"Liam Newman <lnewman@book.com>",
+				"Maksim Ryzhikov <rv.maksim@gmail.com>",
+				"Mario Vejlupek <mario@vejlupek.cz>",
+				"Mark Ethan Trostler <mark@zzo.com>",
+				"Martin Fochler <martin.fochler@senacor.com>",
+				"Michał Gołębiowski <m.goleb@gmail.com>",
+				"Parashuram <code@nparashuram.com>",
+				"Peter Johanson <peter@peterjohanson.com>",
+				"Salvador de la Puente <salva@unoyunodiez.com>",
+				"Schaaf, Martin <mschaaf@datameer.com>",
+				"Žilvinas Urbonas <zilvinas.urbon@gmail.com>"
+			],
+			"_id": "karma-firefox-launcher@2.1.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/karma-firefox-launcher",
+			"_dependencies": {
+				"is-wsl": "^2.2.0",
+				"which": "^2.0.1"
+			},
+			"peerDependencies": {}
+		},
+		"karma-mocha-reporter": {
+			"version": "2.2.5",
+			"overridden": false,
+			"name": "karma-mocha-reporter",
+			"description": "Karma reporter with mocha style logging.",
+			"homepage": "http://www.litixsoft.de/index.php?lang=en#modules",
+			"author": "Litixsoft GmbH <info@litixsoft.de> (http://www.litixsoft.de)",
+			"maintainers": [
+				"Timo Liebetrau <t.liebetrau@litixsoft.de>",
+				"Marco Kannenberg <m.kannenberg@litixsoft.de>",
+				"Sven Bernstein <s.bernstein@litixsoft.de>",
+				"Dominic Sachs <d.sachs@litixsoft.de>",
+				"Thomas Scheibe <th.scheibe@litixsoft.de>",
+				"Mike Alig <m.alig@litixsoft.de>",
+				"Joerg Raschke <j.Raschke@litixsoft.de>",
+				"Andreas Krummsdorf <a.krummsdorf@litixsoft.de>"
+			],
+			"contributors": [
+				"Artem Baguinski <abaguinski@gmail.com>",
+				"Brendan Nee <brendan@blinktag.com>",
+				"Túbal Martín",
+				"M-Koch",
+				"Ryan P Kilby",
+				"christian-fei",
+				"Clay Anderson",
+				"Minh Son Nguyen",
+				"Adam Craven",
+				"Teddy Sterne"
+			],
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/litixsoft/karma-mocha-reporter.git"
+			},
+			"bugs": {
+				"url": "https://github.com/litixsoft/karma-mocha-reporter/issues"
+			},
+			"keywords": [
+				"karma-plugin",
+				"karma-reporter",
+				"mocha",
+				"chai",
+				"diff",
+				"symbols"
+			],
+			"license": "MIT",
+			"licenses": [
+				{
+					"type": "MIT",
+					"url": "https://github.com/litixsoft/karma-mocha-reporter/blob/master/LICENSE"
+				}
+			],
+			"main": "index.js",
+			"scripts": {
+				"test": "grunt test",
+				"demo": "grunt demo --force"
+			},
+			"devDependencies": {
+				"chai": "^4",
+				"grunt": "^1.0.1",
+				"grunt-bump": "^0.8.0",
+				"grunt-contrib-copy": "^1.0.0",
+				"grunt-contrib-jshint": "^1.1.0",
+				"grunt-conventional-changelog": "^6.1.0",
+				"grunt-karma": "^2.0.0",
+				"grunt-shell": "^2.1.0",
+				"jasmine-core": "^2.8.0",
+				"karma": ">=0.13",
+				"karma-chai": "^0.1.0",
+				"karma-chrome-launcher": "*",
+				"karma-detect-browsers": "^2.2.5",
+				"karma-firefox-launcher": "*",
+				"karma-ie-launcher": "*",
+				"karma-jasmine": "*",
+				"karma-mocha": "*",
+				"karma-opera-launcher": "*",
+				"karma-phantomjs-launcher": "*",
+				"karma-safari-launcher": "*",
+				"karma-safaritechpreview-launcher": "*",
+				"load-grunt-tasks": "^3.5.2",
+				"mocha": "^4",
+				"phantomjs-prebuilt": "^2.1.15"
+			},
+			"peerDependencies": {
+				"karma": ">=0.13"
+			},
+			"_id": "karma-mocha-reporter@2.2.5",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/karma-mocha-reporter",
+			"_dependencies": {
+				"chalk": "^2.1.0",
+				"log-symbols": "^2.1.0",
+				"strip-ansi": "^4.0.0"
+			}
+		},
+		"karma-mocha": {
+			"version": "2.0.1",
+			"overridden": false,
+			"name": "karma-mocha",
+			"description": "A Karma plugin. Adapter for Mocha testing framework.",
+			"main": "lib/index.js",
+			"sharedKarmaFiles": {
+				"editorconfig": ".editorconfig",
+				"gitattributes": ".gitattributes"
+			},
+			"scripts": {
+				"test": "grunt test",
+				"test:lib": "mocha test/lib"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/karma-runner/karma-mocha.git"
+			},
+			"keywords": [
+				"karma-plugin",
+				"karma-adapter",
+				"mocha"
+			],
+			"author": "Vojta Jina <vojta.jina@gmail.com>",
+			"devDependencies": {
+				"chai": "^3.4.1",
+				"eslint": "^4.18.2",
+				"eslint-config-standard": "^5.1.0",
+				"eslint-plugin-promise": "^1.0.8",
+				"eslint-plugin-react": "^5.2.2",
+				"eslint-plugin-standard": "^1.3.2",
+				"grunt": "~1.0",
+				"grunt-auto-release": "~0.0.2",
+				"grunt-bump": "~0.8.0",
+				"grunt-conventional-changelog": "^6.0.1",
+				"grunt-eslint": "^18.0.0",
+				"grunt-karma": "2.x",
+				"grunt-npm": "~0.0.2",
+				"karma": "^1.0.0",
+				"karma-chai": "^0.1.0",
+				"karma-chrome-launcher": "^1.0.0",
+				"karma-firefox-launcher": "^1.0.0",
+				"karma-sinon": "^1.0.3",
+				"load-grunt-tasks": "^3.2.0",
+				"mocha": "^3.0.0",
+				"mock-fs": "^4.10.1",
+				"shared-karma-files": "git://github.com/karma-runner/shared-karma-files.git#82ae8d02",
+				"sinon": "^1.17.2",
+				"@semantic-release/changelog": "^3.0.6",
+				"@semantic-release/git": "^7.0.18",
+				"semantic-release": "^15.14.0",
+				"@commitlint/cli": "^8.3.4",
+				"@commitlint/config-conventional": "^8.3.4",
+				"husky": "^4.0.3"
+			},
+			"husky": {
+				"hooks": {
+					"commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
+				}
+			},
+			"license": "MIT",
+			"contributors": [
+				"Maksim Ryzhikov <rv.maksim@gmail.com>",
+				"Friedel Ziegelmayer <friedel.ziegelmayer@gmail.com>",
+				"dignifiedquire <friedel.ziegelmayer@gmail.com>",
+				"Jordan Klassen <jordan@vidigami.com>",
+				"Martin Hansen <martin@martinhansen.no>",
+				"Mark Ethan Trostler <mark@zzo.com>",
+				"Dave Geddes <davidcgeddes@gmail.com>",
+				"Aliaksei Shytkin <e79eas@gmail.com>",
+				"Pawel Kozlowski <pkozlowski.opensource@gmail.com>",
+				"Christopher Hiller <boneskull@boneskull.com>",
+				"Lukasz Bandzarewicz <lucassus@gmail.com>",
+				"Jonathan Knapp <jon@coffeeandcode.com>",
+				"Karolis Narkevicius <karolis.n@gmail.com>",
+				"Mark Trostler <mark@zzo.com>",
+				"Peter Halliday <pghalliday@gmail.com>",
+				"Raphael Luba <raphael@leanbyte.com>",
+				"Sahat Yalkabov <sakhat@gmail.com>",
+				"Tim Macfarlane <timmacfarlane@gmail.com>",
+				"Vova Bilonenko <bilonenko.v@gmail.com>",
+				"dej611 <marco@terraling.com>",
+				"eiriksm <eirik@morland.no>",
+				"patrick kettner <patrickkettner@gmail.com>",
+				"Aymeric Beaumet <aymeric@beaumet.me>",
+				"Christian Schlensker <christian@cswebartisan.com>",
+				"Christian Schulze <christian.schulze@mywave.me>",
+				"Ciro S. Costa <ciro.costa@usp.br>",
+				"Dan Thareja <danthareja@gmail.com>",
+				"Darryl Pogue <darryl@dpogue.ca>",
+				"Darryl Pogue <dvpdiner2@gmail.com>",
+				"JONATHAN PARK <jonathan@silvenstudios.com>",
+				"James Morris <jamie@maloric.com>",
+				"Jason Divock <jdivock@gmail.com>",
+				"Jeff Jagoda <jeffrey.jagoda@gmail.com>"
+			],
+			"_id": "karma-mocha@2.0.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/karma-mocha",
+			"_dependencies": {
+				"minimist": "^1.2.3"
+			},
+			"peerDependencies": {}
+		},
+		"karma": {
+			"version": "6.4.2",
+			"overridden": false,
+			"name": "karma",
+			"description": "Spectacular Test Runner for JavaScript.",
+			"homepage": "https://karma-runner.github.io/",
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/karma-runner/karma.git"
+			},
+			"bugs": {
+				"url": "https://github.com/karma-runner/karma/issues"
+			},
+			"keywords": [
+				"karma",
+				"spectacular",
+				"runner",
+				"karma",
+				"js",
+				"javascript",
+				"testing",
+				"test",
+				"remote",
+				"execution"
+			],
+			"author": "Vojta Jína <vojta.jina@gmail.com>",
+			"contributors": [
+				"Friedel Ziegelmayer <friedel.ziegelmayer@gmail.com>",
+				"dignifiedquire <friedel.ziegelmayer@gmail.com>",
+				"johnjbarton <johnjbarton@johnjbarton.com>",
+				"Yaroslav Admin <devoto13@gmail.com>",
+				"greenkeeperio-bot <support@greenkeeper.io>",
+				"Karma Bot <karmarunnerbot@gmail.com>",
+				"semantic-release-bot <semantic-release-bot@martynus.net>",
+				"Maksim Ryzhikov <rv.maksim@gmail.com>",
+				"ukasz Usarz <lukasz.usarz@gmail.com>",
+				"Christian Budde Christensen <budde377@gmail.com>",
+				"Wesley Cho <wesley.cho@gmail.com>",
+				"taichi <ryushi@gmail.com>",
+				"Jonathan Ginsburg <jon@than.ml>",
+				"Liam Newman <bitwiseman@gmail.com>",
+				"lukasz <lukasz.usarz@gmail.com>",
+				"Anton <anton.redfox@gmail.com>",
+				"Michał Gołębiowski-Owczarek <m.goleb@gmail.com>",
+				"Todd Wolfson <todd@twolfson.com>",
+				"Mark Trostler <mark@zzo.com>",
+				"Ciro Nunes <ciroanunes@gmail.com>",
+				"Christian Budde Christensen <christi@n-bud.de>",
+				"Pawel Kozlowski <pkozlowski.opensource@gmail.com>",
+				"Robo <hop2deep@gmail.com>",
+				"Shyam Seshadri <shyamseshadri@gmail.com>",
+				"Tim Cuthbertson <tim@gfxmonk.net>",
+				"Daniel Compton <desk@danielcompton.net>",
+				"Mark Ethan Trostler <mark@zzo.com>",
+				"Mourad <mourad@elmaouchi.com>",
+				"Brian Di Palma <offler@gmail.com>",
+				"Georgii Dolzhykov <thorn.mailbox@gmail.com>",
+				"Kim Joar Bekkelund <kjbekkelund@gmail.com>",
+				"Matthias Oßwald <1410947+matz3@users.noreply.github.com>",
+				"Nick Malaguti <nmalaguti@palantir.com>",
+				"falsandtru <falsandtru@users.noreply.github.com>",
+				"joshjb84 <joshjb84@hotmail.com>",
+				"vivganes <vivek@vivekganesan.com>",
+				"Andrew Martin <sublimino@gmail.com>",
+				"Aymeric Beaumet <aymeric@beaumet.me>",
+				"Brian Ford <btford@umich.edu>",
+				"Chris Casola <chriscasola@gmail.com>",
+				"Chris Hunt <chrahunt@gmail.com>",
+				"Daniel Aleksandersen <code@daniel.priv.no>",
+				"David Souther <davidsouther@gmail.com>",
+				"Ilya Volodin <ivolodin@vistaprint.com>",
+				"Iristyle <Iristyle@github>",
+				"Jake Champion <jakechampion.jake2@googlemail.com>",
+				"Jeff Jewiss <jeffjewiss@gmail.com>",
+				"Jérémy Judéaux <jeremy.judeaux@volune.net>",
+				"Marcello Nuccio <marcello.nuccio@gmail.com>",
+				"Nico Jansen <jansennico@gmail.com>",
+				"Pieter Mees <pietermees@users.noreply.github.com>",
+				"Sergei Startsev <ai@programist.ru>",
+				"Tobias Speicher <rootcommander@gmail.com>",
+				"pavelgj <pavelgj@gmail.com>",
+				"sylvain-hamel <sylvainhamel0@gmail.com>",
+				"ywong <wongyok@gmail.com>",
+				"Andrew Morris <voltrevo@gmail.com>",
+				"Aseem Bansal <aseembansal@live.com>",
+				"Bryan Smith <bryanrsmith@gmail.com>",
+				"Bulat Shakirzyanov <mallluhuct@gmail.com>",
+				"ChangZhuo Chen (陳昌倬) <czchen@gmail.com>",
+				"Chris Bottin <chrisbottin@users.noreply.github.com>",
+				"Cyrus Chan <chan1cyrus2@gmail.com>",
+				"DarthCharles <carlos.darth@gmail.com>",
+				"David Herges <dherges@users.noreply.github.com>",
+				"David Pärsson <david@parsson.se>",
+				"Ethan J. Brown <ethan_j_brown@hotmail.com>",
+				"Ezra Brooks <ezra.m.brooks@gmail.com>",
+				"Filipe Guerra <alias.mac@gmail.com>",
+				"Greenkeeper <support@greenkeeper.io>",
+				"Hugues Malphettes <hmalphettes@gmail.com>",
+				"Igor Minar <igor@angularjs.org>",
+				"Igor Minar <iiminar@gmail.com>",
+				"Ilya Goncharov <ilgonmic@gmail.com>",
+				"James Ford <jford@psyked.co.uk>",
+				"James Talmage <james@talmage.io>",
+				"Janderson Constantino <jandersonconstantino@gmail.com>",
+				"Jonas Pommerening <jonas.pommerening@aixigo.de>",
+				"Jonathan Freeman <freethejazz@gmail.com>",
+				"Josh <joshhunt180@gmail.com>",
+				"KJ Tsanaktsidis <kjtsanaktsidis@gmail.com>",
+				"Keen Yee Liau <kyliau@google.com>",
+				"Kelly Jensen <kellyrayj@gmail.com>",
+				"Kevin Huang <kevinziwenhuang@gmail.com>",
+				"Kevin WENNER <kevin.wenner@massmotionmedia.com>",
+				"Levi Thomason <me@levithomason.com>",
+				"Luke Page <luke.a.page@gmail.com>",
+				"Matt Lewis <matthew.lewis@socialsignin.co.uk>",
+				"Parashuram <code@r.nparashuram.com>",
+				"Pat Tullmann <pt@bebop.co>",
+				"PatrickJS <github@gdi2290.com>",
+				"Paul Gschwendtner <paulgschwendtner@gmail.com>",
+				"Richard Harrington <rwharrington87@gmail.com>",
+				"Roarke Gaskill <roarke.gaskill@gmail.com>",
+				"Robert Stein <SteinRobert@users.noreply.github.com>",
+				"Robin Liang <robin.gnail@gmail.com>",
+				"Ruben Bridgewater <ruben.bridgewater@fintura.de>",
+				"Réda Housni Alaoui <reda.housnialaoui@gmail.com>",
+				"Sammy Jelin <sjelin@gmail.com>",
+				"Sergey Simonchik <sergey.simonchik@gmail.com>",
+				"Sergey Simonchik <sergey.simonchik@jetbrains.com>",
+				"Shane Russell <shane1337@gmail.com>",
+				"Stefan Dragnev <dragnev@telerik.com>",
+				"Steve Mao <maochenyan@gmail.com>",
+				"Steve Mao <steve.mao@healthinteract.com.au>",
+				"Steve Van Opstal <stevevanopstal@gmail.com>",
+				"Sylvain Hamel <sylvainhamel0@gmail.com>",
+				"SymbioticKilla <59652865+SymbioticKilla@users.noreply.github.com>",
+				"Terry <zhangwenlp@vip.qq.com>",
+				"Thomas Parisot <thomas@oncle-tom.net>",
+				"Tim Gates <tim.gates@iress.com>",
+				"Tom Erik Støwer <tomerik@getkahoot.com>",
+				"Vivek Ganesan <caliberoviv@gmail.com>",
+				"Vladimir Starkov <iamstarkov@users.noreply.github.com>",
+				"comdiv <fagim.sadykov@gmail.com>",
+				"karmarunnerbot <karmarunnerbot@gmail.com>",
+				"ngiebel <ngiebel@starkinvestments.com>",
+				"rdodev <rubenoz@gmail.com>",
+				"u812 <0u812@github.com>",
+				"Aaron Powell <me@aaron-powell.com>",
+				"Adrien Crivelli <adrien.crivelli@gmail.com>",
+				"Alan Agius <alan.agius4@gmail.com>",
+				"Alejandro Mantecon Guillen <alemangui@gmail.com>",
+				"Ales Rosina <alesrosina@users.noreply.github.com>",
+				"Alexander Pepper <alexander.pepper@infopark.de>",
+				"Alexander Shtuchkin <ashtuchkin@gmail.com>",
+				"Alexei <solo@solo.md>",
+				"Ameer Jhan <ameerjhanprof@gmail.com>",
+				"Anders Ekdahl <anders.ekdahl@gmail.com>",
+				"Anders Janmyr <anders.janmyr@sonymobile.com>",
+				"Andreas Krummsdorf <a.krummsdorf@litixsoft.de>",
+				"Andreas Pålsson <a.palsson@gmail.com>",
+				"Andrew Fischer <afischer@shutterfly.com>",
+				"Andrew Marcinkevičius <andrew.web@ifdattic.com>",
+				"Andrey Chalkin <L2jLiga@gmail.com>",
+				"Andy Joslin <andytjoslin@gmail.com>",
+				"Anton Usmansky <cody0@yandex-team.ru>",
+				"Athur Ming <mingguobin@live.com>",
+				"Atul Bhosale <atul1bhosale@gmail.com>",
+				"AugustinLF <augustin.public@gmail.com>",
+				"AvnerCohen <israbirding@gmail.com>",
+				"Awad Mackie <firesock.serwalek@gmail.com>",
+				"Basemm <BAsM.Egy@gmail.com>",
+				"Benoit Charbonnier <benoit.charbonnier@gmail.com>",
+				"Bhavesh Kakadiya <bhavesh@superhuman.com>",
+				"Borewit <Borewit@users.noreply.github.com>",
+				"Brady Wied <brady@bswtechconsulting.com>",
+				"Bram Borggreve <borggreve@gmail.com>",
+				"Breno Calazans <breno@vtex.com.br>",
+				"Brian Donovan <donovan@squareup.com>",
+				"Brian Donovan <me@brian-donovan.com>",
+				"Brian M Hunt <brianmhunt@gmail.com>",
+				"Cagdas Bayram <cbayram@cloudera.com>",
+				"Carl Goldberg <carlgoldberg1236@gmail.com>",
+				"Chad Smith <chad@configit.com>",
+				"Chang Wang <cheapsteak@gmail.com>",
+				"Charles Suh <charlessuh@users.noreply.github.com>",
+				"Chelsea Urquhart <curquhart@users.noreply.github.com>",
+				"Chris <camargo.cac@gmail.com>",
+				"Chris Chua <chris.sirhc@gmail.com>",
+				"Chris Dawson <xrdawson@gmail.com>",
+				"Christian Weiss <cweiss@stripe.com>",
+				"Christopher Hiller <chiller@badwing.com>",
+				"Chuf <42591821+GChuf@users.noreply.github.com>",
+				"Ciro S. Costa <ciro.costa@usp.br>",
+				"Daan Stolp <mail@daanstolp.nl>",
+				"Damien Choizit <damien.choizit@gmail.com>",
+				"Dan Siwiec <daniel.siwiec@gmail.com>",
+				"Dan Thareja <danthareja@gmail.com>",
+				"Danny Croft <danny.croft@yahoo.co.uk>",
+				"Danny Tuppeny <danny@tuppeny.com>",
+				"David Hyde <DABH@users.noreply.github.com>",
+				"David Jensen <david@frode.(none)>",
+				"David M. Karr <dk068x@att.com>",
+				"Derek Gould <dgould@birst.com>",
+				"Derek Schaller <dschaller@lyft.com>",
+				"Dieter Oberkofler <doberkofler@users.noreply.github.com>",
+				"Dillon <mdillon@reachmail.com>",
+				"Dmitrii Abramov <dabramov@yahoo-inc.com>",
+				"Dmitriy Ryajov <dryajov@gmail.com>",
+				"Donovan Hutchinson <donovanh@gmail.com>",
+				"Douglas Blumeyer <DougBlumeyer@users.noreply.github.com>",
+				"Douglas Blumeyer <pair+dblumeyer@vmware.com>",
+				"Dunja Radulov <dradulov@renderedtext.com>",
+				"ERt <ert.wroc@gmail.com>",
+				"Ed Rooth <ed.rooth@rackspace.com>",
+				"Eddie Monge <eddie@eddiemonge.com>",
+				"Eden <mazzolaeden@gmail.com>",
+				"Edward Hutchins <eahutchins@gmail.com>",
+				"Eldar Jafarov <djkojb@gmail.com>",
+				"Eric Baer <me@ericbaer.com>",
+				"Esteban Marin <estebanmarin@gmx.ch>",
+				"Evgeniy Chekan <hom3chuk@gmail.com>",
+				"Fabian Beuke <mail@beuke.org>",
+				"Filipe Silva <filipematossilva@gmail.com>",
+				"Franck Garcia <garcia.franck@gmail.com>",
+				"Fred Sauer <fredsa@google.com>",
+				"Frederic Hemberger <mail@frederic-hemberger.de>",
+				"Fredrik Bonander <carl.fredrik.bonander@gmail.com>",
+				"Gavin Aiken <gavin@aiken.org.uk>",
+				"Geert Van Laethem <geert.van.laethem@pandora.be>",
+				"Glenn Anderson <ondoher@gmail.com>",
+				"Greg Thornton <xdissent@me.com>",
+				"Gregory Cowan <g.cowan@amnzero.nl>",
+				"Hendrik Purmann <h.purmann@googlemail.com>",
+				"Homa Wong <homawong@gmail.com>",
+				"Igor Lima <lima.igorribeiro@gmail.com>",
+				"Islam Sharabash <islam.sharabash@gmail.com>",
+				"Jack Tarantino <jacopo.tarantino@gmail.com>",
+				"Jacob Trimble <modmaker@google.com>",
+				"Jakub Z <jakzale@gmail.com>",
+				"James Shore <jshore@jamesshore.com>",
+				"Jan Molak <jan.molak@smartcodeltd.co.uk>",
+				"Jeff Froom <jeff@jfroom.com>",
+				"Jeff Lage <jefflage@me.com>",
+				"Jeff Yates <jeff.yates@alumni.manchester.ac.uk>",
+				"Jeremy Axelrod <axelrod.jeremy@gmail.com>",
+				"Jerry Reptak <jreptak@gmail.com>",
+				"Jesse M. Holmes <wolfhoundjesse@gmail.com>",
+				"Joe Lencioni <joe.lencioni@brigade.com>",
+				"Johannes Gorset <jgorset@gmail.com>",
+				"John Wehr <johnwehr@gmail.com>",
+				"Jon Bretman <jon.bretman@gmail.com>",
+				"Jonathan ES Lin <ernsheong@gmail.com>",
+				"Jonathan Felchlin <jonathan@xgecko.com>",
+				"Jonathan Kingston <jkingston@duckduckgo.com>",
+				"Jonathan Niles <jniles@users.noreply.github.com>",
+				"Josh Lory <josh.lory@code.org>",
+				"João Marcos Duarte <joumd86@gmail.com>",
+				"Julian Connor <julian.connor@venmo.com>",
+				"Jurko Gospodnetić <jurko.gospodnetic@pke.hr>",
+				"Justin Ridgewell <jridgewell@users.noreply.github.com>",
+				"KahWee Teng <t@kw.sg>",
+				"Karl Lindmark <karl.lindmark@ninetwozero.com>",
+				"Karol Fabjańczuk <karol.fabjanczuk@lemondemon.pl>",
+				"Karolis Narkevicius <karolis.n@gmail.com>",
+				"Keats <balthek@gmail.com>",
+				"Keith Cirkel <github@keithcirkel.co.uk>",
+				"Kent C. Dodds <kent@doddsfamily.us>",
+				"Kevin Ortman <kevin_ortman@msn.com>",
+				"Kostiantyn Kahanskyi <kostiantyn.kahanskyi@googlemail.com>",
+				"Kris Kowal <kris@cixar.com>",
+				"Lachlan Heywood <lachieh@users.noreply.github.com>",
+				"Lenny Urbanowski <lenny@itslennysfault.com>",
+				"Long Ho <longlho@users.noreply.github.com>",
+				"LoveIsGrief <just.another.michaelv@gmail.com>",
+				"Lucas Theisen <lucastheisen@pastdev.com>",
+				"Lukasz Zatorski <lzatorski@gmail.com>",
+				"M1xA <AnyCPU@users.noreply.github.com>",
+				"Magnus Markling <github@markling.com>",
+				"Manfred Stock <m@nfred.ch>",
+				"Manoel <manoel.lobo@gmail.com>",
+				"Marko Anastasov <marko@renderedtext.com>",
+				"Martin Geisler <martin@geisler.net>",
+				"Martin Jul <martin@mjul.com>",
+				"Martin Lemanski <martin.lemanski@gmx.at>",
+				"Martin Probst <martin@probst.io>",
+				"Marvin Heilemann <m.heilemann@protonmail.com>",
+				"Matias Niemelä <matias@yearofmoo.com>",
+				"Matthew Amato <matt.amato@gmail.com>",
+				"Matthew Cale <mattc41190@gmail.com>",
+				"Matthew Machuga <machuga@gmail.com>",
+				"Matthias Oßwald <matz3@users.noreply.github.com>",
+				"Matti Paksula <matti.paksula@iki.fi>",
+				"Mattijs Kneppers <mattijs@arttech.nl>",
+				"Max Rose <max.rose366@gmail.com>",
+				"Max Waterman <davidmaxwaterman@fastmail.co.uk>",
+				"Merott Movahedi <merott@merott.com>",
+				"Merrick Christensen <merrick.christensen@gmail.com>",
+				"Michael Krotscheck <krotscheck@gmail.com>",
+				"Michael Vartan <michael.wayne.vartan@gmail.com>",
+				"Michał Siwek <mike21@aol.pl>",
+				"Milan Aleksic <milanaleksic@gmail.com>",
+				"Milana Stojadinov <mstojadinov@renderedtext.com>",
+				"Mohamed Eltuhamy <tuhamy@gmail.com>",
+				"Nathan Cornelius <ndcornelius@users.noreply.github.com>",
+				"Nathan Hunzaker <nate.hunzaker@gmail.com>",
+				"NeverwinterMoon <manni.calavera@gmail.com>",
+				"Nick Carter <thynctank@thynctank.com>",
+				"Nick McCurdy <nick@nickmccurdy.com>",
+				"Nick Payne <nick@kurai.co.uk>",
+				"Nick Petruzzelli <code.npetruzzelli@gmail.com>",
+				"Nick Petruzzelli <npetruzzelli@users.noreply.github.com>",
+				"Nick Williams <mr.nicksta@gmail.com>",
+				"Nicolas Artman <nicolasartman@users.noreply.github.com>",
+				"Nicolas Ferrero <ferrero.nicolas@gmail.com>",
+				"Nikita Balakirev <balakirevnikita@yandex.ru>",
+				"Nir Moav <nirmoav@users.noreply.github.com>",
+				"Nish <nishantpatel611@gmail.com>",
+				"Nuno Job <nunojobpinto@gmail.com>",
+				"Oleg Gomozov <blackswanny@gmail.com>",
+				"Olivier Yiptong <olivier@olivieryiptong.com>",
+				"OniOni <mathieu.c.sabourin@gmail.com>",
+				"OpenShift guest <mrpatan@gmail.com>",
+				"Outsider <outsideris@gmail.com>",
+				"Parashuram <code@nparashuram.com>",
+				"Pascal Hartig <phartig@rdrei.net>",
+				"Patrick Lussan <patrick.lussan@componize.com>",
+				"Patrick Neschkudla <neschkudla@gmail.com>",
+				"Patrik Henningsson <patrik.henningsson@gmail.com>",
+				"Paweł Kapalla <pkapalla@xesenix.pl>",
+				"Pedro Araujo <pedrotcaraujo@gmail.com>",
+				"Pete Bacon Darwin <pete@bacondarwin.com>",
+				"Pete Swan <pete@indabamusic.com>",
+				"Peter Burns <rictic@gmail.com>",
+				"Peter Halliday <pghalliday@gmail.com>",
+				"Peter McAlpine <peter.mcalpine@arcticwolf.com>",
+				"Peter Newman <peternewman@users.noreply.github.com>",
+				"Peter Yates <pd.yates@gmail.com>",
+				"Philip Harrison <philip@mailharrison.com>",
+				"Pierre Vanduynslager <pierre.denis.vanduynslager@gmail.com>",
+				"Piotr Błażejewicz (Peter Blazejewicz) <peterblazejewicz@users.noreply.github.com>",
+				"Piper Chester <piperchester@users.noreply.github.com>",
+				"Rafal Lindemann <rl@stamina.pl>",
+				"Remy Sharp <remy@remysharp.com>",
+				"Ricardo Melo Joia <ricardo.joia@gmail.com>",
+				"Rich Kuzsma <rkuzsma@gmail.com>",
+				"Rich Trott <rtrott@gmail.com>",
+				"Richard Herrera <richard.herrera@nfl.com>",
+				"Roarke Gaskill <rgaskill@nexvex.com>",
+				"Rob Cherry <rcherry@reverbnation.com>",
+				"Rob Dodson <lets.email.rob@gmail.com>",
+				"Rogério Vicente <rogeriopvl@gmail.com>",
+				"Ruben Bridgewater <ruben@bridgewater.de>",
+				"Rémi <r3mi@users.sourceforge.net>",
+				"Sahat Yalkabov <sakhat@gmail.com>",
+				"Sam Rawlins <sam.rawlins@gmail.com>",
+				"Sam Rawlins <srawlins@google.com>",
+				"Samuel Marks <samuelmarks@gmail.com>",
+				"Saugat Acharya <mesaugat@gmail.com>",
+				"Schmulik Raskin <schmuli@gmail.com>",
+				"Sergey Kruk <sergey.kruk@gmail.com>",
+				"Seth Rhodes <seth@thinkpixbit.com>",
+				"Shahar Mor <shaharmor1@gmail.com>",
+				"Shane Osbourne <shane.osbourne8@gmail.com>",
+				"Sho Ikeda <suicaicoca@gmail.com>",
+				"Sibiraj <20282546+Sibiraj-S@users.noreply.github.com>",
+				"Simen Bekkhus <sbekkhus91@gmail.com>",
+				"Simon Warta <2603011+webmaster128@users.noreply.github.com>",
+				"Simone Gentili <sensorario@gmail.com>",
+				"Slava Kotiya <sk@nexttuesday.de>",
+				"Sophie Cooper <scooper91@users.noreply.github.com>",
+				"Stefan Becking <sb@web-computing.de>",
+				"Stephen Hazleton <shazleto@gmail.com>",
+				"Stuart Memo <stuartmemo@gmail.com>",
+				"Taylor Buley <buley@outlook.com>",
+				"Taylor Hakes <taylor.hakes@gmail.com>",
+				"Terin Stock <terinjokes@gmail.com>",
+				"Thai Pangsakulyanont @ Taskworld <thai.p@taskworld.com>",
+				"Thijs Triemstra <info@collab.nl>",
+				"Thomas Parisot <thomas.parisot@bbc.co.uk>",
+				"Tim Hartman <tbhartman@gmail.com>",
+				"Tim Olshansky <tim.olshansky@gmail.com>",
+				"Timo Tijhof <krinklemail@gmail.com>",
+				"Tom MacWright <tom@macwright.org>",
+				"TrevDev <trevor@kareo.com>",
+				"Tyler Akins <fidian@rumkin.com>",
+				"Vasily Ostanin <bazilio91@gmail.com>",
+				"Veronica Lynn <veronica.lynn@redjack.com>",
+				"Vincent Taverna <vinnymac@gmail.com>",
+				"Vitor Buzinaro <funny.hc@gmail.com>",
+				"Volune <jeremy.judeaux@volune.net>",
+				"Vova Bilonenko <bilonenko.v@gmail.com>",
+				"Wizek <123.wizek@gmail.com>",
+				"XhmikosR <xhmikosr@gmail.com>",
+				"Yang09701194 <mustnecessity@gmail.com>",
+				"Yaniv Efraim <yaniv.efraim@gmail.com>",
+				"Yi Wang <e@yi-wang.me>",
+				"Yvonne Yip <ykyyip@google.com>",
+				"Zhang zhengzheng <code@tychio.net>",
+				"adamnation <arowe@illumina.com>",
+				"ahaurw01 <ahaurwitz@gmail.com>",
+				"ashaffer <darawk@gmail.com>",
+				"cexbrayat <cedric@ninja-squad.com>",
+				"coderaiser <mnemonic.enemy@gmail.com>",
+				"compact <compact@users.noreply.github.com>",
+				"coridrew <coridrew@gmail.com>",
+				"cy6erskunk <cyberskunk@gmail.com>",
+				"david-garcia-nete <david.garcia.nete@gmail.com>",
+				"deepak1556 <hop2deep@gmail.com>",
+				"dorey <dorey415@gmail.com>",
+				"grifball <scottgriffy@gmail.com>",
+				"hdmr14 <58992133+hdmr14@users.noreply.github.com>",
+				"hrgdavor <hrgdavor@gmail.com>",
+				"ianjobling <ijobling@codio.com>",
+				"inf3rno <laszlo.janszky@gmail.com>",
+				"is-already-taken <1771602+is-already-taken@users.noreply.github.com>",
+				"jjoos <jan@deelstra.org>",
+				"jvalkeejarvi <jvalkeejarvi@gmail.com>",
+				"katrina95 <34797724+katrina95@users.noreply.github.com>",
+				"kyo_ago <kyo.ago@gmail.com>",
+				"lanshunfang <lanshunfang@gmail.com>",
+				"lusarz <lukasz.usarz@gmail.com>",
+				"maik <mauk@gulli.com>",
+				"mdemo <mengdesen09@qq.com>",
+				"nathanfaucett <nathanfaucett@gmail.com>",
+				"pardoman <pardo.medina@gmail.com>",
+				"thetrevdev <thetrevdev@gmail.com>",
+				"thorn0 <thorn.mailbox@gmail.com>",
+				"toran billups <toranb@gmail.com>",
+				"xel23 <sawqe1@yandex.ru>",
+				"chalkerx@gmail.com>",
+				"weiran.zsd@outlook.com>"
+			],
+			"devDependencies": {
+				"@commitlint/cli": "^12.1.4",
+				"@commitlint/config-angular": "^12.1.4",
+				"@semantic-release/changelog": "^5.0.1",
+				"@semantic-release/git": "^9.0.1",
+				"browserify": "^16.2.3",
+				"chai": "^4.2.0",
+				"chai-as-promised": "^7.1.1",
+				"chai-subset": "^1.2.2",
+				"cucumber": "^6.0.5",
+				"eslint": "^7.6.0",
+				"eslint-config-standard": "^14.1.1",
+				"eslint-plugin-import": "^2.22.0",
+				"eslint-plugin-node": "^11.1.0",
+				"eslint-plugin-promise": "^4.2.1",
+				"eslint-plugin-standard": "^4.0.1",
+				"http2": "^3.3.6",
+				"jasmine-core": "^3.6.0",
+				"karma": ".",
+				"karma-browserify": "^7.0.0",
+				"karma-browserstack-launcher": "^1.6.0",
+				"karma-chai": "^0.1.0",
+				"karma-chrome-launcher": "^2.2.0",
+				"karma-firefox-launcher": "^1.3.0",
+				"karma-jasmine": "^2.0.1",
+				"karma-junit-reporter": "^2.0.1",
+				"karma-mocha": "^1.0.1",
+				"karma-mocha-reporter": "^2.0.0",
+				"karma-script-launcher": "^1.0.0",
+				"mocha": "^4.1.0",
+				"mocks": "^0.0.15",
+				"proxyquire": "^2.1.3",
+				"puppeteer": "^1.20.0",
+				"semantic-release": "^17.4.7",
+				"sinon": "7.3.2",
+				"sinon-chai": "^3.5.0",
+				"supertest": "^4.0.2",
+				"timer-shim": "^0.3.0",
+				"watchify": "^3.11.1",
+				"which": "^1.3.1"
+			},
+			"main": "./lib/index",
+			"bin": {
+				"karma": "bin/karma"
+			},
+			"engines": {
+				"node": ">= 10"
+			},
+			"license": "MIT",
+			"scripts": {
+				"lint": "eslint . --ext js --ignore-pattern *.tpl.js",
+				"lint:fix": "eslint . --ext js --ignore-pattern *.tpl.js --fix",
+				"commit:check": "commitlint --from HEAD~1",
+				"test:unit": "mocha \"test/unit/**/*.spec.js\"",
+				"test:e2e": "cucumber-js test/e2e/*.feature",
+				"test:client": "node bin/karma start test/client/karma.conf.js",
+				"test": "npm run test:unit && npm run test:e2e && npm run test:client",
+				"build": "node scripts/client.js build",
+				"build:check": "node scripts/client.js check",
+				"build:watch": "node scripts/client.js watch",
+				"test:integration": "./scripts/integration-tests.sh",
+				"semantic-release": "semantic-release",
+				"commitlint": "commitlint"
+			},
+			"_id": "karma@6.4.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/karma",
+			"_dependencies": {
+				"@colors/colors": "1.5.0",
+				"body-parser": "^1.19.0",
+				"braces": "^3.0.2",
+				"chokidar": "^3.5.1",
+				"connect": "^3.7.0",
+				"di": "^0.0.1",
+				"dom-serialize": "^2.2.1",
+				"glob": "^7.1.7",
+				"graceful-fs": "^4.2.6",
+				"http-proxy": "^1.18.1",
+				"isbinaryfile": "^4.0.8",
+				"lodash": "^4.17.21",
+				"log4js": "^6.4.1",
+				"mime": "^2.5.2",
+				"minimatch": "^3.0.4",
+				"mkdirp": "^0.5.5",
+				"qjobs": "^1.2.0",
+				"range-parser": "^1.2.1",
+				"rimraf": "^3.0.2",
+				"socket.io": "^4.4.1",
+				"source-map": "^0.6.1",
+				"tmp": "^0.2.1",
+				"ua-parser-js": "^0.7.30",
+				"yargs": "^16.1.1"
+			},
+			"peerDependencies": {}
+		},
+		"media-type": {
+			"version": "0.3.1",
+			"overridden": false,
+			"name": "media-type",
+			"author": "Lovell Fuller <npm@lovell.info>",
+			"contributors": [
+				"Doug Luce <aluce@adonnetwork.com> (https://github.com/dougluce)",
+				"Olivier Parent <oparent@gmail.com>"
+			],
+			"main": "./lib/mediaType",
+			"description": "Parse and validate RFC6838 media types, anything from 'text/plain' to 'application/vnd.company.app.entity-v2+xml;charset=utf8'",
+			"scripts": {
+				"test": "node test/unit"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/lovell/media-type"
+			},
+			"keywords": [
+				"media",
+				"type",
+				"mime",
+				"content",
+				"rfc6838",
+				"parser",
+				"validate",
+				"hateoas",
+				"vendor"
+			],
+			"license": "Apache-2.0",
+			"engines": {
+				"node": ">=0.10"
+			},
+			"_id": "media-type@0.3.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/media-type",
+			"_dependencies": {},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"minimatch": {
+			"version": "3.1.2",
+			"resolved": "file:nyc/node_modules/minimatch",
+			"overridden": false,
+			"name": "minimatch",
+			"author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me)",
+			"description": "a glob matcher in javascript",
+			"publishConfig": {
+				"tag": "v3-legacy"
+			},
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/isaacs/minimatch.git"
+			},
+			"main": "minimatch.js",
+			"scripts": {
+				"test": "tap",
+				"preversion": "npm test",
+				"postversion": "npm publish",
+				"postpublish": "git push origin --all; git push origin --tags"
+			},
+			"engines": {
+				"node": "*"
+			},
+			"devDependencies": {
+				"tap": "^15.1.6"
+			},
+			"license": "ISC",
+			"files": [
+				"minimatch.js"
+			],
+			"_id": "minimatch@3.1.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/minimatch",
+			"_dependencies": {
+				"brace-expansion": "^1.1.7"
+			},
+			"peerDependencies": {}
+		},
+		"mocha-when": {
+			"version": "v1.0.1",
+			"overridden": false,
+			"name": "mocha-when",
+			"license": "ISC",
+			"files": [
+				"index.js",
+				"register.js"
+			],
+			"repository": "https://github.com/Alhadis/Mocha-When.git",
+			"description": "Write BDD-style tests with eloquence.",
+			"keywords": [
+				"mocha",
+				"bdd",
+				"idiomatic",
+				"literate",
+				"zero-config"
+			],
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"engines": {
+				"node": ">=6.0.0"
+			},
+			"devDependencies": {
+				"@alhadis/eslint-config": "^1.2.0",
+				"eslint": "^5.16.0",
+				"mocha": "^6.1.4",
+				"chai": "^4.2.0"
+			},
+			"scripts": {
+				"lint": "npx eslint .",
+				"test": "prove"
+			},
+			"eslintConfig": {
+				"extends": "@alhadis",
+				"globals": {
+					"when": true
+				}
+			},
+			"_id": "mocha-when@v1.0.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/mocha-when",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"mocha": {
+			"version": "10.2.0",
+			"overridden": false,
+			"name": "mocha",
+			"type": "commonjs",
+			"description": "simple, flexible, fun test framework",
+			"keywords": [
+				"mocha",
+				"test",
+				"bdd",
+				"tdd",
+				"tap",
+				"testing",
+				"chai",
+				"assertion",
+				"ava",
+				"jest",
+				"tape",
+				"jasmine",
+				"karma"
+			],
+			"author": "TJ Holowaychuk <tj@vision-media.ca>",
+			"license": "MIT",
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/mochajs/mocha.git"
+			},
+			"bugs": {
+				"url": "https://github.com/mochajs/mocha/issues/"
+			},
+			"funding": {
+				"type": "opencollective",
+				"url": "https://opencollective.com/mochajs"
+			},
+			"gitter": "https://gitter.im/mochajs/mocha",
+			"homepage": "https://mochajs.org/",
+			"logo": "https://cldup.com/S9uQ-cOLYz.svg",
+			"notifyLogo": "https://ibin.co/4QuRuGjXvl36.png",
+			"bin": {
+				"mocha": "bin/mocha.js",
+				"_mocha": "bin/_mocha"
+			},
+			"directories": {
+				"lib": "./lib",
+				"test": "./test"
+			},
+			"engines": {
+				"node": ">= 14.0.0"
+			},
+			"scripts": {
+				"prepublishOnly": "nps test clean build",
+				"start": "nps",
+				"test": "nps test",
+				"version": "nps version",
+				"test:smoke": "node ./bin/mocha --no-config test/smoke/smoke.spec.js"
+			},
+			"devDependencies": {
+				"@11ty/eleventy": "^1.0.0",
+				"@11ty/eleventy-plugin-inclusive-language": "^1.0.3",
+				"@babel/eslint-parser": "^7.19.1",
+				"@mocha/docdash": "^4.0.1",
+				"@rollup/plugin-commonjs": "^21.0.2",
+				"@rollup/plugin-json": "^4.1.0",
+				"@rollup/plugin-multi-entry": "^4.0.1",
+				"@rollup/plugin-node-resolve": "^13.1.3",
+				"assetgraph-builder": "^9.0.0",
+				"autoprefixer": "^9.8.6",
+				"canvas": "^2.9.0",
+				"chai": "^4.3.4",
+				"coffeescript": "^2.6.1",
+				"coveralls": "^3.1.1",
+				"cross-env": "^7.0.2",
+				"eslint": "^8.24.0",
+				"eslint-config-prettier": "^8.3.0",
+				"eslint-config-semistandard": "^17.0.0",
+				"eslint-config-standard": "^17.0.0",
+				"eslint-plugin-import": "^2.24.2",
+				"eslint-plugin-node": "^11.1.0",
+				"eslint-plugin-prettier": "^4.2.1",
+				"eslint-plugin-promise": "^6.0.1",
+				"fail-on-errors-webpack-plugin": "^3.0.0",
+				"fs-extra": "^10.0.0",
+				"husky": "^4.2.5",
+				"hyperlink": "^5.0.4",
+				"jsdoc": "^3.6.7",
+				"jsdoc-ts-utils": "^2.0.1",
+				"karma": "^6.3.11",
+				"karma-chrome-launcher": "^3.1.0",
+				"karma-mocha": "^2.0.1",
+				"karma-mocha-reporter": "^2.2.5",
+				"karma-sauce-launcher": "^4.3.6",
+				"lint-staged": "^10.2.11",
+				"markdown-it": "^12.3.2",
+				"markdown-it-anchor": "^8.4.1",
+				"markdown-it-attrs": "^4.1.3",
+				"markdown-it-emoji": "^2.0.0",
+				"markdown-it-prism": "^2.2.2",
+				"markdown-toc": "^1.2.0",
+				"markdownlint-cli": "^0.30.0",
+				"needle": "^2.5.0",
+				"nps": "^5.10.0",
+				"nyc": "^15.1.0",
+				"pidtree": "^0.5.0",
+				"prettier": "^2.4.1",
+				"remark": "^14.0.2",
+				"remark-github": "^11.2.2",
+				"remark-inline-links": "^6.0.1",
+				"rewiremock": "^3.14.3",
+				"rimraf": "^3.0.2",
+				"rollup": "^2.70.1",
+				"rollup-plugin-node-globals": "^1.4.0",
+				"rollup-plugin-polyfill-node": "^0.8.0",
+				"rollup-plugin-visualizer": "^5.6.0",
+				"sinon": "^9.0.3",
+				"strip-ansi": "^6.0.0",
+				"svgo": "^1.3.2",
+				"touch": "^3.1.0",
+				"unexpected": "^11.14.0",
+				"unexpected-eventemitter": "^2.2.0",
+				"unexpected-map": "^2.0.0",
+				"unexpected-set": "^3.0.0",
+				"unexpected-sinon": "^10.11.2",
+				"update-notifier": "^4.1.0",
+				"uslug": "^1.0.4",
+				"uuid": "^8.3.0",
+				"webpack": "^5.67.0",
+				"webpack-cli": "^4.9.1"
+			},
+			"files": [
+				"bin/*mocha*",
+				"lib/**/*.{js,html,json}",
+				"index.js",
+				"mocha.css",
+				"mocha.js",
+				"mocha.js.map",
+				"browser-entry.js"
+			],
+			"browser": {
+				"./index.js": "./browser-entry.js",
+				"fs": false,
+				"path": false,
+				"supports-color": false,
+				"./lib/nodejs/buffered-worker-pool.js": false,
+				"./lib/nodejs/esm-utils.js": false,
+				"./lib/nodejs/file-unloader.js": false,
+				"./lib/nodejs/parallel-buffered-runner.js": false,
+				"./lib/nodejs/serializer.js": false,
+				"./lib/nodejs/worker.js": false,
+				"./lib/nodejs/reporters/parallel-buffered.js": false,
+				"./lib/cli/index.js": false
+			},
+			"prettier": {
+				"arrowParens": "avoid",
+				"bracketSpacing": false,
+				"endOfLine": "auto",
+				"singleQuote": true,
+				"trailingComma": "none"
+			},
+			"husky": {
+				"hooks": {
+					"pre-commit": "lint-staged"
+				}
+			},
+			"_id": "mocha@10.2.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/mocha",
+			"_dependencies": {
+				"ansi-colors": "4.1.1",
+				"browser-stdout": "1.3.1",
+				"chokidar": "3.5.3",
+				"debug": "4.3.4",
+				"diff": "5.0.0",
+				"escape-string-regexp": "4.0.0",
+				"find-up": "5.0.0",
+				"glob": "7.2.0",
+				"he": "1.2.0",
+				"js-yaml": "4.1.0",
+				"log-symbols": "4.1.0",
+				"minimatch": "5.0.1",
+				"ms": "2.1.3",
+				"nanoid": "3.3.3",
+				"serialize-javascript": "6.0.0",
+				"strip-json-comments": "3.1.1",
+				"supports-color": "8.1.1",
+				"workerpool": "6.2.1",
+				"yargs": "16.2.0",
+				"yargs-parser": "20.2.4",
+				"yargs-unparser": "2.0.0"
+			},
+			"peerDependencies": {}
+		},
+		"npm": {
+			"version": "10.8.2",
+			"overridden": false,
+			"name": "npm",
+			"description": "a package manager for JavaScript",
+			"workspaces": [
+				"docs",
+				"smoke-tests",
+				"mock-globals",
+				"mock-registry",
+				"workspaces/*"
+			],
+			"files": [
+				"bin/",
+				"lib/",
+				"index.js",
+				"docs/content/",
+				"docs/output/",
+				"man/"
+			],
+			"keywords": [
+				"install",
+				"modules",
+				"package manager",
+				"package.json"
+			],
+			"homepage": "https://docs.npmjs.com/",
+			"author": "GitHub Inc.",
+			"repository": {
+				"type": "git",
+				"url": "git+https://github.com/npm/cli.git"
+			},
+			"bugs": {
+				"url": "https://github.com/npm/cli/issues"
+			},
+			"directories": {
+				"doc": "./doc",
+				"man": "./man"
+			},
+			"main": "./index.js",
+			"bin": {
+				"npm": "bin/npm-cli.js",
+				"npx": "bin/npx-cli.js"
+			},
+			"exports": {
+				".": [
+					{
+						"default": "./index.js"
+					},
+					"./index.js"
+				],
+				"./package.json": "./package.json"
+			},
+			"bundleDependencies": [
+				"@isaacs/string-locale-compare",
+				"@npmcli/arborist",
+				"@npmcli/config",
+				"@npmcli/fs",
+				"@npmcli/map-workspaces",
+				"@npmcli/package-json",
+				"@npmcli/promise-spawn",
+				"@npmcli/redact",
+				"@npmcli/run-script",
+				"@sigstore/tuf",
+				"abbrev",
+				"archy",
+				"cacache",
+				"chalk",
+				"ci-info",
+				"cli-columns",
+				"fastest-levenshtein",
+				"fs-minipass",
+				"glob",
+				"graceful-fs",
+				"hosted-git-info",
+				"ini",
+				"init-package-json",
+				"is-cidr",
+				"json-parse-even-better-errors",
+				"libnpmaccess",
+				"libnpmdiff",
+				"libnpmexec",
+				"libnpmfund",
+				"libnpmhook",
+				"libnpmorg",
+				"libnpmpack",
+				"libnpmpublish",
+				"libnpmsearch",
+				"libnpmteam",
+				"libnpmversion",
+				"make-fetch-happen",
+				"minimatch",
+				"minipass",
+				"minipass-pipeline",
+				"ms",
+				"node-gyp",
+				"nopt",
+				"normalize-package-data",
+				"npm-audit-report",
+				"npm-install-checks",
+				"npm-package-arg",
+				"npm-pick-manifest",
+				"npm-profile",
+				"npm-registry-fetch",
+				"npm-user-validate",
+				"p-map",
+				"pacote",
+				"parse-conflict-json",
+				"proc-log",
+				"qrcode-terminal",
+				"read",
+				"semver",
+				"spdx-expression-parse",
+				"ssri",
+				"supports-color",
+				"tar",
+				"text-table",
+				"tiny-relative-date",
+				"treeverse",
+				"validate-npm-package-name",
+				"which",
+				"write-file-atomic"
+			],
+			"devDependencies": {
+				"@npmcli/docs": "^1.0.0",
+				"@npmcli/eslint-config": "^4.0.2",
+				"@npmcli/git": "^5.0.8",
+				"@npmcli/mock-globals": "^1.0.0",
+				"@npmcli/mock-registry": "^1.0.0",
+				"@npmcli/template-oss": "4.22.0",
+				"@tufjs/repo-mock": "^2.0.0",
+				"ajv": "^8.12.0",
+				"ajv-formats": "^2.1.1",
+				"ajv-formats-draft2019": "^1.6.1",
+				"cli-table3": "^0.6.4",
+				"diff": "^5.2.0",
+				"nock": "^13.4.0",
+				"npm-packlist": "^8.0.2",
+				"remark": "^14.0.2",
+				"remark-gfm": "^3.0.1",
+				"remark-github": "^11.2.4",
+				"rimraf": "^5.0.5",
+				"spawk": "^1.7.1",
+				"tap": "^16.3.9"
+			},
+			"scripts": {
+				"dependencies": "node scripts/bundle-and-gitignore-deps.js && node scripts/dependency-graph.js",
+				"dumpconf": "env | grep npm | sort | uniq",
+				"licenses": "npx licensee --production --errors-only",
+				"test": "tap",
+				"test:nocolor": "CI=true tap -Rclassic",
+				"test-all": "node . run test -ws -iwr --if-present",
+				"snap": "tap",
+				"prepack": "node . run build -w docs",
+				"posttest": "node . run lint",
+				"lint": "eslint \"**/*.{js,cjs,ts,mjs,jsx,tsx}\"",
+				"lintfix": "node . run lint -- --fix",
+				"lint-all": "node . run lint -ws -iwr --if-present",
+				"resetdeps": "node scripts/resetdeps.js",
+				"rp-pull-request": "node scripts/update-authors.js",
+				"postlint": "template-oss-check",
+				"template-oss-apply": "template-oss-apply --force"
+			},
+			"tap": {
+				"test-env": [
+					"LC_ALL=sk"
+				],
+				"timeout": 600,
+				"nyc-arg": [
+					"--exclude",
+					"docs/**",
+					"--exclude",
+					"smoke-tests/**",
+					"--exclude",
+					"mock-globals/**",
+					"--exclude",
+					"mock-registry/**",
+					"--exclude",
+					"workspaces/**",
+					"--exclude",
+					"tap-snapshots/**"
+				],
+				"test-ignore": "^(docs|smoke-tests|mock-globals|mock-registry|workspaces)/"
+			},
+			"templateOSS": {
+				"//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
+				"version": "4.22.0",
+				"content": "./scripts/template-oss/root.js"
+			},
+			"license": "Artistic-2.0",
+			"engines": {
+				"node": "^18.17.0 || >=20.5.0"
+			},
+			"_id": "npm@10.8.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/npm",
+			"_dependencies": {
+				"@isaacs/string-locale-compare": "^1.1.0",
+				"@npmcli/arborist": "^7.5.4",
+				"@npmcli/config": "^8.3.4",
+				"@npmcli/fs": "^3.1.1",
+				"@npmcli/map-workspaces": "^3.0.6",
+				"@npmcli/package-json": "^5.2.0",
+				"@npmcli/promise-spawn": "^7.0.2",
+				"@npmcli/redact": "^2.0.1",
+				"@npmcli/run-script": "^8.1.0",
+				"@sigstore/tuf": "^2.3.4",
+				"abbrev": "^2.0.0",
+				"archy": "~1.0.0",
+				"cacache": "^18.0.3",
+				"chalk": "^5.3.0",
+				"ci-info": "^4.0.0",
+				"cli-columns": "^4.0.0",
+				"fastest-levenshtein": "^1.0.16",
+				"fs-minipass": "^3.0.3",
+				"glob": "^10.4.2",
+				"graceful-fs": "^4.2.11",
+				"hosted-git-info": "^7.0.2",
+				"ini": "^4.1.3",
+				"init-package-json": "^6.0.3",
+				"is-cidr": "^5.1.0",
+				"json-parse-even-better-errors": "^3.0.2",
+				"libnpmaccess": "^8.0.6",
+				"libnpmdiff": "^6.1.4",
+				"libnpmexec": "^8.1.3",
+				"libnpmfund": "^5.0.12",
+				"libnpmhook": "^10.0.5",
+				"libnpmorg": "^6.0.6",
+				"libnpmpack": "^7.0.4",
+				"libnpmpublish": "^9.0.9",
+				"libnpmsearch": "^7.0.6",
+				"libnpmteam": "^6.0.5",
+				"libnpmversion": "^6.0.3",
+				"make-fetch-happen": "^13.0.1",
+				"minimatch": "^9.0.5",
+				"minipass": "^7.1.1",
+				"minipass-pipeline": "^1.2.4",
+				"ms": "^2.1.2",
+				"node-gyp": "^10.1.0",
+				"nopt": "^7.2.1",
+				"normalize-package-data": "^6.0.2",
+				"npm-audit-report": "^5.0.0",
+				"npm-install-checks": "^6.3.0",
+				"npm-package-arg": "^11.0.2",
+				"npm-pick-manifest": "^9.1.0",
+				"npm-profile": "^10.0.0",
+				"npm-registry-fetch": "^17.1.0",
+				"npm-user-validate": "^2.0.1",
+				"p-map": "^4.0.0",
+				"pacote": "^18.0.6",
+				"parse-conflict-json": "^3.0.1",
+				"proc-log": "^4.2.0",
+				"qrcode-terminal": "^0.12.0",
+				"read": "^3.0.1",
+				"semver": "^7.6.2",
+				"spdx-expression-parse": "^4.0.0",
+				"ssri": "^10.0.6",
+				"supports-color": "^9.4.0",
+				"tar": "^6.2.1",
+				"text-table": "~0.2.0",
+				"tiny-relative-date": "^1.3.0",
+				"treeverse": "^3.0.0",
+				"validate-npm-package-name": "^5.0.1",
+				"which": "^4.0.0",
+				"write-file-atomic": "^5.0.1"
+			},
+			"peerDependencies": {}
+		},
+		"nyc": {
+			"version": "17.1.0",
+			"overridden": false,
+			"name": "nyc",
+			"description": "the Istanbul command line interface",
+			"main": "index.js",
+			"scripts": {
+				"lint": "standard",
+				"pretest": "npm run lint && npm run clean && npm run instrument",
+				"test": "tap",
+				"snap": "npm test -- --snapshot",
+				"fix": "standard --fix",
+				"posttest": "npm run report",
+				"clean": "node ./npm-run-clean.js",
+				"instrument": "node ./build-self-coverage.js",
+				"report": "node ./bin/nyc report --temp-dir ./.self_coverage/ -r text -r lcov",
+				"release": "standard-version"
+			},
+			"bin": {
+				"nyc": "bin/nyc.js"
+			},
+			"files": [
+				"index.js",
+				"bin/*.js",
+				"lib/**/*.js"
+			],
+			"standard": {
+				"ignore": [
+					"/tap-snapshots/",
+					"**/fixtures/**",
+					"**/test/build/*"
+				]
+			},
+			"keywords": [
+				"coverage",
+				"reporter",
+				"subprocess",
+				"testing"
+			],
+			"contributors": [
+				{
+					"name": "Isaac Schlueter",
+					"website": "https://github.com/isaacs"
+				},
+				{
+					"name": "Mark Wubben",
+					"website": "https://novemberborn.net"
+				},
+				{
+					"name": "James Talmage",
+					"website": "https://twitter.com/jamestalmage"
+				},
+				{
+					"name": "Krishnan Anantheswaran",
+					"website": "https://github.com/gotwarlost"
+				}
+			],
+			"author": "Ben Coe <ben@npmjs.com>",
+			"license": "ISC",
+			"devDependencies": {
+				"any-path": "^1.3.0",
+				"is-windows": "^1.0.2",
+				"requirejs": "^2.3.6",
+				"source-map-support": "^0.5.16",
+				"standard": "^14.3.1",
+				"standard-version": "^9.0.0",
+				"tap": "^18.7.2",
+				"uuid": "^3.4.0",
+				"which": "^2.0.2"
+			},
+			"engines": {
+				"node": ">=18"
+			},
+			"homepage": "https://istanbul.js.org/",
+			"bugs": "https://github.com/istanbuljs/nyc/issues",
+			"repository": {
+				"type": "git",
+				"url": "git@github.com:istanbuljs/nyc.git"
+			},
+			"_id": "nyc@17.1.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/nyc",
+			"_dependencies": {
+				"@istanbuljs/load-nyc-config": "^1.0.0",
+				"@istanbuljs/schema": "^0.1.2",
+				"caching-transform": "^4.0.0",
+				"convert-source-map": "^1.7.0",
+				"decamelize": "^1.2.0",
+				"find-cache-dir": "^3.2.0",
+				"find-up": "^4.1.0",
+				"foreground-child": "^3.3.0",
+				"get-package-type": "^0.1.0",
+				"glob": "^7.1.6",
+				"istanbul-lib-coverage": "^3.0.0",
+				"istanbul-lib-hook": "^3.0.0",
+				"istanbul-lib-instrument": "^6.0.2",
+				"istanbul-lib-processinfo": "^2.0.2",
+				"istanbul-lib-report": "^3.0.0",
+				"istanbul-lib-source-maps": "^4.0.0",
+				"istanbul-reports": "^3.0.2",
+				"make-dir": "^3.0.0",
+				"node-preload": "^0.2.1",
+				"p-map": "^3.0.0",
+				"process-on-spawn": "^1.0.0",
+				"resolve-from": "^5.0.0",
+				"rimraf": "^3.0.0",
+				"signal-exit": "^3.0.2",
+				"spawn-wrap": "^2.0.0",
+				"test-exclude": "^6.0.0",
+				"yargs": "^15.0.2"
+			},
+			"peerDependencies": {}
+		},
+		"peggy": {
+			"version": "4.0.3",
+			"overridden": false,
+			"name": "peggy",
+			"description": "Parser generator for JavaScript",
+			"keywords": [
+				"grammar",
+				"parser generator",
+				"PEG",
+				"PEG.js"
+			],
+			"homepage": "https://peggyjs.org/",
+			"repository": "peggyjs/peggy",
+			"bugs": "https://github.com/peggyjs/peggy/issues",
+			"license": "MIT",
+			"author": "David Majda <david@majda.cz> (https://majda.cz/)",
+			"main": "lib/peg.js",
+			"browser": "browser/peggy.min.js",
+			"unpkg": "browser/peggy.min.js",
+			"jsdelivr": "browser/peggy.min.js",
+			"types": "lib/peg.d.ts",
+			"bin": {
+				"peggy": "bin/peggy.js"
+			},
+			"scripts": {
+				"clean": "rimraf -g build browser bin/*.map && mkdir browser",
+				"parser": "node bin/peggy.js -o lib/parser.js --format commonjs --allowed-start-rules Grammar,ImportsAndSource src/parser.pegjs ",
+				"examples": "node bin/peggy.js -c docs/js/options.js docs/js/examples.peggy",
+				"set_version": "node ./tools/set_version",
+				"lint": "eslint .",
+				"ts": "tsc --build tsconfig.json",
+				"docs": "cd docs && npm run build",
+				"test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+				"test:web": "cd web-test && npm test",
+				"test:all": "npm run test && npm run test:web",
+				"benchmark": "node ./benchmark/run_bench.js",
+				"rollup": "copyfiles package.json build/ts && rollup -c",
+				"terser": "npm run terser:peggy && npm run terser:tests && npm run terser:bench",
+				"terser:peggy": "terser -c passes=2 -m reserved=['GrammarLocation'] --sequences 40 build/rollup/peggy.umd.js -o build/peggy.min.js",
+				"terser:tests": "terser -c passes=2 -m --sequences 40 --module build/rollup/test.umd.js -o build/test-bundle.min.js",
+				"terser:bench": "terser -c passes=2 -m --sequences 40 --module build/rollup/benchmark.umd.js -o build/benchmark-bundle.min.js",
+				"headers": "node ./tools/header.js build/peggy.min.js build/benchmark-bundle.min.js build/test-bundle.min.js",
+				"deploy": "npm run deploy:peggy && npm run deploy:tests && npm run deploy:bench",
+				"coverage": "npm run rollup && npm run parser -- -m inline && npm test",
+				"deploy:peggy": "copyfiles -f build/peggy.min.js docs/vendor/peggy/ && copyfiles -f build/peggy.min.js browser/",
+				"deploy:tests": "copyfiles -f build/test-bundle.min.js docs/js/",
+				"deploy:bench": "copyfiles -f build/benchmark-bundle.min.js docs/js/",
+				"build": "npm run build:notidy && npm run tidy",
+				"build:notidy": "npm run setup && npm run make && npm run lint && npm run audit",
+				"setup": "npm run clean && npm run set_version",
+				"make": "npm run parser && npm run ts && npm run rollup && npm run terser && npm run examples && npm run docs && npm run headers && npm run deploy",
+				"audit": "npm run test && npm run benchmark",
+				"tidy": "rimraf build",
+				"start": "cd docs && npm start"
+			},
+			"devDependencies": {
+				"@peggyjs/eslint-config": "^3.2.4",
+				"@rollup/plugin-commonjs": "^26.0.1",
+				"@rollup/plugin-json": "^6.1.0",
+				"@rollup/plugin-multi-entry": "^6.0.1",
+				"@rollup/plugin-node-resolve": "^15.2.3",
+				"@rollup/plugin-typescript": "^11.1.6",
+				"@types/chai": "^4.3.11",
+				"@types/jest": "^29.5.12",
+				"@types/node": "^20.14.6",
+				"@typescript-eslint/eslint-plugin": "^7.13.1",
+				"@typescript-eslint/parser": "^7.13.1",
+				"chai": "^4.3.11",
+				"chai-like": "^1.1.1",
+				"copyfiles": "^2.4.1",
+				"eslint": "^8.57.0",
+				"eslint-plugin-compat": "5.0.0",
+				"eslint-plugin-mocha": "10.4.3",
+				"express": "4.19.2",
+				"glob": "^10.4.2",
+				"jest": "^29.7.0",
+				"rimraf": "^5.0.7",
+				"rollup": "^4.18.0",
+				"rollup-plugin-ignore": "1.0.10",
+				"source-map": "^0.8.0-beta.0",
+				"terser": "^5.31.1",
+				"ts-jest": "^29.1.5",
+				"tslib": "^2.6.3",
+				"typescript": "^5.4.5"
+			},
+			"browserslist": [
+				"defaults, maintained node versions, not op_mini all"
+			],
+			"packageManager": "pnpm@9.4.0",
+			"engines": {
+				"node": ">=18"
+			},
+			"_id": "peggy@4.0.3",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/peggy",
+			"_dependencies": {
+				"@peggyjs/from-mem": "1.3.0",
+				"commander": "^12.1.0",
+				"source-map-generator": "0.8.0"
+			},
+			"peerDependencies": {}
+		},
+		"pegjs": {
+			"version": "0.10.0",
+			"overridden": false,
+			"name": "pegjs",
+			"description": "Parser generator for JavaScript",
+			"keywords": [
+				"parser generator",
+				"PEG"
+			],
+			"homepage": "http://pegjs.org/",
+			"bugs": "https://github.com/pegjs/pegjs/issues",
+			"license": "MIT",
+			"author": "David Majda <david@majda.cz> (http://majda.cz/)",
+			"files": [
+				"CHANGELOG.md",
+				"LICENSE",
+				"README.md",
+				"VERSION",
+				"bin/pegjs",
+				"examples/arithmetics.pegjs",
+				"examples/css.pegjs",
+				"examples/javascript.pegjs",
+				"examples/json.pegjs",
+				"lib/compiler/asts.js",
+				"lib/compiler/index.js",
+				"lib/compiler/js.js",
+				"lib/compiler/opcodes.js",
+				"lib/compiler/passes/generate-bytecode.js",
+				"lib/compiler/passes/generate-js.js",
+				"lib/compiler/passes/remove-proxy-rules.js",
+				"lib/compiler/passes/report-duplicate-labels.js",
+				"lib/compiler/passes/report-duplicate-rules.js",
+				"lib/compiler/passes/report-infinite-recursion.js",
+				"lib/compiler/passes/report-infinite-repetition.js",
+				"lib/compiler/passes/report-undefined-rules.js",
+				"lib/compiler/visitor.js",
+				"lib/grammar-error.js",
+				"lib/parser.js",
+				"lib/peg.js",
+				"lib/utils/arrays.js",
+				"lib/utils/classes.js",
+				"lib/utils/objects.js",
+				"package.json"
+			],
+			"main": "lib/peg",
+			"bin": {
+				"pegjs": "bin/pegjs"
+			},
+			"repository": "pegjs/pegjs",
+			"scripts": {
+				"test": "make lint && make spec"
+			},
+			"devDependencies": {
+				"browserify": "13.1.0",
+				"eslint": "2.13.1",
+				"http-server": "0.9.0",
+				"jasmine-node": "1.14.5",
+				"uglify-js": "2.7.0"
+			},
+			"engines": {
+				"node": ">=0.10"
+			},
+			"_id": "pegjs@0.10.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/pegjs",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"plist": {
+			"version": "3.1.0",
+			"overridden": false,
+			"name": "plist",
+			"description": "Apple's property list parser/builder for Node.js and browsers",
+			"author": "Nathan Rajlich <nathan@tootallnate.net>",
+			"contributors": [
+				"Hans Huebner <hans.huebner@gmail.com>",
+				"Pierre Metrailler",
+				"Mike Reinstein <reinstein.mike@gmail.com>",
+				"Vladimir Tsvang",
+				"Mathieu D'Amours"
+			],
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/TooTallNate/node-plist.git"
+			},
+			"license": "MIT",
+			"keywords": [
+				"apple",
+				"browser",
+				"mac",
+				"plist",
+				"parser",
+				"xml"
+			],
+			"main": "index.js",
+			"devDependencies": {
+				"browserify": "^17.0.0",
+				"mocha": "^9.2.2",
+				"multiline": "^2.0.0",
+				"zuul": "3.12.0"
+			},
+			"scripts": {
+				"test": "make test"
+			},
+			"engines": {
+				"node": ">=10.4.0"
+			},
+			"_id": "plist@3.1.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/plist",
+			"_dependencies": {
+				"@xmldom/xmldom": "^0.8.8",
+				"base64-js": "^1.5.1",
+				"xmlbuilder": "^15.1.1"
+			},
+			"peerDependencies": {}
+		},
+		"ppjson": {
+			"version": "v1.4.0",
+			"overridden": false,
+			"name": "ppjson",
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"description": "Small command-line utility to pretty-print JSON files. Colour included.",
+			"keywords": [
+				"pretty-print",
+				"JSON",
+				"pretty print",
+				"beautify",
+				"terminal",
+				"CLI",
+				"command-line"
+			],
+			"repository": "Alhadis/PPJSON",
+			"bugs": "https://github.com/Alhadis/PPJSON/issues",
+			"license": "ISC",
+			"preferGlobal": true,
+			"directories": {
+				"man": "./man"
+			},
+			"bin": {
+				"ppjson": "index.js"
+			},
+			"engines": {
+				"node": ">=5.0.0"
+			},
+			"_id": "ppjson@v1.4.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/ppjson",
+			"_dependencies": {
+				"get-options": "*"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"prettier": {
+			"version": "3.1.1",
+			"overridden": false,
+			"name": "prettier",
+			"description": "Prettier is an opinionated code formatter",
+			"bin": {
+				"prettier": "bin/prettier.cjs"
+			},
+			"repository": "prettier/prettier",
+			"funding": {
+				"url": "https://github.com/prettier/prettier?sponsor=1"
+			},
+			"homepage": "https://prettier.io",
+			"author": "James Long",
+			"license": "MIT",
+			"main": "./index.cjs",
+			"browser": "./standalone.js",
+			"unpkg": "./standalone.js",
+			"exports": {
+				".": {
+					"types": "./index.d.ts",
+					"require": "./index.cjs",
+					"browser": {
+						"import": "./standalone.mjs",
+						"default": "./standalone.js"
+					},
+					"default": "./index.mjs"
+				},
+				"./*": "./*",
+				"./doc": {
+					"types": "./doc.d.ts",
+					"require": "./doc.js",
+					"default": "./doc.mjs"
+				},
+				"./standalone": {
+					"types": "./standalone.d.ts",
+					"require": "./standalone.js",
+					"default": "./standalone.mjs"
+				},
+				"./plugins/estree": {
+					"types": "./plugins/estree.d.ts",
+					"require": "./plugins/estree.js",
+					"default": "./plugins/estree.mjs"
+				},
+				"./plugins/babel": {
+					"types": "./plugins/babel.d.ts",
+					"require": "./plugins/babel.js",
+					"default": "./plugins/babel.mjs"
+				},
+				"./plugins/flow": {
+					"types": "./plugins/flow.d.ts",
+					"require": "./plugins/flow.js",
+					"default": "./plugins/flow.mjs"
+				},
+				"./plugins/typescript": {
+					"types": "./plugins/typescript.d.ts",
+					"require": "./plugins/typescript.js",
+					"default": "./plugins/typescript.mjs"
+				},
+				"./plugins/acorn": {
+					"types": "./plugins/acorn.d.ts",
+					"require": "./plugins/acorn.js",
+					"default": "./plugins/acorn.mjs"
+				},
+				"./plugins/meriyah": {
+					"types": "./plugins/meriyah.d.ts",
+					"require": "./plugins/meriyah.js",
+					"default": "./plugins/meriyah.mjs"
+				},
+				"./plugins/angular": {
+					"types": "./plugins/angular.d.ts",
+					"require": "./plugins/angular.js",
+					"default": "./plugins/angular.mjs"
+				},
+				"./plugins/postcss": {
+					"types": "./plugins/postcss.d.ts",
+					"require": "./plugins/postcss.js",
+					"default": "./plugins/postcss.mjs"
+				},
+				"./plugins/graphql": {
+					"types": "./plugins/graphql.d.ts",
+					"require": "./plugins/graphql.js",
+					"default": "./plugins/graphql.mjs"
+				},
+				"./plugins/markdown": {
+					"types": "./plugins/markdown.d.ts",
+					"require": "./plugins/markdown.js",
+					"default": "./plugins/markdown.mjs"
+				},
+				"./plugins/glimmer": {
+					"types": "./plugins/glimmer.d.ts",
+					"require": "./plugins/glimmer.js",
+					"default": "./plugins/glimmer.mjs"
+				},
+				"./plugins/html": {
+					"types": "./plugins/html.d.ts",
+					"require": "./plugins/html.js",
+					"default": "./plugins/html.mjs"
+				},
+				"./plugins/yaml": {
+					"types": "./plugins/yaml.d.ts",
+					"require": "./plugins/yaml.js",
+					"default": "./plugins/yaml.mjs"
+				},
+				"./esm/standalone.mjs": "./standalone.mjs",
+				"./parser-babel": "./plugins/babel.js",
+				"./parser-babel.js": "./plugins/babel.js",
+				"./esm/parser-babel.mjs": "./plugins/babel.mjs",
+				"./parser-flow": "./plugins/flow.js",
+				"./parser-flow.js": "./plugins/flow.js",
+				"./esm/parser-flow.mjs": "./plugins/flow.mjs",
+				"./parser-typescript": "./plugins/typescript.js",
+				"./parser-typescript.js": "./plugins/typescript.js",
+				"./esm/parser-typescript.mjs": "./plugins/typescript.mjs",
+				"./parser-espree": "./plugins/acorn.js",
+				"./parser-espree.js": "./plugins/acorn.js",
+				"./esm/parser-espree.mjs": "./plugins/acorn.mjs",
+				"./parser-meriyah": "./plugins/meriyah.js",
+				"./parser-meriyah.js": "./plugins/meriyah.js",
+				"./esm/parser-meriyah.mjs": "./plugins/meriyah.mjs",
+				"./parser-angular": "./plugins/angular.js",
+				"./parser-angular.js": "./plugins/angular.js",
+				"./esm/parser-angular.mjs": "./plugins/angular.mjs",
+				"./parser-postcss": "./plugins/postcss.js",
+				"./parser-postcss.js": "./plugins/postcss.js",
+				"./esm/parser-postcss.mjs": "./plugins/postcss.mjs",
+				"./parser-graphql": "./plugins/graphql.js",
+				"./parser-graphql.js": "./plugins/graphql.js",
+				"./esm/parser-graphql.mjs": "./plugins/graphql.mjs",
+				"./parser-markdown": "./plugins/markdown.js",
+				"./parser-markdown.js": "./plugins/markdown.js",
+				"./esm/parser-markdown.mjs": "./plugins/markdown.mjs",
+				"./parser-glimmer": "./plugins/glimmer.js",
+				"./parser-glimmer.js": "./plugins/glimmer.js",
+				"./esm/parser-glimmer.mjs": "./plugins/glimmer.mjs",
+				"./parser-html": "./plugins/html.js",
+				"./parser-html.js": "./plugins/html.js",
+				"./esm/parser-html.mjs": "./plugins/html.mjs",
+				"./parser-yaml": "./plugins/yaml.js",
+				"./parser-yaml.js": "./plugins/yaml.js",
+				"./esm/parser-yaml.mjs": "./plugins/yaml.mjs"
+			},
+			"engines": {
+				"node": ">=14"
+			},
+			"files": [
+				"LICENSE",
+				"README.md",
+				"bin/prettier.cjs",
+				"doc.d.ts",
+				"doc.js",
+				"doc.mjs",
+				"index.cjs",
+				"index.d.ts",
+				"index.d.ts",
+				"index.mjs",
+				"internal/cli.mjs",
+				"package.json",
+				"plugins/acorn.d.ts",
+				"plugins/acorn.js",
+				"plugins/acorn.mjs",
+				"plugins/angular.d.ts",
+				"plugins/angular.js",
+				"plugins/angular.mjs",
+				"plugins/babel.d.ts",
+				"plugins/babel.js",
+				"plugins/babel.mjs",
+				"plugins/estree.d.ts",
+				"plugins/estree.js",
+				"plugins/estree.mjs",
+				"plugins/flow.d.ts",
+				"plugins/flow.js",
+				"plugins/flow.mjs",
+				"plugins/glimmer.d.ts",
+				"plugins/glimmer.js",
+				"plugins/glimmer.mjs",
+				"plugins/graphql.d.ts",
+				"plugins/graphql.js",
+				"plugins/graphql.mjs",
+				"plugins/html.d.ts",
+				"plugins/html.js",
+				"plugins/html.mjs",
+				"plugins/markdown.d.ts",
+				"plugins/markdown.js",
+				"plugins/markdown.mjs",
+				"plugins/meriyah.d.ts",
+				"plugins/meriyah.js",
+				"plugins/meriyah.mjs",
+				"plugins/postcss.d.ts",
+				"plugins/postcss.js",
+				"plugins/postcss.mjs",
+				"plugins/typescript.d.ts",
+				"plugins/typescript.js",
+				"plugins/typescript.mjs",
+				"plugins/yaml.d.ts",
+				"plugins/yaml.js",
+				"plugins/yaml.mjs",
+				"standalone.d.ts",
+				"standalone.js",
+				"standalone.mjs"
+			],
+			"preferUnplugged": true,
+			"_id": "prettier@3.1.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/prettier",
+			"_dependencies": {},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"prompt-view": {
+			"version": "v1.0.0",
+			"overridden": false,
+			"name": "prompt-view",
+			"description": "Modal dialogue for asynchronously prompting users for their input.",
+			"keywords": [
+				"prompt",
+				"dialog",
+				"dialogue",
+				"modal",
+				"atom",
+				"window",
+				"view"
+			],
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"license": "ISC",
+			"main": "prompt-view.js",
+			"man": "./man/man3/PromptView.3js",
+			"files": [
+				"prompt-view.js",
+				"man/**"
+			],
+			"repository": "https://github.com/Alhadis/PromptView",
+			"atomTestRunner": "atom-mocha",
+			"devDependencies": {
+				"atom-mocha": "^2.0.6",
+				"browserify": "^16.2.2",
+				"eslint": "^5.4.0"
+			},
+			"_id": "prompt-view@v1.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/prompt-view",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"puppeteer": {
+			"version": "24.43.1",
+			"overridden": false,
+			"name": "puppeteer",
+			"description": "A high-level API to control headless Chrome over the DevTools Protocol",
+			"keywords": [
+				"puppeteer",
+				"chrome",
+				"headless",
+				"automation"
+			],
+			"type": "commonjs",
+			"bin": {
+				"puppeteer": "lib/cjs/puppeteer/node/cli.js"
+			},
+			"main": "./lib/cjs/puppeteer/puppeteer.js",
+			"module": "./lib/esm/puppeteer/puppeteer.js",
+			"types": "./lib/types.d.ts",
+			"exports": {
+				".": {
+					"types": "./lib/types.d.ts",
+					"import": "./lib/esm/puppeteer/puppeteer.js",
+					"require": "./lib/cjs/puppeteer/puppeteer.js"
+				},
+				"./internal/*": {
+					"import": "./lib/esm/puppeteer/*",
+					"require": "./lib/cjs/puppeteer/*"
+				},
+				"./*": {
+					"import": "./*",
+					"require": "./*"
+				}
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/puppeteer/puppeteer/tree/main/packages/puppeteer"
+			},
+			"engines": {
+				"node": ">=18"
+			},
+			"scripts": {
+				"build:docs": "wireit",
+				"build": "wireit",
+				"clean": "../../tools/clean.mjs",
+				"postinstall": "node install.mjs",
+				"prepack": "wireit"
+			},
+			"wireit": {
+				"prepack": {
+					"command": "node --experimental-strip-types ../../tools/cp.ts ../../README.md README.md",
+					"files": [
+						"../../README.md"
+					],
+					"output": [
+						"README.md"
+					]
+				},
+				"build": {
+					"dependencies": [
+						"build:tsc",
+						"build:types",
+						"generate:package-json"
+					]
+				},
+				"generate:package-json": {
+					"command": "node --experimental-strip-types ../../tools/generate_module_package_json.ts lib/esm/package.json",
+					"files": [
+						"../../tools/generate_module_package_json.ts"
+					],
+					"dependencies": [
+						"build:tsc"
+					],
+					"output": [
+						"lib/esm/package.json"
+					]
+				},
+				"build:docs": {
+					"command": "api-extractor run --local --config \"./api-extractor.docs.json\"",
+					"files": [
+						"api-extractor.docs.json",
+						"lib/esm/puppeteer/puppeteer.docs.d.ts",
+						"tsconfig.json"
+					],
+					"dependencies": [
+						"build:tsc"
+					]
+				},
+				"build:tsc": {
+					"command": "tsc -b && node --experimental-strip-types ../../tools/chmod.ts 755 lib/cjs/puppeteer/node/cli.js lib/esm/puppeteer/node/cli.js",
+					"clean": "if-file-deleted",
+					"dependencies": [
+						"../puppeteer-core:build",
+						"../browsers:build"
+					],
+					"files": [
+						"src/**"
+					],
+					"output": [
+						"lib/{cjs,esm}/**",
+						"!lib/esm/package.json"
+					]
+				},
+				"build:types": {
+					"command": "api-extractor run --local && eslint --fix lib/types.d.ts --no-ignore",
+					"files": [
+						"api-extractor.json",
+						"lib/esm/puppeteer/types.d.ts",
+						"tsconfig.json"
+					],
+					"output": [
+						"lib/types.d.ts"
+					],
+					"dependencies": [
+						"build:tsc"
+					]
+				}
+			},
+			"files": [
+				"lib",
+				"src",
+				"install.mjs",
+				"!*.test.ts",
+				"!*.test.js",
+				"!*.test.d.ts",
+				"!*.test.js.map",
+				"!*.test.d.ts.map",
+				"!*.docs.ts",
+				"!*.docs.js",
+				"!*.docs.d.ts",
+				"!*.docs.js.map",
+				"!*.docs.d.ts.map",
+				"!*.tsbuildinfo"
+			],
+			"author": "The Chromium Authors",
+			"license": "Apache-2.0",
+			"devDependencies": {
+				"@types/node": "^18.17.15"
+			},
+			"_id": "puppeteer@24.43.1",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/puppeteer",
+			"_dependencies": {
+				"@puppeteer/browsers": "2.13.2",
+				"chromium-bidi": "14.0.0",
+				"cosmiconfig": "^9.0.0",
+				"devtools-protocol": "0.0.1608973",
+				"puppeteer-core": "24.43.1",
+				"typed-query-selector": "^2.12.2"
+			},
+			"peerDependencies": {}
+		},
+		"record-jar": {
+			"version": "1.0.4",
+			"resolved": "file:../../../../Users/Alhadis/Labs/Record-Jar",
+			"overridden": false,
+			"name": "record-jar",
+			"description": "Self-contained JavaScript class for reading and writing data from the \"record-jar\" metaformat.",
+			"homepage": "https://github.com/Alhadis/Record-Jar",
+			"keywords": [
+				"record",
+				"jar",
+				"metaformat",
+				"data",
+				"format",
+				"text",
+				"iana",
+				"subtag",
+				"language"
+			],
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"license": "ISC",
+			"scripts": {},
+			"main": "record-jar.js",
+			"contributors": [],
+			"devDependencies": {
+				"mocha": "*",
+				"chai": "*",
+				"chai-diff": "*"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/Alhadis/Record-Jar.git"
+			},
+			"_id": "record-jar@1.0.4",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/record-jar",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"roff": {
+			"version": "v0.2.0",
+			"resolved": "file:../../../../Users/Alhadis/Labs/Roff.js",
+			"overridden": false,
+			"name": "roff",
+			"license": "ISC",
+			"main": "./lib/index",
+			"files": [
+				"bin",
+				"lib"
+			],
+			"repository": "https://github.com/Alhadis/Roff.js",
+			"description": "Troff integration with web technologies. Tools and postprocessors to generate web-based formats in Roff.",
+			"keywords": [
+				"troff",
+				"groff",
+				"nroff",
+				"roff",
+				"manpages",
+				"ditroff",
+				"postprocessing",
+				"typesetting",
+				"Electron",
+				"Electroff"
+			],
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"scripts": {
+				"lint": "make lint",
+				"test": "make test",
+				"prepare": "make"
+			},
+			"devDependencies": {
+				"@alhadis/eslint-config": "^2.1.0",
+				"eslint": "^6.8.0",
+				"mocha": "^6.2.2",
+				"mocha-when": "^1.0.1",
+				"chai": "^4.2.0"
+			},
+			"engines": {
+				"atom": ">=1.19.0",
+				"node": ">=10.0.0",
+				"electron": ">=1.6.0",
+				"chrome": ">=55",
+				"edge": ">=15",
+				"firefox": ">=52",
+				"safari": ">=10.1"
+			},
+			"_id": "roff@v0.2.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/roff",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"rollup": {
+			"version": "4.9.4",
+			"overridden": false,
+			"name": "rollup",
+			"description": "Next-generation ES module bundler",
+			"main": "dist/rollup.js",
+			"module": "dist/es/rollup.js",
+			"types": "dist/rollup.d.ts",
+			"bin": {
+				"rollup": "dist/bin/rollup"
+			},
+			"napi": {
+				"name": "rollup",
+				"package": {
+					"name": "@rollup/rollup"
+				},
+				"triples": {
+					"defaults": false,
+					"additional": [
+						"aarch64-apple-darwin",
+						"aarch64-linux-android",
+						"aarch64-pc-windows-msvc",
+						"aarch64-unknown-linux-gnu",
+						"aarch64-unknown-linux-musl",
+						"armv7-linux-androideabi",
+						"armv7-unknown-linux-gnueabihf",
+						"i686-pc-windows-msvc",
+						"riscv64gc-unknown-linux-gnu",
+						"x86_64-apple-darwin",
+						"x86_64-pc-windows-msvc",
+						"x86_64-unknown-linux-gnu",
+						"x86_64-unknown-linux-musl"
+					]
+				}
+			},
+			"scripts": {
+				"build": "npm run build:wasm && concurrently -c green,blue \"npm run build:napi -- --release\" \"npm:build:js\" && npm run build:copy-native",
+				"build:quick": "concurrently -c green,blue 'npm:build:napi' 'npm:build:cjs' && npm run build:copy-native",
+				"build:napi": "napi build --platform --dts native.d.ts --js false --cargo-cwd rust -p bindings_napi --cargo-name bindings_napi",
+				"build:wasm": "wasm-pack build rust/bindings_wasm --out-dir ../../wasm --target web --no-pack && shx rm wasm/.gitignore",
+				"build:wasm:node": "wasm-pack build rust/bindings_wasm --out-dir ../../wasm-node --target nodejs --no-pack && shx rm wasm-node/.gitignore",
+				"update:napi": "npm run build:napi && npm run build:copy-native",
+				"build:js": "rollup --config rollup.config.ts --configPlugin typescript --forceExit",
+				"build:js:node": "rollup --config rollup.config.ts --configPlugin typescript --configIsBuildNode --forceExit",
+				"build:prepare": "concurrently -c green,blue \"npm run build:napi -- --release\" \"npm:build:js:node\" && npm run build:copy-native",
+				"update:js": "npm run build:js && npm run build:copy-native",
+				"build:copy-native": "shx mkdir -p dist && shx cp rollup.*.node dist/",
+				"dev": "vitepress dev docs",
+				"build:cjs": "rollup --config rollup.config.ts --configPlugin typescript --configTest --forceExit",
+				"build:bootstrap": "shx mv dist dist-build && node dist-build/bin/rollup --config rollup.config.ts --configPlugin typescript --forceExit && shx rm -rf dist-build",
+				"build:docs": "vitepress build docs",
+				"preview:docs": "vitepress preview docs",
+				"ci:artifacts": "napi artifacts",
+				"ci:lint": "concurrently -c red,yellow,green,blue 'npm:lint:js:nofix' 'npm:lint:native-js' 'npm:lint:markdown:nofix' 'npm:lint:rust:nofix'",
+				"ci:test:only": "npm run build:cjs && npm run build:copy-native && npm run build:bootstrap && npm run build:copy-native && npm run test:only",
+				"ci:test:all": "npm run build:cjs && npm run build:copy-native && npm run build:bootstrap && npm run build:copy-native && concurrently --kill-others-on-fail -c green,blue,magenta,cyan 'npm:test:only' 'npm:test:typescript' 'npm:test:leak' 'npm:test:browser'",
+				"ci:coverage": "npm run build:cjs && npm run build:copy-native && npm run build:bootstrap && npm run build:copy-native && nyc --reporter lcovonly mocha",
+				"lint": "concurrently -c red,yellow,green,blue 'npm:lint:js' 'npm:lint:native-js' 'npm:lint:markdown' 'npm:lint:rust'",
+				"lint:js": "eslint . --fix --cache",
+				"lint:js:nofix": "eslint . --cache",
+				"lint:native-js": "node scripts/lint-native-js.js",
+				"lint:markdown": "prettier --write \"**/*.md\"",
+				"lint:markdown:nofix": "prettier --check \"**/*.md\"",
+				"lint:rust": "cd rust && cargo fmt && cargo clippy --fix --allow-dirty",
+				"lint:rust:nofix": "cd rust && cargo fmt --check && cargo clippy",
+				"perf": "npm run build:cjs && node --expose-gc scripts/perf.js",
+				"perf:init": "node scripts/perf-init.js",
+				"prepare": "husky install && node scripts/check-release.js || npm run build:prepare",
+				"prepublishOnly": "node scripts/check-release.js && node scripts/prepublish.js",
+				"postpublish": "node scripts/postpublish.js",
+				"prepublish:napi": "napi prepublish --skip-gh-release",
+				"release": "node scripts/prepare-release.js",
+				"release:docs": "git fetch --update-head-ok origin master:master && git branch --force documentation-published master && git push origin documentation-published",
+				"test": "npm run build && npm run test:all",
+				"test:update-snapshots": "node scripts/update-snapshots.js",
+				"test:cjs": "npm run build:cjs && npm run test:only",
+				"test:quick": "mocha -b test/test.js",
+				"test:all": "concurrently --kill-others-on-fail -c green,blue,magenta,cyan,red 'npm:test:only' 'npm:test:browser' 'npm:test:typescript' 'npm:test:leak' 'npm:test:package' 'npm:test:options'",
+				"test:coverage": "npm run build:cjs && shx rm -rf coverage/* && nyc --reporter html mocha test/test.js",
+				"test:coverage:browser": "npm run build && shx rm -rf coverage/* && nyc mocha test/browser/index.js",
+				"test:leak": "node --expose-gc test/leak/index.js",
+				"test:package": "node scripts/test-package.js",
+				"test:options": "node scripts/test-options.js",
+				"test:only": "mocha test/test.js",
+				"test:typescript": "shx rm -rf test/typescript/dist && shx cp -r dist test/typescript/ && tsc --noEmit -p test/typescript && tsc --noEmit && tsc --noEmit -p scripts",
+				"test:browser": "mocha test/browser/index.js",
+				"watch": "rollup --config rollup.config.ts --configPlugin typescript --watch"
+			},
+			"repository": "rollup/rollup",
+			"keywords": [
+				"modules",
+				"bundler",
+				"bundling",
+				"es6",
+				"optimizer"
+			],
+			"author": "Rich Harris",
+			"license": "MIT",
+			"bugs": {
+				"url": "https://github.com/rollup/rollup/issues"
+			},
+			"homepage": "https://rollupjs.org/",
+			"optionalDependencies": {
+				"fsevents": "~2.3.2",
+				"@rollup/rollup-darwin-arm64": "4.9.4",
+				"@rollup/rollup-android-arm64": "4.9.4",
+				"@rollup/rollup-win32-arm64-msvc": "4.9.4",
+				"@rollup/rollup-linux-arm64-gnu": "4.9.4",
+				"@rollup/rollup-linux-arm64-musl": "4.9.4",
+				"@rollup/rollup-android-arm-eabi": "4.9.4",
+				"@rollup/rollup-linux-arm-gnueabihf": "4.9.4",
+				"@rollup/rollup-win32-ia32-msvc": "4.9.4",
+				"@rollup/rollup-linux-riscv64-gnu": "4.9.4",
+				"@rollup/rollup-darwin-x64": "4.9.4",
+				"@rollup/rollup-win32-x64-msvc": "4.9.4",
+				"@rollup/rollup-linux-x64-gnu": "4.9.4",
+				"@rollup/rollup-linux-x64-musl": "4.9.4"
+			},
+			"devDependenciesComments": {
+				"@rollup/plugin-typescript": "It appears that 11.1.3 breaks sourcemaps"
+			},
+			"devDependencies": {
+				"@codemirror/commands": "^6.3.3",
+				"@codemirror/lang-javascript": "^6.2.1",
+				"@codemirror/language": "^6.10.0",
+				"@codemirror/search": "^6.5.5",
+				"@codemirror/state": "^6.4.0",
+				"@codemirror/view": "^6.23.0",
+				"@jridgewell/sourcemap-codec": "^1.4.15",
+				"@mermaid-js/mermaid-cli": "^10.6.1",
+				"@napi-rs/cli": "^2.17.0",
+				"@rollup/plugin-alias": "^5.1.0",
+				"@rollup/plugin-buble": "^1.0.3",
+				"@rollup/plugin-commonjs": "^25.0.7",
+				"@rollup/plugin-json": "^6.1.0",
+				"@rollup/plugin-node-resolve": "^15.2.3",
+				"@rollup/plugin-replace": "^5.0.5",
+				"@rollup/plugin-terser": "^0.4.4",
+				"@rollup/plugin-typescript": "11.1.5",
+				"@rollup/pluginutils": "^5.1.0",
+				"@types/inquirer": "^9.0.7",
+				"@types/mocha": "^10.0.6",
+				"@types/node": "18.0.0",
+				"@types/yargs-parser": "^21.0.3",
+				"@typescript-eslint/eslint-plugin": "^6.17.0",
+				"@typescript-eslint/parser": "^6.17.0",
+				"@vue/eslint-config-prettier": "^9.0.0",
+				"@vue/eslint-config-typescript": "^12.0.0",
+				"acorn": "^8.11.3",
+				"acorn-import-assertions": "^1.9.0",
+				"buble": "^0.20.0",
+				"builtin-modules": "^3.3.0",
+				"chokidar": "^3.5.3",
+				"colorette": "^2.0.20",
+				"concurrently": "^8.2.2",
+				"core-js": "^3.35.0",
+				"date-time": "^4.0.0",
+				"es5-shim": "^4.6.7",
+				"es6-shim": "^0.35.8",
+				"eslint": "^8.56.0",
+				"eslint-config-prettier": "^9.1.0",
+				"eslint-plugin-import": "^2.29.1",
+				"eslint-plugin-prettier": "^5.1.2",
+				"eslint-plugin-unicorn": "^50.0.1",
+				"eslint-plugin-vue": "^9.19.2",
+				"fixturify": "^3.0.0",
+				"flru": "^1.0.2",
+				"fs-extra": "^11.2.0",
+				"github-api": "^3.4.0",
+				"husky": "^8.0.3",
+				"inquirer": "^9.2.12",
+				"is-reference": "^3.0.2",
+				"lint-staged": "^15.2.0",
+				"locate-character": "^3.0.0",
+				"magic-string": "^0.30.5",
+				"mocha": "^10.2.0",
+				"nyc": "^15.1.0",
+				"pinia": "^2.1.7",
+				"prettier": "^3.1.1",
+				"pretty-bytes": "^6.1.1",
+				"pretty-ms": "^8.0.0",
+				"requirejs": "^2.3.6",
+				"rollup": "^4.9.2",
+				"rollup-plugin-license": "^3.2.0",
+				"rollup-plugin-string": "^3.0.0",
+				"semver": "^7.5.4",
+				"shx": "^0.3.4",
+				"signal-exit": "^4.1.0",
+				"source-map": "^0.7.4",
+				"source-map-support": "^0.5.21",
+				"systemjs": "^6.14.3",
+				"terser": "^5.26.0",
+				"tslib": "^2.6.2",
+				"typescript": "^5.3.3",
+				"vite": "^5.0.10",
+				"vitepress": "^1.0.0-rc.34",
+				"vue": "^3.4.3",
+				"wasm-pack": "^0.12.1",
+				"weak-napi": "^2.0.2",
+				"yargs-parser": "^21.1.1"
+			},
+			"overrides": {
+				"axios": "^1.6.3",
+				"semver": "^7.5.4"
+			},
+			"files": [
+				"dist/*.node",
+				"dist/**/*.js",
+				"dist/*.d.ts",
+				"dist/bin/rollup",
+				"dist/es/package.json"
+			],
+			"engines": {
+				"node": ">=18.0.0",
+				"npm": ">=8.0.0"
+			},
+			"exports": {
+				".": {
+					"types": "./dist/rollup.d.ts",
+					"require": "./dist/rollup.js",
+					"import": "./dist/es/rollup.js"
+				},
+				"./loadConfigFile": {
+					"types": "./dist/loadConfigFile.d.ts",
+					"require": "./dist/loadConfigFile.js",
+					"default": "./dist/loadConfigFile.js"
+				},
+				"./getLogFilter": {
+					"types": "./dist/getLogFilter.d.ts",
+					"require": "./dist/getLogFilter.js",
+					"import": "./dist/es/getLogFilter.js"
+				},
+				"./parseAst": {
+					"types": "./dist/parseAst.d.ts",
+					"require": "./dist/parseAst.js",
+					"import": "./dist/es/parseAst.js"
+				},
+				"./dist/*": "./dist/*"
+			},
+			"_id": "rollup@4.9.4",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/rollup",
+			"_dependencies": {
+				"@types/estree": "1.0.5",
+				"fsevents": "~2.3.2",
+				"@rollup/rollup-darwin-arm64": "4.9.4",
+				"@rollup/rollup-android-arm64": "4.9.4",
+				"@rollup/rollup-win32-arm64-msvc": "4.9.4",
+				"@rollup/rollup-linux-arm64-gnu": "4.9.4",
+				"@rollup/rollup-linux-arm64-musl": "4.9.4",
+				"@rollup/rollup-android-arm-eabi": "4.9.4",
+				"@rollup/rollup-linux-arm-gnueabihf": "4.9.4",
+				"@rollup/rollup-win32-ia32-msvc": "4.9.4",
+				"@rollup/rollup-linux-riscv64-gnu": "4.9.4",
+				"@rollup/rollup-darwin-x64": "4.9.4",
+				"@rollup/rollup-win32-x64-msvc": "4.9.4",
+				"@rollup/rollup-linux-x64-gnu": "4.9.4",
+				"@rollup/rollup-linux-x64-musl": "4.9.4"
+			},
+			"peerDependencies": {}
+		},
+		"season": {
+			"version": "6.0.2",
+			"overridden": false,
+			"name": "season",
+			"description": "CSON utilities",
+			"licenses": [
+				{
+					"type": "MIT",
+					"url": "http://github.com/atom/season/raw/master/LICENSE.md"
+				}
+			],
+			"main": "./lib/cson.js",
+			"bin": {
+				"csonc": "bin/csonc"
+			},
+			"scripts": {
+				"prepublish": "grunt clean lint coffee",
+				"test": "grunt test"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/atom/season.git"
+			},
+			"bugs": {
+				"url": "https://github.com/atom/season/issues"
+			},
+			"homepage": "http://atom.github.io/season",
+			"keywords": [
+				"cson",
+				"json",
+				"CoffeeScript"
+			],
+			"devDependencies": {
+				"jasmine-focused": "1.x",
+				"grunt-contrib-coffee": "~0.9.0",
+				"grunt-cli": "~0.1.8",
+				"grunt": "~0.4.1",
+				"grunt-shell": "~0.2.2",
+				"grunt-coffeelint": "0.0.6",
+				"temp": "~0.5.0",
+				"rimraf": "~2.1.4"
+			},
+			"_id": "season@6.0.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/season",
+			"_dependencies": {
+				"cson-parser": "^1.3.0",
+				"fs-plus": "^3.0.0",
+				"yargs": "^3.23.0"
+			},
+			"peerDependencies": {}
+		},
+		"semver": {
+			"version": "7.8.5",
+			"overridden": false,
+			"name": "semver",
+			"description": "The semantic version parser used by npm.",
+			"main": "index.js",
+			"scripts": {
+				"test": "tap",
+				"snap": "tap",
+				"lint": "npm run eslint",
+				"postlint": "template-oss-check",
+				"lintfix": "npm run eslint -- --fix",
+				"posttest": "npm run lint",
+				"template-oss-apply": "template-oss-apply --force",
+				"eslint": "eslint \"**/*.{js,cjs,ts,mjs,jsx,tsx}\""
+			},
+			"devDependencies": {
+				"@npmcli/eslint-config": "^7.0.0",
+				"@npmcli/template-oss": "5.0.0",
+				"benchmark": "^2.1.4",
+				"tap": "^16.0.0"
+			},
+			"license": "ISC",
+			"repository": {
+				"type": "git",
+				"url": "git+https://github.com/npm/node-semver.git"
+			},
+			"bin": {
+				"semver": "bin/semver.js"
+			},
+			"files": [
+				"bin/",
+				"lib/",
+				"classes/",
+				"functions/",
+				"internal/",
+				"ranges/",
+				"index.js",
+				"preload.js",
+				"range.bnf"
+			],
+			"tap": {
+				"timeout": 30,
+				"coverage-map": "map.js",
+				"nyc-arg": [
+					"--exclude",
+					"tap-snapshots/**"
+				]
+			},
+			"engines": {
+				"node": ">=10"
+			},
+			"author": "GitHub Inc.",
+			"templateOSS": {
+				"//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
+				"version": "5.0.0",
+				"engines": ">=10",
+				"distPaths": [
+					"classes/",
+					"functions/",
+					"internal/",
+					"ranges/",
+					"index.js",
+					"preload.js",
+					"range.bnf"
+				],
+				"allowPaths": [
+					"/classes/",
+					"/functions/",
+					"/internal/",
+					"/ranges/",
+					"/index.js",
+					"/preload.js",
+					"/range.bnf",
+					"/benchmarks"
+				],
+				"publish": "true"
+			},
+			"_id": "semver@7.8.5",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/semver",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"smol-toml": {
+			"version": "1.1.3",
+			"overridden": false,
+			"name": "smol-toml",
+			"keywords": [
+				"toml",
+				"parser",
+				"serializer"
+			],
+			"description": "A small, fast, and correct TOML parser/serializer",
+			"repository": "git@github.com:squirrelchat/smol-toml.git",
+			"author": "Cynthia <cyyynthia@borkenware.com>",
+			"license": "BSD-3-Clause",
+			"type": "module",
+			"engines": {
+				"node": ">= 18",
+				"pnpm": ">= 8"
+			},
+			"scripts": {
+				"build": "tsc",
+				"test": "vitest",
+				"test-ui": "vitest --ui",
+				"bench": "vitest bench"
+			},
+			"devDependencies": {
+				"@iarna/toml": "3.0.0",
+				"@ltd/j-toml": "^1.38.0",
+				"@tsconfig/esm": "^1.0.3",
+				"@tsconfig/node-lts": "^18.12.5",
+				"@tsconfig/strictest": "^2.0.2",
+				"@types/node": "^20.8.6",
+				"@vitest/ui": "^0.34.6",
+				"fast-toml": "^0.5.4",
+				"typescript": "^5.2.2",
+				"vitest": "^0.34.6"
+			},
+			"exports": {
+				".": {
+					"types": "./dist/index.d.ts",
+					"default": "./dist/index.js"
+				}
+			},
+			"types": "./dist/index.d.ts",
+			"files": [
+				"README.md",
+				"LICENSE",
+				"dist"
+			],
+			"_id": "smol-toml@1.1.3",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/smol-toml",
+			"_dependencies": {},
+			"peerDependencies": {}
+		},
+		"terser": {
+			"version": "5.26.0",
+			"overridden": false,
+			"name": "terser",
+			"description": "JavaScript parser, mangler/compressor and beautifier toolkit for ES6+",
+			"homepage": "https://terser.org",
+			"author": "Mihai Bazon <mihai.bazon@gmail.com> (http://lisperator.net/)",
+			"license": "BSD-2-Clause",
+			"engines": {
+				"node": ">=10"
+			},
+			"maintainers": [
+				"Fábio Santos <fabiosantosart@gmail.com>"
+			],
+			"repository": "https://github.com/terser/terser",
+			"main": "dist/bundle.min.js",
+			"type": "module",
+			"module": "./main.js",
+			"exports": {
+				".": [
+					{
+						"types": "./tools/terser.d.ts",
+						"import": "./main.js",
+						"require": "./dist/bundle.min.js"
+					},
+					"./dist/bundle.min.js"
+				],
+				"./package": "./package.json",
+				"./package.json": "./package.json",
+				"./bin/terser": "./bin/terser"
+			},
+			"types": "tools/terser.d.ts",
+			"bin": {
+				"terser": "bin/terser"
+			},
+			"files": [
+				"bin",
+				"dist",
+				"lib",
+				"tools",
+				"LICENSE",
+				"README.md",
+				"CHANGELOG.md",
+				"PATRONS.md",
+				"main.js"
+			],
+			"devDependencies": {
+				"@ls-lint/ls-lint": "^1.11.2",
+				"astring": "^1.8.5",
+				"eslint": "^7.32.0",
+				"eslump": "^3.0.0",
+				"esm": "^3.2.25",
+				"mocha": "^9.2.0",
+				"pre-commit": "^1.2.2",
+				"rollup": "^2.56.3",
+				"semver": "^7.5.1",
+				"source-map": "~0.8.0-beta.0"
+			},
+			"scripts": {
+				"test": "node test/compress.js && mocha test/mocha",
+				"test:compress": "node test/compress.js",
+				"test:mocha": "mocha test/mocha",
+				"lint": "eslint lib",
+				"lint-fix": "eslint --fix lib",
+				"ls-lint": "ls-lint",
+				"build": "rollup --config --silent",
+				"prepare": "npm run build",
+				"postversion": "echo 'Remember to update the changelog!'"
+			},
+			"keywords": [
+				"uglify",
+				"terser",
+				"uglify-es",
+				"uglify-js",
+				"minify",
+				"minifier",
+				"javascript",
+				"ecmascript",
+				"es5",
+				"es6",
+				"es7",
+				"es8",
+				"es2015",
+				"es2016",
+				"es2017",
+				"async",
+				"await"
+			],
+			"eslintConfig": {
+				"parserOptions": {
+					"sourceType": "module",
+					"ecmaVersion": 2020
+				},
+				"env": {
+					"node": true,
+					"browser": true,
+					"es2020": true
+				},
+				"globals": {
+					"describe": false,
+					"it": false,
+					"require": false,
+					"before": false,
+					"after": false,
+					"global": false,
+					"process": false
+				},
+				"rules": {
+					"brace-style": [
+						"error",
+						"1tbs",
+						{
+							"allowSingleLine": true
+						}
+					],
+					"quotes": [
+						"error",
+						"double",
+						"avoid-escape"
+					],
+					"no-debugger": "error",
+					"no-undef": "error",
+					"no-unused-vars": [
+						"error",
+						{
+							"varsIgnorePattern": "^_"
+						}
+					],
+					"no-tabs": "error",
+					"semi": [
+						"error",
+						"always"
+					],
+					"no-extra-semi": "error",
+					"no-irregular-whitespace": "error",
+					"space-before-blocks": [
+						"error",
+						"always"
+					]
+				}
+			},
+			"pre-commit": [
+				"build",
+				"lint-fix",
+				"ls-lint",
+				"test"
+			],
+			"_id": "terser@5.26.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/terser",
+			"_dependencies": {
+				"@jridgewell/source-map": "^0.3.3",
+				"acorn": "^8.8.2",
+				"commander": "^2.20.0",
+				"source-map-support": "~0.5.20"
+			},
+			"peerDependencies": {}
+		},
+		"typedoc": {
+			"version": "0.25.7",
+			"overridden": false,
+			"name": "typedoc",
+			"description": "Create api documentation for TypeScript projects.",
+			"homepage": "https://typedoc.org",
+			"exports": {
+				".": "./dist/index.js",
+				"./tsdoc.json": "./tsdoc.json",
+				"./package.json": "./package.json"
+			},
+			"types": "./dist/index.d.ts",
+			"bin": {
+				"typedoc": "bin/typedoc"
+			},
+			"license": "Apache-2.0",
+			"repository": {
+				"type": "git",
+				"url": "git://github.com/TypeStrong/TypeDoc.git"
+			},
+			"bugs": {
+				"url": "https://github.com/TypeStrong/TypeDoc/issues"
+			},
+			"engines": {
+				"node": ">= 16"
+			},
+			"peerDependencies": {
+				"typescript": "4.6.x || 4.7.x || 4.8.x || 4.9.x || 5.0.x || 5.1.x || 5.2.x || 5.3.x"
+			},
+			"devDependencies": {
+				"@types/lunr": "^2.3.5",
+				"@types/marked": "^4.0.8",
+				"@types/mocha": "^10.0.2",
+				"@types/node": "16",
+				"@typescript-eslint/eslint-plugin": "^6.16.0",
+				"@typescript-eslint/parser": "^6.16.0",
+				"@typestrong/fs-fixture-builder": "github:TypeStrong/fs-fixture-builder#8abd1494280116ff5318dde2c50ad01e1663790c",
+				"c8": "^8.0.1",
+				"esbuild": "^0.19.11",
+				"eslint": "^8.56.0",
+				"mocha": "^10.2.0",
+				"prettier": "3.0.3",
+				"puppeteer": "^13.5.2",
+				"ts-node": "^10.9.2",
+				"typescript": "5.3.3"
+			},
+			"files": [
+				"/bin",
+				"!*.map",
+				"/dist",
+				"!/dist/tmp",
+				"!/dist/.tsbuildinfo",
+				"!/dist/test",
+				"/LICENSE",
+				"/static",
+				"/tsdoc.json"
+			],
+			"scripts": {
+				"test": "mocha --config .config/mocha.fast.json",
+				"test:cov": "c8 mocha --config .config/mocha.fast.json",
+				"doc:c": "node bin/typedoc --tsconfig src/test/converter/tsconfig.json",
+				"doc:cd": "node --inspect-brk bin/typedoc --tsconfig src/test/converter/tsconfig.json",
+				"doc:c2": "node bin/typedoc --tsconfig src/test/converter2/tsconfig.json",
+				"doc:c2d": "node --inspect-brk bin/typedoc --tsconfig src/test/converter2/tsconfig.json",
+				"example": "cd example && node ../bin/typedoc",
+				"test:full": "c8 mocha --config .config/mocha.full.json",
+				"test:visual": "ts-node ./src/test/capture-screenshots.ts && ./scripts/compare_screenshots.sh",
+				"test:visual:accept": "node scripts/accept_visual_regression.js",
+				"rebuild_specs": "node scripts/rebuild_specs.js",
+				"build": "npm run build:tsc && npm run build:themes",
+				"build:tsc": "tsc --project .",
+				"build:themes": "node scripts/build_themes.js",
+				"build:prod": "npm run build:prod:tsc && npm run build:themes",
+				"build:prod:tsc": "tsc --project . --sourceMap false --declarationMap false",
+				"lint": "eslint . && npm run prettier -- --check .",
+				"prettier": "prettier --config .config/.prettierrc.json --ignore-path .config/.prettierignore",
+				"prepublishOnly": "node scripts/set_strict.js false && npm run build:prod && npm test",
+				"postpublish": "node scripts/set_strict.js true"
+			},
+			"keywords": [
+				"typescript",
+				"documentation",
+				"generator"
+			],
+			"c8": {
+				"extension": [
+					".ts",
+					".tsx"
+				],
+				"reporter": [
+					"html-spa",
+					"text-summary"
+				],
+				"exclude": [
+					"**/*.d.ts",
+					"src/test",
+					"tmp"
+				]
+			},
+			"_id": "typedoc@0.25.7",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/typedoc",
+			"_dependencies": {
+				"lunr": "^2.3.9",
+				"marked": "^4.3.0",
+				"minimatch": "^9.0.3",
+				"shiki": "^0.14.7"
+			}
+		},
+		"typescript": {
+			"version": "7.0.2",
+			"overridden": false,
+			"name": "typescript",
+			"license": "Apache-2.0",
+			"author": "Microsoft Corp.",
+			"homepage": "https://www.typescriptlang.org/",
+			"description": "TypeScript is a language for application scale JavaScript development",
+			"keywords": [
+				"TypeScript",
+				"Microsoft",
+				"compiler",
+				"language",
+				"javascript"
+			],
+			"bugs": {
+				"url": "https://github.com/microsoft/TypeScript/issues"
+			},
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/microsoft/TypeScript.git"
+			},
+			"type": "module",
+			"preferUnplugged": true,
+			"engines": {
+				"node": ">=16.20.0"
+			},
+			"files": [
+				"bin",
+				"lib",
+				"dist",
+				"vendor",
+				"NOTICE.txt"
+			],
+			"bin": {
+				"tsc": "bin/tsc"
+			},
+			"exports": {
+				"./package.json": "./package.json",
+				".": "./lib/version.cjs",
+				"./unstable/sync": "./dist/api/sync/api.js",
+				"./unstable/async": "./dist/api/async/api.js",
+				"./unstable/fs": "./dist/api/fs.js",
+				"./unstable/proto": "./dist/api/proto.js",
+				"./unstable/ast": "./dist/ast/index.js",
+				"./unstable/ast/is": "./dist/ast/is.js",
+				"./unstable/ast/factory": "./dist/ast/factory.generated.js",
+				"./unstable/ast/utils": "./dist/ast/utils.js",
+				"./unstable/ast/scanner": "./dist/ast/scanner.js",
+				"./unstable/ast/visitor": "./dist/ast/visitor.js",
+				"./unstable/ast/clone": "./dist/ast/clone.js"
+			},
+			"imports": {
+				"#getExePath": "./lib/getExePath.js",
+				"#enums/*": {
+					"types": "./dist/enums/*.enum.d.ts",
+					"default": "./dist/enums/*.js"
+				},
+				"#vscode-jsonrpc/node": "./vendor/vscode-jsonrpc/lib/node/main.js"
+			},
+			"gitHead": "2bd066d87f5bafd315be9f40889d0a60b9e58e0b",
+			"publishConfig": {
+				"access": "public",
+				"tag": "latest"
+			},
+			"optionalDependencies": {
+				"@typescript/typescript-win32-x64": "7.0.2",
+				"@typescript/typescript-win32-arm64": "7.0.2",
+				"@typescript/typescript-linux-x64": "7.0.2",
+				"@typescript/typescript-linux-arm": "7.0.2",
+				"@typescript/typescript-linux-arm64": "7.0.2",
+				"@typescript/typescript-darwin-x64": "7.0.2",
+				"@typescript/typescript-darwin-arm64": "7.0.2",
+				"@typescript/typescript-aix-ppc64": "7.0.2",
+				"@typescript/typescript-freebsd-arm64": "7.0.2",
+				"@typescript/typescript-freebsd-x64": "7.0.2",
+				"@typescript/typescript-linux-loong64": "7.0.2",
+				"@typescript/typescript-linux-mips64el": "7.0.2",
+				"@typescript/typescript-linux-ppc64": "7.0.2",
+				"@typescript/typescript-linux-riscv64": "7.0.2",
+				"@typescript/typescript-linux-s390x": "7.0.2",
+				"@typescript/typescript-netbsd-arm64": "7.0.2",
+				"@typescript/typescript-netbsd-x64": "7.0.2",
+				"@typescript/typescript-openbsd-arm64": "7.0.2",
+				"@typescript/typescript-openbsd-x64": "7.0.2",
+				"@typescript/typescript-sunos-x64": "7.0.2"
+			},
+			"_id": "typescript@7.0.2",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/typescript",
+			"_dependencies": {
+				"@typescript/typescript-win32-x64": "7.0.2",
+				"@typescript/typescript-win32-arm64": "7.0.2",
+				"@typescript/typescript-linux-x64": "7.0.2",
+				"@typescript/typescript-linux-arm": "7.0.2",
+				"@typescript/typescript-linux-arm64": "7.0.2",
+				"@typescript/typescript-darwin-x64": "7.0.2",
+				"@typescript/typescript-darwin-arm64": "7.0.2",
+				"@typescript/typescript-aix-ppc64": "7.0.2",
+				"@typescript/typescript-freebsd-arm64": "7.0.2",
+				"@typescript/typescript-freebsd-x64": "7.0.2",
+				"@typescript/typescript-linux-loong64": "7.0.2",
+				"@typescript/typescript-linux-mips64el": "7.0.2",
+				"@typescript/typescript-linux-ppc64": "7.0.2",
+				"@typescript/typescript-linux-riscv64": "7.0.2",
+				"@typescript/typescript-linux-s390x": "7.0.2",
+				"@typescript/typescript-netbsd-arm64": "7.0.2",
+				"@typescript/typescript-netbsd-x64": "7.0.2",
+				"@typescript/typescript-openbsd-arm64": "7.0.2",
+				"@typescript/typescript-openbsd-x64": "7.0.2",
+				"@typescript/typescript-sunos-x64": "7.0.2"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"vtt": {
+			"version": "v0.0.0",
+			"resolved": "file:../../../../Users/Alhadis/Labs/VTT",
+			"overridden": false,
+			"name": "vtt",
+			"description": "Subtitle/CC parsing library",
+			"author": "John Gardner <gardnerjohng@gmail.com>",
+			"repository": "https://github.com/Alhadis/VTT",
+			"license": "ISC",
+			"main": "./lib/index.mjs",
+			"man": [
+				"./man/man1/vtt-filter.1",
+				"./man/man1/vtt-shift.1"
+			],
+			"bin": {
+				"vtt-filter": "bin/vtt-filter.mjs",
+				"vtt-shift": "bin/vtt-shift.mjs"
+			},
+			"engines": {
+				"node": ">=13.2.0"
+			},
+			"_id": "vtt@v0.0.0",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/vtt",
+			"_dependencies": {
+				"alhadis.utils": "<2.0.0",
+				"get-options": "^1.2.0"
+			},
+			"devDependencies": {},
+			"peerDependencies": {}
+		},
+		"zeroclipboard": {
+			"version": "1.1.7",
+			"overridden": false,
+			"name": "zeroclipboard",
+			"main": "./ZeroClipboard.js",
+			"description": "The Zero Clipboard library provides an easy way to copy text to the clipboard using an invisible Adobe Flash movie, and a JavaScript interface.",
+			"keywords": [
+				"flash",
+				"clipboard",
+				"copy",
+				"paste"
+			],
+			"homepage": "http://jonrohan.github.com/ZeroClipboard/",
+			"license": "MIT",
+			"contributors": [
+				{
+					"name": "Jon Rohan",
+					"url": "http://jonrohan.me/"
+				},
+				{
+					"name": "James M. Greene",
+					"email": "james.m.greene@gmail.com",
+					"url": "http://jamesgreene.net/"
+				}
+			],
+			"repository": {
+				"type": "git",
+				"url": "https://github.com/jonrohan/ZeroClipboard.git"
+			},
+			"devDependencies": {
+				"uglify-js": "1.2.3",
+				"nodeunit": "0.7.4",
+				"jshint": "0.9.1",
+				"handlebars": "1.0.7",
+				"jsdom": "0.3.4",
+				"jquery": "1.8.3"
+			},
+			"component": {
+				"scripts": {
+					"zeroclipboard": "ZeroClipboard.js"
+				}
+			},
+			"scripts": {
+				"test": "make test"
+			},
+			"_id": "zeroclipboard@1.1.7",
+			"extraneous": false,
+			"path": "/usr/local/lib/node_modules/zeroclipboard",
+			"_dependencies": {
+				"send": "0"
+			},
+			"peerDependencies": {}
+		}
+	}
+}

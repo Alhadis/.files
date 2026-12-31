@@ -1,0 +1,498 @@
+Date: Thu, 31 Dec 2026 23:45:34 +1100
+Owner: Homebrew
+Remote: https://github.com/Homebrew/homebrew-core
+Commit: e616699d8a74902a9a9a04e9f0a8893637d5460d
+Branch: master
+
+-- >8 --
+diff --git a/Formula/b/bombadillo.rb b/Formula/b/bombadillo.rb
+index 2c442772490..8cb49f40380 100644
+--- a/Formula/b/bombadillo.rb
++++ b/Formula/b/bombadillo.rb
+@@ -1,26 +1,34 @@
+ class Bombadillo < Formula
+   desc "Non-web browser, designed for a growing list of protocols"
+   homepage "https://bombadillo.colorfield.space/"
+-  url "https://tildegit.org/sloum/bombadillo/archive/2.4.0.tar.gz"
+-  sha256 "e0daed1d9d0fe7cbea52bc3e6ecff327749b54e792774e6b985e0d64b7a36437"
++  # Using git checkout to avoid Gitea upgrades impacting git archive tarballs.
++  url "https://tildegit.org/sloum/bombadillo.git",
++      tag:      "2.4.0",
++      revision: "30e550c183b197300299640bcb51f73d94244a4e"
+   license "GPL-3.0-or-later"
++  head "https://tildegit.org/sloum/bombadillo.git", branch: "master"
+ 
+   bottle do
+-    sha256 cellar: :any_skip_relocation, arm64_sequoia:  "704af144b953977108282ec76083d51d8d359b2f08402aa71da7822a79491591"
+-    sha256 cellar: :any_skip_relocation, arm64_sonoma:   "48693234c0c87251efbb8f2d4cf5c23a4d4585c9b6ba00907122dbc59a6a5add"
+-    sha256 cellar: :any_skip_relocation, arm64_ventura:  "5b792d8b1afcc6cb894aec708268f8099e8b70a3f8a629db32d0290a535a6800"
+-    sha256 cellar: :any_skip_relocation, arm64_monterey: "d78dae1cc03b2b801036ba0dfd19dbb9d47e491acac9ad1ea141a40eb6b4961b"
+-    sha256 cellar: :any_skip_relocation, arm64_big_sur:  "02c4423c500ab7e3fb19df4e68708cb9ded9197986aae6e1783cb3a79d592fd7"
+-    sha256 cellar: :any_skip_relocation, sonoma:         "a11e33aea16006a92c4106d122b756465d1fdda704c35a136e25824ca9926e99"
+-    sha256 cellar: :any_skip_relocation, ventura:        "e50be305e669ce2f6d47976b6515480d9ac9b88227e614d46f1da296bbbc2d63"
+-    sha256 cellar: :any_skip_relocation, monterey:       "ae21a5cc0383684f7080eb62468d91db698f901c3ce4332e933b5a72edce3041"
+-    sha256 cellar: :any_skip_relocation, big_sur:        "cb6a7684e76b5d8eebc23776181cbf6a3e798b3c6a1156772c2fff010fd6fc12"
+-    sha256 cellar: :any_skip_relocation, catalina:       "3b9db819279bf4f5453b702fb4947564b69b57e237ba7fdc11e56431ada415ad"
+-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "8512c76f2d7a4ed9535fad9ed424f0e0da8a39240bbd90448c3e37600b13d650"
++    rebuild 1
++    if self.respond_to?(:manifest_sha256)
++      manifest_sha256 "72185d984eaaa6539a0be3650e4eac5cf878d29a32f4c95faac7c8a56058140d"
++    end
++    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "08f82189c90c04031eb945de7d8e5b0edc159476405f47361a56a1d6138c6cf9"
++    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a24dcbfe794c273ee102dd79be8061b883dfbfbb346e8b2fe2f422703bf812c5"
++    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d60bf1f21559d46388bc36163c9c00985aa39310bc962634a2ed0a6ef57f6674"
++    sha256 cellar: :any_skip_relocation, arm64_linux:       "b11f3d6c01fef60f71b3e79da70508cd7978596b3753d327a837ca6104e22c6c"
++    sha256 cellar: :any,                 x86_64_linux:      "6f91f0bd5c7cb9324f15c12221df0bcdd894cc45d4bcc7d982e257c21ad5f59f"
+   end
+ 
+   depends_on "go" => :build
+ 
++  # `test do` block browses a remote gopher server
++  allow_network_access! :test
++
++  def fetch
++    system "go", "mod", "download"
++  end
++
+   def install
+     system "make", "install", "PREFIX=#{prefix}"
+   end
+@@ -29,21 +37,20 @@ class Bombadillo < Formula
+     require "pty"
+     require "io/console"
+ 
+-    cmd = "#{bin}/bombadillo gopher://bombadillo.colorfield.space"
+-    r, w, pid = PTY.spawn({ "XDG_CONFIG_HOME" => testpath/".config" }, cmd)
+-    r.winsize = [80, 43]
++    output_log = testpath/"output.log"
++    r, w, pid = PTY.spawn(bin/"bombadillo", "gopher://bombadillo.colorfield.space", [:out, :err] => output_log.to_s)
++    r.winsize = [43, 80]
+     sleep 1
+     w.write "q"
+-    output = ""
+     begin
+-      r.each_line { |line| output += line }
++      r.read
+     rescue Errno::EIO
+       # GNU/Linux raises EIO when read is done on closed pty
+     end
+-    assert_match "Bombadillo is a non-web browser", output
+ 
+     status = PTY.check(pid)
+     refute_nil status
+     assert status.success?
++    assert_match "Bombadillo is a non-web browser", output_log.read
+   end
+ end
+diff --git a/Formula/b/brotli.rb b/Formula/b/brotli.rb
+index ee486774fc2..076e69289c8 100644
+--- a/Formula/b/brotli.rb
++++ b/Formula/b/brotli.rb
+@@ -1,34 +1,38 @@
+ class Brotli < Formula
+   desc "Generic-purpose lossless compression algorithm by Google"
+   homepage "https://github.com/google/brotli"
+-  url "https://github.com/google/brotli/archive/refs/tags/v1.1.0.tar.gz"
+-  mirror "http://fresh-center.net/linux/misc/brotli-1.1.0.tar.gz"
+-  mirror "http://fresh-center.net/linux/misc/legacy/brotli-1.1.0.tar.gz"
+-  sha256 "e720a6ca29428b803f4ad165371771f5398faba397edf6778837a18599ea13ff"
++  url "https://github.com/google/brotli/archive/refs/tags/v1.2.1.tar.gz"
++  mirror "http://fresh-center.net/linux/misc/brotli-1.2.1.tar.gz"
++  mirror "http://fresh-center.net/linux/misc/legacy/brotli-1.2.1.tar.gz"
++  sha256 "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f"
+   license "MIT"
+   head "https://github.com/google/brotli.git", branch: "master"
+ 
++  livecheck do
++    url :stable
++    regex(/^v?(\d+(?:\.\d+)+)$/i)
++  end
++
+   bottle do
+-    rebuild 1
+-    sha256 cellar: :any,                 arm64_sequoia:  "b6e6ff18746910c7d7bf229595c622d04672ed0b5ac015c87e806ae026e10eb8"
+-    sha256 cellar: :any,                 arm64_sonoma:   "2a95140d61198e3153ff27d8847b76dd34162f6e6e39f3e0f34d2b3a3e4f15dd"
+-    sha256 cellar: :any,                 arm64_ventura:  "8065a97a2022d24617de5ae2a0e3588187878999b0ece3aad79e3bb7c8735772"
+-    sha256 cellar: :any,                 arm64_monterey: "b692b610d85f31b272548c0f0e26d1af9f7e98cd9223d6e14e64b8585ef6dcda"
+-    sha256 cellar: :any,                 arm64_big_sur:  "a9356d6162ffd085ed43eee73a5176d330e21c087409ec44cd562e2225f6eda9"
+-    sha256 cellar: :any,                 sonoma:         "deb010485b7e58ffb00f45db61fa9b1ab0690c6b558d36755740fd4e62cd9400"
+-    sha256 cellar: :any,                 ventura:        "8102401653fe365896171eac88f20eefa5295ec699555af7275efe144f5e877d"
+-    sha256 cellar: :any,                 monterey:       "befb6d59eb07e6efac5d321e3fd70e9763baa1e89028a56b504685974c5c9d8e"
+-    sha256 cellar: :any,                 big_sur:        "b848f83229a3242e0d629a243d275d0c6a03f1b6816a28d83d96990bfdc4604c"
+-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "5a2e1cc12312a092b38e79952fd2232f564f2c64cda0f69e97a55c65df9b29ab"
++    sha256 cellar: :any, arm64_golden_gate: "ba4564da654b3cbc6a143d98194a5c0a4971976d5190c5627ed0b76c5c971b8f"
++    sha256 cellar: :any, arm64_tahoe:       "c5a6fba2965b2423acfbf5084a4d8291bf95b96bbc64b534c8ef83a480413e49"
++    sha256 cellar: :any, arm64_sequoia:     "7b92f3978056e44ac3f4bb6f5fc1ec31278a6b5972706236e8988e7c255cb3d4"
++    sha256 cellar: :any, arm64_linux:       "460dda539a03bf4f7d821763d20351c9207683321611fde79da080e5302f69b5"
++    sha256 cellar: :any, x86_64_linux:      "cb1fe9a81c06db13b0c0824450e9616d0f2a633f03f83047d1dfa88e4f981981"
+   end
+ 
+   depends_on "cmake" => :build
+ 
++  deny_network_access!
++
+   def install
+-    system "cmake", ".", *std_cmake_args
+-    system "make", "VERBOSE=1"
+-    system "ctest", "-V"
+-    system "make", "install"
++    system "cmake", "-S", ".", "-B", "build", "-DCMAKE_INSTALL_RPATH=#{rpath}", *std_cmake_args
++    system "cmake", "--build", "build", "--verbose"
++    system "ctest", "--test-dir", "build", "--verbose"
++    system "cmake", "--install", "build"
++    system "cmake", "-S", ".", "-B", "build-static", "-DBUILD_SHARED_LIBS=OFF", *std_cmake_args
++    system "cmake", "--build", "build-static"
++    lib.install buildpath.glob("build-static/*.a")
+   end
+ 
+   test do
+diff --git a/Formula/f/file-formula.rb b/Formula/f/file-formula.rb
+index dfd7182b088..e92181fc0a4 100644
+--- a/Formula/f/file-formula.rb
++++ b/Formula/f/file-formula.rb
+@@ -2,8 +2,8 @@
+ class FileFormula < Formula
+   desc "Utility to determine file types"
+   homepage "https://darwinsys.com/file/"
+-  url "https://astron.com/pub/file/file-5.45.tar.gz"
+-  sha256 "fc97f51029bb0e2c9f4e3bffefdaf678f0e039ee872b9de5c002a6d09c784d82"
++  url "https://astron.com/pub/file/file-5.47.tar.gz"
++  sha256 "45672fec165cb4cc1358a2d76b5d57d22876dcb97ab169427ac385cbe1d5597a"
+   license "BSD-2-Clause-Darwin"
+   head "https://github.com/file/file.git", branch: "master"
+ 
+@@ -13,16 +13,12 @@ class FileFormula < Formula
+   end
+ 
+   bottle do
+-    sha256 cellar: :any,                 arm64_sequoia:  "251cec26310d3a9487bebee946957caf8adfb2b8d9f4c2dc4f950de05e2384fd"
+-    sha256 cellar: :any,                 arm64_sonoma:   "46c92c7eeddf54855344d6ca8930eaa1b4119acf988ce42455fdccd20eccb439"
+-    sha256 cellar: :any_skip_relocation, arm64_ventura:  "fe86a1022a44ac24fbd0f8b40a2ee4624335cdc6f1a865f5c5ca8df5fa07b454"
+-    sha256 cellar: :any_skip_relocation, arm64_monterey: "bdaf9f9b25fcf7ea6c7bdbe44ec3f3cc0d56be0dcec1bbb9c6d4a0fd8d639e9c"
+-    sha256 cellar: :any_skip_relocation, arm64_big_sur:  "4058375a321cd37c7d6090f446a2da2781e199b58a9b33cf8c4af480d4381836"
+-    sha256 cellar: :any,                 sonoma:         "ea555131b8cf53945def5e4686babb38d502b0c907ff5e5eb4402a98e0960bd0"
+-    sha256 cellar: :any_skip_relocation, ventura:        "e801499f30fee64e03dc573b510c5ddfc9eafd1e258d54e3d2b0c16fc1fb74fa"
+-    sha256 cellar: :any_skip_relocation, monterey:       "83c75fa244fa2a9d65f2401516a4084805abf69896ff1ba76b1c50e516fd1f82"
+-    sha256 cellar: :any_skip_relocation, big_sur:        "43280d24f741d9e770a41434fb8877d8004ad610fcec70b63cbc93be8d599efe"
+-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "52bffb8f6675e1f95f197f1247b569ad5203fde6bbdc69fdddaaf7805de520c6"
++    sha256 cellar: :any,                 arm64_tahoe:   "8206bf8c3019a0241b7edefd65ac74ebdc2c1f4ac0aa778a3d09e130b22484b6"
++    sha256 cellar: :any,                 arm64_sequoia: "a08faff1e442c329c8b655cceffe8a00052d9d2de8221fdb64094eb7c1082295"
++    sha256 cellar: :any,                 arm64_sonoma:  "2b7186fe8745be41ea7b6ea92050445039be53158bcea6dc36918fe2dd1d8db6"
++    sha256 cellar: :any,                 sonoma:        "3d0694bb8026df521f1cd758ed06fd1d42c433ca86d2cf0280fd83e0aa207085"
++    sha256 cellar: :any_skip_relocation, arm64_linux:   "e645a47df06173285da28cd793697c479b32ff69f34e6e264da7f9f6f111081a"
++    sha256 cellar: :any_skip_relocation, x86_64_linux:  "da75088d7e5b350e6a0a84db487e30aeaa9605ac0541ad5923e0f257213b0f33"
+   end
+ 
+   keg_only :provided_by_macos
+@@ -35,9 +31,10 @@ class FileFormula < Formula
+     ENV.prepend "LDFLAGS", "-L#{Formula["libmagic"].opt_lib} -lmagic"
+ 
+     system "./configure", "--disable-dependency-tracking",
++                          "--enable-fsect-man5",
+                           "--prefix=#{prefix}"
+     system "make", "install-exec"
+-    system "make", "-C", "doc", "install-man1"
++    system "make", "-C", "doc", "install-man1", "install-man3", "install-man5"
+     rm_r lib
+   end
+ 
+diff --git a/Formula/f/fortune.rb b/Formula/f/fortune.rb
+index 7960a395a7f..1d586d54c80 100644
+--- a/Formula/f/fortune.rb
++++ b/Formula/f/fortune.rb
+@@ -34,8 +34,6 @@ class Fortune < Formula
+     ENV.deparallelize
+ 
+     inreplace "Makefile" do |s|
+-      # Don't install offensive quotes
+-      s.change_make_var! "OFFENSIVE", "0"
+ 
+       # Use our selected compiler
+       s.change_make_var! "CC", ENV.cc
+diff --git a/Formula/g/gnustep-base.rb b/Formula/g/gnustep-base.rb
+index 7c5e2177ab0..28def0a6830 100644
+--- a/Formula/g/gnustep-base.rb
++++ b/Formula/g/gnustep-base.rb
+@@ -1,6 +1,7 @@
+ class GnustepBase < Formula
+   desc "Library of general-purpose, non-graphical Objective C objects"
+   homepage "https://github.com/gnustep/libs-base"
++  head "#{homepage}.git"
+   url "https://github.com/gnustep/libs-base/releases/download/base-1_30_0/gnustep-base-1.30.0.tar.gz"
+   sha256 "00b5bc4179045b581f9f9dc3751b800c07a5d204682e3e0eddd8b5e5dee51faa"
+   license "GPL-2.0-or-later"
+@@ -45,12 +46,6 @@ class GnustepBase < Formula
+     fails_with :gcc
+   end
+ 
+-  # fix incompatible pointer error, upstream pr ref, https://github.com/gnustep/libs-base/pull/414
+-  patch do
+-    url "https://github.com/gnustep/libs-base/commit/2b2dc3da7148fa6e01049aae89d3e456b5cc618f.patch?full_index=1"
+-    sha256 "680a1911a7a600eca09ec25b2f5df82814652af2c345d48a8e5ef23959636fe6"
+-  end
+-
+   def install
+     ENV.prepend_path "PATH", Formula["gnustep-make"].libexec
+     ENV["GNUSTEP_MAKEFILES"] = if OS.mac?
+@@ -71,7 +66,7 @@ class GnustepBase < Formula
+     inreplace "Makefile.postamble", "$(DESTDIR)$(GNUSTEP_MAKEFILES)", share/"GNUstep/Makefiles"
+ 
+     system "./configure", *std_configure_args, "--disable-silent-rules"
+-    system "make", "install", "GNUSTEP_HEADERS=#{include}",
++    system "make", "add=1", "install", "GNUSTEP_HEADERS=#{include}",
+                               "GNUSTEP_LIBRARY=#{share}",
+                               "GNUSTEP_LOCAL_DOC_MAN=#{man}",
+                               "GNUSTEP_LOCAL_LIBRARIES=#{lib}",
+diff --git a/Formula/g/graphviz.rb b/Formula/g/graphviz.rb
+index ba220a05aba..7a1395a9acd 100644
+--- a/Formula/g/graphviz.rb
++++ b/Formula/g/graphviz.rb
+@@ -68,7 +68,7 @@ class Graphviz < Formula
+       --without-gtk
+       --without-poppler
+       --without-qt
+-      --without-x
++      --with-x
+       --with-freetype2
+       --with-gdk-pixbuf
+       --with-gts
+diff --git a/Formula/g/groff.rb b/Formula/g/groff.rb
+index d66fba4109e..e8fd409313f 100644
+--- a/Formula/g/groff.rb
++++ b/Formula/g/groff.rb
+@@ -1,24 +1,20 @@
+ class Groff < Formula
+   desc "GNU troff text-formatting system"
+   homepage "https://www.gnu.org/software/groff/"
+-  url "https://ftp.gnu.org/gnu/groff/groff-1.23.0.tar.gz"
+-  mirror "https://ftpmirror.gnu.org/groff/groff-1.23.0.tar.gz"
+-  sha256 "6b9757f592b7518b4902eb6af7e54570bdccba37a871fddb2d30ae3863511c13"
++  url "https://ftpmirror.gnu.org/groff/groff-1.25.0.tar.gz"
++  mirror "https://ftp.gnu.org/gnu/groff/groff-1.25.0.tar.gz"
++  sha256 "24d103a07eb79e418963bce206c8771b649871f83bda2fd4c2e65529c1c56921"
+   license "GPL-3.0-or-later"
+-  revision 1
+ 
+   bottle do
+-    sha256 arm64_sequoia:  "46fa52805546514d174798f2a8723a84827c13c2c7c106e246c9ff77b43eb4cf"
+-    sha256 arm64_sonoma:   "14b00074485891c952dbb2a72627569a39f9f5ad7f0d0dd96c82474dfbc93811"
+-    sha256 arm64_ventura:  "5a8b3ab0c971b1667066be5f6e16581f533ceb035a4990a906ad04bcc5386738"
+-    sha256 arm64_monterey: "ecbb5f2eaea937aeaf4182cb9b92a6a8ad20d7bbf7379769879ad70421fb6483"
+-    sha256 sonoma:         "9574ff7b3847c05c48197519ad4ce3a9084311f166b579801d58b892e336641a"
+-    sha256 ventura:        "6843e8adc54c9f26440aa7772111e5865f206b911199811a2874a48a5bcc197b"
+-    sha256 monterey:       "ad660d68652c600a83c0e2ab13c2cf083a3af3e85a0c7dfd0251b527f7094a93"
+-    sha256 x86_64_linux:   "4fed3742a3cf824d5753a3ae998097d1a36d8c2c97ae459d6a813bd766b7c2ae"
++    sha256 arm64_golden_gate: "ea2d8950c93c1e203086905878ff6f277e8faaf4fa45e4da82e98d7b8d16d492"
++    sha256 arm64_tahoe:       "68e14746516c3e7381cf92b3b3402421c407ae552cfacfa97953921343c5d91d"
++    sha256 arm64_sequoia:     "831040cedb3140fd0293677be39198e162211db7bc40aeae5c8b9844b9f756d0"
++    sha256 arm64_linux:       "a267648fd295b705e90feffa7803e91953c976c791d2c8fadb0e22181bf31fd0"
++    sha256 x86_64_linux:      "c62748d70e2c9565f1b41388308ae80e823d6b1ffe493220b07548c3859a6e67"
+   end
+ 
+-  depends_on "pkg-config" => :build
++  depends_on "pkgconf" => :build
+   depends_on "ghostscript"
+   depends_on "netpbm"
+   depends_on "psutils"
+@@ -35,20 +31,25 @@ class Groff < Formula
+     depends_on "glib"
+   end
+ 
++  deny_network_access!
++
+   def install
+     # Local config needs to survive upgrades
+     inreplace "Makefile.in" do |s|
+       s.change_make_var! "localfontdir", "@sysconfdir@/groff/site-font"
+       s.change_make_var! "localtmacdir", "@sysconfdir@/groff/site-tmac"
+     end
+-    system "./configure", "--sysconfdir=#{etc}", "--without-x",
+-           "--with-uchardet", *std_configure_args
++    # Upstream still uses K&R function definitions, which do not compile as C23.
++    ENV["ac_cv_prog_cc_c23"] = "no"
++    system "./configure", "--sysconfdir=#{etc}",
++                          "--without-x",
++                          "--with-uchardet",
++                          *std_configure_args
+     system "make" # Separate steps required
+     system "make", "install"
+   end
+ 
+   test do
+-    assert_match "homebrew\n",
+-      pipe_output("#{bin}/groff -a", "homebrew\n")
++    assert_match "homebrew\n", pipe_output("#{bin}/groff -a", "homebrew\n")
+   end
+ end
+diff --git a/Formula/g/gtksourceview.rb b/Formula/g/gtksourceview.rb
+index f5e83dace22..3476d429376 100644
+--- a/Formula/g/gtksourceview.rb
++++ b/Formula/g/gtksourceview.rb
+@@ -18,7 +18,7 @@ class Gtksourceview < Formula
+   end
+ 
+   # GTK 2 is EOL: https://blog.gtk.org/2020/12/16/gtk-4-0/
+-  disable! date: "2024-01-21", because: :unmaintained
++  # disable! date: "2024-01-21", because: :unmaintained
+ 
+   depends_on "intltool" => :build
+   depends_on "pkg-config" => :build
+diff --git a/Formula/lib/libmagic.rb b/Formula/lib/libmagic.rb
+index 2d8dfa8c14c..5ac7dd235f6 100644
+--- a/Formula/lib/libmagic.rb
++++ b/Formula/lib/libmagic.rb
+@@ -1,8 +1,8 @@
+ class Libmagic < Formula
+   desc "Implementation of the file(1) command"
+   homepage "https://www.darwinsys.com/file/"
+-  url "https://astron.com/pub/file/file-5.45.tar.gz"
+-  sha256 "fc97f51029bb0e2c9f4e3bffefdaf678f0e039ee872b9de5c002a6d09c784d82"
++  url "https://astron.com/pub/file/file-5.47.tar.gz"
++  sha256 "45672fec165cb4cc1358a2d76b5d57d22876dcb97ab169427ac385cbe1d5597a"
+   license all_of: ["BSD-2-Clause-Darwin", "BSD-2-Clause", :public_domain]
+ 
+   livecheck do
+@@ -10,27 +10,26 @@ class Libmagic < Formula
+   end
+ 
+   bottle do
+-    sha256 arm64_sequoia:  "163d317bd1b513db98785b0c6b60b451dd4fb09e925ba61013147efd8fbc13a3"
+-    sha256 arm64_sonoma:   "4175e9bd00edb289020b1412fe1762554ccea7f5073050134995fc1578062341"
+-    sha256 arm64_ventura:  "ec5c143e70bff4635e77a831ac3a03a059d11fdf0512d37e6ab7de977dca8ad9"
+-    sha256 arm64_monterey: "a2e6411d29aaeff36e1e458fa9ac152d5f16a6093f8dd7c724c70da1afbd1f88"
+-    sha256 arm64_big_sur:  "3bbb6a6b220df55a5fcb8df54a170003d1dc4c7a3fbd3bd26a56f17ada8d0025"
+-    sha256 sonoma:         "41360c07f92f0a4ab86a78048f6c1fa74a0d1192b60ad45954d384d7606adada"
+-    sha256 ventura:        "81ae0df797e6cf1af040f0a99f446ff1ad2f8a8ca2a70d6b34c847996754a585"
+-    sha256 monterey:       "7d6b7e742b260e15df798b70e56f96a978aca56fe16777416bffec271bd077b6"
+-    sha256 big_sur:        "81c93a0805ef1e1a519988bf0c561bbcff058f9a129bec9691c4177505052bff"
+-    sha256 x86_64_linux:   "213f20f87112c4e7a6415baace66d49fdf165d96e8ca96c128e12745a1ea8862"
++    sha256 arm64_tahoe:    "f7aa29830da3062c82a1573bcadb35df0951de214d908543db23f89d55fdb831"
++    sha256 arm64_sequoia:  "6f52d18caa98d2f3aee461cff07e20ee353476e5612bad6ab0865f5d0b90921b"
++    sha256 arm64_sonoma:   "8fb3f8f7fdd14723f494b82c85a7c83fdedaf88a042d8c33dae09ed02e2382ae"
++    sha256 sonoma:         "b386f869ea612420b8835424308c886c7ce72667b1e9e41d08fb8358daa918cb"
++    sha256 arm64_linux:    "c66a9827c4498d168f68346243ea5ab6772b9a707b9a79dadccb59f5ec847574"
++    sha256 x86_64_linux:   "2fd518dd644a4e1b94cde7150b7d1d7f24403940a20c0a175dda85465d207b99"
+   end
+ 
+   depends_on "pkg-config" => :test
+   uses_from_macos "zlib"
+ 
++  on_linux do
++    depends_on "zlib-ng-compat"
++  end
++
+   def install
+-    system "./configure", "--disable-dependency-tracking",
+-                          "--disable-silent-rules",
+-                          "--prefix=#{prefix}",
++    system "./configure", "--disable-silent-rules",
+                           "--enable-fsect-man5",
+-                          "--enable-static"
++                          "--enable-static",
++                          *std_configure_args
+     system "make", "install"
+     (share/"misc/magic").install Dir["magic/Magdir/*"]
+ 
+@@ -40,7 +39,7 @@ class Libmagic < Formula
+   end
+ 
+   test do
+-    (testpath/"test.c").write <<~EOS
++    (testpath/"test.c").write <<~C
+       #include <assert.h>
+       #include <stdio.h>
+ 
+@@ -53,7 +52,7 @@ class Libmagic < Formula
+           // Prints the MIME type of the file referenced by the first argument.
+           puts(magic_file(cookie, argv[1]));
+       }
+-    EOS
++    C
+     flags = shell_output("pkg-config --cflags --libs #{name}").chomp.split
+     system ENV.cc, "test.c", "-o", "test", *flags
+     cp test_fixtures("test.png"), "test.png"
+diff --git a/Formula/m/moe.rb b/Formula/m/moe.rb
+index a87ec66eea1..8eb4575f860 100644
+--- a/Formula/m/moe.rb
++++ b/Formula/m/moe.rb
+@@ -1,19 +1,19 @@
+ class Moe < Formula
+   desc "Console text editor for ISO-8859 and ASCII"
+   homepage "https://www.gnu.org/software/moe/moe.html"
+-  url "https://ftp.gnu.org/gnu/moe/moe-1.14.tar.lz"
+-  mirror "https://ftpmirror.gnu.org/moe/moe-1.14.tar.lz"
+-  sha256 "f4babd6ce0ae19516f983454fb20d32dff71ad316337ac6bf93a42a5ff209c9d"
++  url "https://ftpmirror.gnu.org/moe/moe-1.16.tar.lz"
++  mirror "https://ftp.gnu.org/gnu/moe/moe-1.16.tar.lz"
++  sha256 "4c25cd78919272aebec0a7f8c126011bb5a4b5d87422807a3423216f0a17a868"
+   license "GPL-2.0-or-later"
+ 
+   bottle do
+-    sha256 arm64_sonoma:   "0de135b01234f6354fb00606af75d2e49a321cde092c48e7cee9a8a8949c9413"
+-    sha256 arm64_ventura:  "338d5a85cc8df7d059646a5990e9a5d1767f55d39f390eb8fe14bd829c66f8e5"
+-    sha256 arm64_monterey: "1474f3002a8bc09df542f2ba4fc1c3142386f44495dbd1cebcd2f04a8f98e70e"
+-    sha256 sonoma:         "15031eb41fae90bad00dab0e6073f0b0ab0bcc0fd411a69d1723b0d26b153e57"
+-    sha256 ventura:        "6b9c08a283e1f899dde3e5c84621dcb17b045153c95dc04b543f82b69dbbd575"
+-    sha256 monterey:       "fd3eb3a7be9435634ab9948ab1132652de14c8963062fcbd417dc8b425b18cc6"
+-    sha256 x86_64_linux:   "42d5b57b27eb789e643dc5ac7d8ac19820f076e9233f4eeaab275630e7579f27"
++    sha256 arm64_golden_gate: "bf7e62fd5300bf2849035505d51cc674b52d34cd3ec0949ab22778b27021c827"
++    sha256 arm64_tahoe:       "cba173e0b7d9ed39604cf1b1b477e5ad68b226a32407e4baca66852d4dce833e"
++    sha256 arm64_sequoia:     "d9ed67a513eccbbd3034f9013bd36e5703646f92ff1ae81bda02401faefe2604"
++    sha256 arm64_sonoma:      "206e78c90a994c5524c93e9df8e399bdcb0c33b0b50cffea0aa501d68cecbe7d"
++    sha256 sonoma:            "d3b0b5f33f579a8819e51d46fec8e4b78d8895bef4769eb3e7e801bb250d95c2"
++    sha256 arm64_linux:       "108e1f0811bc70ac2310974ef0a996b1b64a3ce21f63d0e497d1a4981ddd8ce4"
++    sha256 x86_64_linux:      "6202103a226c7d048c94b241a67b551f1d7bbc09954f21db0672a3b11ce11d50"
+   end
+ 
+   uses_from_macos "ncurses"
+diff --git a/Formula/r/recutils.rb b/Formula/r/recutils.rb
+index 16af54cfcb3..122017d6c09 100644
+--- a/Formula/r/recutils.rb
++++ b/Formula/r/recutils.rb
+@@ -1,12 +1,14 @@
+ class Recutils < Formula
+   desc "Tools to work with human-editable, plain text data files"
+   homepage "https://www.gnu.org/software/recutils/"
+-  url "https://ftp.gnu.org/gnu/recutils/recutils-1.9.tar.gz"
+-  mirror "https://ftpmirror.gnu.org/gnu/recutils/recutils-1.9.tar.gz"
++  url "https://ftpmirror.gnu.org/gnu/recutils/recutils-1.9.tar.gz"
++  mirror "https://ftp.gnu.org/gnu/recutils/recutils-1.9.tar.gz"
+   sha256 "6301592b0020c14b456757ef5d434d49f6027b8e5f3a499d13362f205c486e0e"
+   license "GPL-3.0-or-later"
+ 
+   bottle do
++    sha256 cellar: :any, arm64_tahoe:    "1195eef57e411f91d204f23655150667170fdc64242f0503b7e376deb112768a"
++    sha256 cellar: :any, arm64_sequoia:  "f1c4d50014f990bf82b005678e5e50d0437c4832db83e80094e0fcfbad824078"
+     sha256 cellar: :any, arm64_sonoma:   "229e25a458f74f9b9e1229b08dd839a18f7e06cede1aaecc890b645f645c80e1"
+     sha256 cellar: :any, arm64_ventura:  "6556b10f353cbae8cc5d69cc48cb0662eaf85060794e0d29ae25950dbe02749e"
+     sha256 cellar: :any, arm64_monterey: "09a875626acf4c73036fc8048bf3e0e5bb7beff7fd60e1e96faa1b1d92888638"
+@@ -16,6 +18,7 @@ class Recutils < Formula
+     sha256 cellar: :any, monterey:       "feac0920394addceefb8a23fc38a7406fed04b71bde433d14dfa703b852c5089"
+     sha256 cellar: :any, big_sur:        "8bd10813a8870b76fdac43c99062d3449bd4275ae54af0410c85c69ba3f9ab08"
+     sha256 cellar: :any, catalina:       "d92195d721c086a0f14fa0dcdd8014869af600d43e31749a8b8af580f49fafba"
++    sha256               arm64_linux:    "57f094907d4b5a4075731cb05a68fb1dd726dc245c914cc695bab138c1362596"
+     sha256               x86_64_linux:   "09224d89dd80efca59a618cb2b966ad1a2a1847d992bc27c014fe997db0148af"
+   end
+ 
+@@ -25,7 +28,7 @@ class Recutils < Formula
+ 
+   # Fix -flat_namespace being used on Big Sur and later.
+   patch do
+-    url "https://raw.githubusercontent.com/Homebrew/formula-patches/03cf8088210822aa2c1ab544ed58ea04c897d9c4/libtool/configure-big_sur.diff"
++    url "https://raw.githubusercontent.com/Homebrew/homebrew-core/1cf441a0/Patches/libtool/configure-big_sur.diff"
+     sha256 "35acd6aebc19843f1a2b3a63e880baceb0f5278ab1ace661e57a502d9d78c93c"
+   end
+ 
+@@ -41,10 +44,10 @@ class Recutils < Formula
+   end
+ 
+   test do
+-    (testpath/"test.csv").write <<~EOS
++    (testpath/"test.csv").write <<~CSV
+       a,b,c
+       1,2,3
+-    EOS
++    CSV
+     system bin/"csv2rec", "test.csv"
+ 
+     (testpath/"test.rec").write <<~EOS

@@ -1,0 +1,20 @@
+Date: Thu, 31 Dec 2026 23:45:35 +1100
+Owner: petere
+Remote: https://github.com/petere/homebrew-sgml
+Commit: 681bb2938e8cd8a9dbd650dd72a220de4249edbb
+Branch: master
+
+-- >8 --
+diff --git a/docbook-sgml.rb b/docbook-sgml.rb
+index c629ce3..9e30226 100644
+--- a/docbook-sgml.rb
++++ b/docbook-sgml.rb
+@@ -1,7 +1,7 @@
+ class DocbookSgml < Formula
+   desc "Standard SGML representation system for technical documents"
+   homepage "http://www.docbook.org/"
+-  url "http://www.docbook.org/sgml/4.2/docbook-4.2.zip"
++  url "https://web.archive.org/web/20250304033904id_/http://www.docbook.org/sgml/4.2/docbook-4.2.zip"
+   sha256 "67ebd2c94b342718c6865d2de60f5d4ff02d77a7e4b0d9e72a48c45f2b2635c3"
+ 
+   bottle do
